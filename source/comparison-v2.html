@@ -77,10 +77,11 @@ systems won't collide. (This can be an issue with Z-segments.)
 <p>
 <b>Inter-version compatibility:</b> HL7 version 2 has strict processes for maintaining forward and backward
 compatibility.  Content can only be added to the end of existing fields, components, etc.  Applications are
-expected to ignore unexpected content or repetitions.  FHIR promises similar compatibility rules.  The path
-to an element within a FHIR instance will remain unchanged in future versions.  Specific rules on handling
-"new" elements (ignoring, checking for "must understand" indicators, etc.) will be developed during the STU
-period.
+expected to ignore unexpected content or repetitions.  FHIR's compatibility guidance similarly keeps resource
+names and existing element names, paths, and meanings stable across compatible releases.  When processing
+content from a system using an unknown normative version, applications should ignore unexpected non-modifier
+elements and other unrecognized content where safe; see <a href="versions.html#f-compat">Forward and backward
+compatible rules</a>.
 </p>
 <p>
 <b>Human readability:</b> In general, HL7 V2 instances do not provide for human readable versions of the
@@ -121,7 +122,7 @@ on an implementation by implementation basis.
 <b>Extensions:</b><a name="HL7 V2-extensions"></a> While some HL7 V2 elements will map to FHIR core, a large percentage
 will not.  Where a HL7 V2 element is not supported by core, an extension will be needed to share the information.
 Where there is interest, HL7 may choose to publish and maintain extensions for HL7 V2 elements that are not supported
-as part of the core FHIR specification.  The FHIR extension registry <!-- Todo: Link --> should be searched prior
+as part of the core FHIR specification.  The <a href="[%extensions-location%]extension-registry.html">FHIR extension registry</a> should be searched prior
 to defining local extensions.  If time permits, the relevant HL7 WG should be contacted with a request to define
 additional HL7 V2 extensions if needed ones are not present.  If time does not permit, applications can define their
 own extensions, but should have a migration plan for if/when HL7 defines it later.  For Z-segments, URIs should

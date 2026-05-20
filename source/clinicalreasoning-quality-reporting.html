@@ -132,14 +132,14 @@
 &lt;/basisRequirement&gt;
 </code></pre>
 
-<p>If multiple basisRequirements are specified, criteria expressions may return data that satisfies ANY basisRequirement. A data element satisfies a basisRequirement if the instance `is` of the type, conforms to ALL the specified profiles, and matches ALL the codeFilters. basisRequirements SHALL specify type, MAY specify profile and codeFilter, and SHALL NOT specify dateFilter, valueFilter, limit, or sort. If basis is specified, any basisRequirement SHALL be consistent with the specified basis (i.e. the type of each basisRequirement SHALL be the same type as, or a subtype of the basis type).</p>
+<p>If multiple basisRequirements are specified, criteria expressions may return data that satisfies ANY basisRequirement. A data element satisfies a basisRequirement if the instance <code>is</code> of the type, conforms to ALL the specified profiles, and matches ALL the codeFilters. basisRequirements SHALL specify type, MAY specify profile and codeFilter, and SHALL NOT specify dateFilter, valueFilter, limit, or sort. If basis is specified, any basisRequirement SHALL be consistent with the specified basis (i.e. the type of each basisRequirement SHALL be the same type as, or a subtype of the basis type).</p>
 
 <p>To summarize, the context of a measure is indicated using the <code>subject</code> element of the FHIR resource, and it indicates what types of resources the measure is about. The <code>basis</code> indicates what is being included in the measure populations during measure calculation. If the subject's type is the same as the intended population type, then the <code>basis</code> is boolean and expression criteria indicate whether a subject is included in a population or not.</p>
 
 <a name="measure-logic"> </a>
 <h5>Measure Logic</h5>
 
-<p>As with other knowledge artifacts, logic is included by referencing a <a href="library.html">Library</a> resource.The Library resource is a general purpose container for clinical knowledge artifacts. It can be used to describe and expose existing knowledge such as logic and information model descriptions, as well as to describe a collection of knowledge artifacts. Measures should reference only one Library, the primary measure library, and that library should contain all the named expressions required to define the measure structure. For more information on using libraries with CQL and FHIR, refer to the <a href="https://hl7.org/fhir/uv/cql/STU1/using-cql.html#libraries">Libraries</a> topic in the Using CQL with FHIR Implementation Guide.</p>
+<p>As with other knowledge artifacts, logic is included by referencing a <a href="library.html">Library</a> resource. The Library resource is a general purpose container for clinical knowledge artifacts. It can be used to describe and expose existing knowledge such as logic and information model descriptions, as well as to describe a collection of knowledge artifacts. Measures should reference only one Library, the primary measure library, and that library should contain all the named expressions required to define the measure structure. For more information on using libraries with CQL and FHIR, refer to the <a href="https://hl7.org/fhir/uv/cql/STU1/using-cql.html#libraries">Libraries</a> topic in the Using CQL with FHIR Implementation Guide.</p>
 
 <p>Note that this approach does not preclude sharing of logic between measures, it only requires that that sharing be explicitly done as dependencies within the referenced libraries, rather than allowing a measure to reference multiple libraries directly.</p>
 
@@ -253,7 +253,7 @@
 
 <pre><code>Performance ratio = (Numerator - Numerator Exclusion) / (Denominator - Denominator Exclusion)</code></pre>
 
-<p>Note that ratio measures may also specify numerator and denominator measure observations, as an alternative to simply counting the members of the population (i.e. a ratio of continuous variable measures). This is useful for modeling measures such as a Standardized Infection Ratio, where the denominator is estimated based on population estimates, or predicted based on a statistical model. For an illustration of this approach using a Catheter Associated Urinary Tract Infection measure, refer to [Cooking With CQL - Session 93 - CAUTI Example](https://github.com/cqframework/CQL-Formatting-and-Usage-Wiki/blob/master/Source/Cooking%20With%20CQL/93/CAUTI.md).</p>
+<p>Note that ratio measures may also specify numerator and denominator measure observations, as an alternative to simply counting the members of the population (i.e. a ratio of continuous variable measures). This is useful for modeling measures such as a Standardized Infection Ratio, where the denominator is estimated based on population estimates, or predicted based on a statistical model. For an illustration of this approach using a Catheter Associated Urinary Tract Infection measure, refer to <a href="https://github.com/cqframework/CQL-Formatting-and-Usage-Wiki/blob/master/Source/Cooking%20With%20CQL/93/CAUTI.md">Cooking With CQL - Session 93 - CAUTI Example</a>.</p>
 
 <a name="continuous-variable-measures"> </a>
 <h6>Continuous Variable Measures</h6>
@@ -287,19 +287,19 @@
 <a name="multiple-populations"> </a>
 <h6>Measures with Multiple Populations</h6>
 
-<p>Quality measures often specify multiple rates, with different population crtiteria for each rate. This is different than stratifying the scores for the same population. For quality measures that contain multiple rates, the Measure will contain multiple group elements, where the criteria are specified once for each group. The <code>linkId</code> attribute of the <code>group</code> element is used to uniquely identify the group within the measure, as well as within the quality reporting results.</p>
+<p>Quality measures often specify multiple rates, with different population criteria for each rate. This is different than stratifying the scores for the same population. For quality measures that contain multiple rates, the Measure will contain multiple group elements, where the criteria are specified once for each group. The <code>linkId</code> attribute of the <code>group</code> element is used to uniquely identify the group within the measure, as well as within the quality reporting results.</p>
 
 <a name="stratification-and-supplemental-data"> </a>
 <h5>Stratification and Supplemental Data</h5>
 
-<p>Supplemental data are descriptive in nature and do not represent an evidence-based quality opportunity, rather they may provide useful additional contextual information about a measure population, or support quality program requirements such as Helth IT certifiaction. Strata are an integral component of the core measure specification. Each evidence-based stratum represents significant clinical or policy rationale for subdividing the measure population.</p>
+<p>Supplemental data are descriptive in nature and do not represent an evidence-based quality opportunity, rather they may provide useful additional contextual information about a measure population, or support quality program requirements such as Health IT certification. Strata are an integral component of the core measure specification. Each evidence-based stratum represents significant clinical or policy rationale for subdividing the measure population.</p>
 
 <a name="stratification"> </a>
 <h6>Measure Stratification</h6>
 
 <ul>
 	<li>Strata are an integral component of the quality measure specification. Each evidence-based stratum represents significant clinical or policy rationale for subdividing the measure population.</li>
-	<li>Each variable used for stratifying measure populations is rigorously tested as part of quality measure specification development, meeting strict criteria for scientific soundness, reliability, useability, feasibility and validity (<a href="https://mmshub.cms.gov/about-quality/quality-at-CMS/principles">https://mmshub.cms.gov/about-quality/quality-at-CMS/principles</a>).</li>
+	<li>Each variable used for stratifying measure populations is rigorously tested as part of quality measure specification development, meeting strict criteria for scientific soundness, reliability, usability, feasibility and validity (<a href="https://mmshub.cms.gov/about-quality/quality-at-CMS/principles">https://mmshub.cms.gov/about-quality/quality-at-CMS/principles</a>).</li>
 	<li>A direct link from each stratum is associated with one or more quality improvement opportunities- stratification represents these improvement opportunities for specific measure subpopulations (i.e., each stratified population represents a different clinical pathway, or a different quality opportunity based on those specific variables on which the cohort was stratified upon).</li>
 </ul>
 
@@ -308,7 +308,7 @@
 <a name="criteria-based-stratifiers"> </a>
 <p><b>Criteria-based Stratifiers</b></p>
 
-<p>Using criteria-based stratifiers is the most straightforward stratification approach as it is simply another set of population criteria for the measure. The expressions used to define criteria-based stratifiers must be consistent with the basis of the measure (i.e. they must return the same type as all the other population criteria expressions in the measure. For example, consider stratification into three age ranges: 0-20, 21-40, 41+.</p>
+<p>Using criteria-based stratifiers is the most straightforward stratification approach as it is simply another set of population criteria for the measure. The expressions used to define criteria-based stratifiers must be consistent with the basis of the measure (i.e. they must return the same type as all the other population criteria expressions in the measure). For example, consider stratification into three age ranges: 0-20, 21-40, 41+.</p>
 
 <p>NOTE: These examples are deliberately ignoring the measurement period, as well as the fact that age is a moving point now. Real measures will of course need to take these factors into account, but these examples are focusing solely on the structural representation of the various approaches to stratification.</p>
 
@@ -371,7 +371,7 @@ define "Stratifier P41Y--P9999Y":
 
 <p>Value-based stratifiers are expressed as a set of stratifier components, each one identifying a path or an expression that returns a value of a type other than the basis. Using the same simple example measures as above:</p>
 
-<p>Subject-based, valued-based, as a path, stratification by gender:</p>
+<p>Subject-based, value-based, as a path, stratification by gender:</p>
 
 <pre><code>
 &lt;stratifier&gt;
@@ -379,7 +379,7 @@ define "Stratifier P41Y--P9999Y":
     &lt;criteria&gt;
       &lt;expression value="gender"/&gt;
     &lt;/criteria&gt;
-  &gt;/component&gt;
+  &lt;/component&gt;
 &lt;/stratifier&gt;
 </code></pre>
 
@@ -397,7 +397,7 @@ define "Age Range Stratifier":
   end
 </code></pre>
 
-<p>The first thing to note here is that this approach involved only a single stratification element to be defined, "Age Range Stratifier", rather than the criteria-based approach, which required defining a stratifier element for each stratification group. Obviouisly, the more stratification groups, the more economical this approach becomes.</p>
+<p>The first thing to note here is that this approach involves only a single stratification element to be defined, "Age Range Stratifier", rather than the criteria-based approach, which requires defining a stratifier element for each stratification group. Obviously, the more stratification groups, the more economical this approach becomes.</p>
 
 <p>Non-subject-based</p>
 
@@ -477,7 +477,7 @@ define "Age Range and Gender Stratifier":
 <a name="valueset-stratifiers"> </a>
 <p>Using Value Sets for Stratification</p>
 
-<p>It is often the case that the set of possible values for a stratifiers is known and expressible using a terminology. When this is the case, the <code>valueSet</code> element of the stratifier may be used. When this is done, the value set used must be consistent with the other aspects of the stratifier definition. For example, given the "Age Range Stratifier" above, a value set with codes from the "Time Period Ranges" code system can be used to provide the expected possible values as part of the stratifier specification.</p>
+<p>It is often the case that the set of possible values for a stratifier is known and expressible using a terminology. When this is the case, the <code>valueSet</code> element of the stratifier may be used. When this is done, the value set used must be consistent with the other aspects of the stratifier definition. For example, given the "Age Range Stratifier" above, a value set with codes from the "Time Period Ranges" code system can be used to provide the expected possible values as part of the stratifier specification.</p>
 
 <a name="supplemental-data"/>
 <h6>Supplemental Data</h6>
@@ -582,14 +582,14 @@ The next example demonstrates how to obtain the results of evaluating the measur
 <a name="bundles-organized-by-subject"> </a>
 <h5>Bundles Organized by Subject</h5>
 	
-<p>The Bundles used in the quality reporting operations enable the evaluation and exchange of data for multiple measures, while also constraining duplicate data. Bundles <b>SHOULD</b> be organized by subject, meaning that a Bundle <b>SHOULD</b> contain the resources, the including MeasureReport(s) and data of interest (in MeasureReport.evaluatedResources), for all of the measures that apply to a single subject. Resources that are not unique to the subject, such as Practitioner or Organization, may still be duplicated across Bundles.</p>
+<p>The Bundles used in the quality reporting operations enable the evaluation and exchange of data for multiple measures, while also constraining duplicate data. Bundles <b>SHOULD</b> be organized by subject, meaning that a Bundle <b>SHOULD</b> contain the resources, including MeasureReport(s) and data of interest (in MeasureReport.evaluatedResources), for all of the measures that apply to a single subject. Resources that are not unique to the subject, such as Practitioner or Organization, may still be duplicated across Bundles.</p>
 
 <a name="ad-hoc-organizations"> </a>
 <h5>Ad-Hoc Organizations for Reporting Operations</h5>
 
-Data producers and consumers may want to gather data from different locations and providers within a large organization that is comprised of multiple sub-organizations. In such cases, it can be desirable to model portions of the organization from which data should be gathered as a way to target data requests. The $evaluate, $care-gaps, and $collect-data operations allow an Organization resource to be either referenced or passed in as part of the request body. If it is passed in, it can be an ad-hoc Organization created only as part of that request. PractitionerRole resources can be used to link Practitioner resources to the Organization to model the set of participating practitioners.
+<p>Data producers and consumers may want to gather data from different locations and providers within a large organization that is comprised of multiple sub-organizations. In such cases, it can be desirable to model portions of the organization from which data should be gathered as a way to target data requests. The $evaluate, $care-gaps, and $collect-data operations allow an Organization resource to be either referenced or passed in as part of the request body. If it is passed in, it can be an ad-hoc Organization created only as part of that request. PractitionerRole resources can be used to link Practitioner resources to the Organization to model the set of participating practitioners.</p>
 
-The following ad-hoc organization example illustrates an Organization resource with a contained Practitioner and PractitionerRole resource. It assumes a simple attribution model for the patient-provider interactions. In practice, attribution of patient encounters to providers will be more sophisticated and include factors such as coverage, ACOs, etc.
+<p>The following ad-hoc organization example illustrates an Organization resource with a contained Practitioner and PractitionerRole resource. It assumes a simple attribution model for the patient-provider interactions. In practice, attribution of patient encounters to providers will be more sophisticated and include factors such as coverage, ACOs, etc.</p>
 
 <pre><code>&lt;Organization&gt;
   &lt;id value=&quot;ad-hoc-organization-example&quot;/&gt;
@@ -643,7 +643,7 @@ The following ad-hoc organization example illustrates an Organization resource w
 &lt;/Organization&gt;
 </code></pre>
 
-The organization provided in $evaluate, $care-gaps, or $collect-data, whether in the provider parameter or the providerResource parameter, SHALL be the reporter in the resulting measure report(s) and SHALL be included as a contained resource if necessary. Note that when included as a contained resource in the measure report, the structure must be flattened so that the Organization does not have any contained resources because contained resources cannot themselves have contained resources. References among the contained resources SHALL be maintained.
+<p>The organization provided in $evaluate, $care-gaps, or $collect-data, whether in the provider parameter or the providerResource parameter, SHALL be the reporter in the resulting measure report(s) and SHALL be included as a contained resource if necessary. Note that when included as a contained resource in the measure report, the structure must be flattened so that the Organization does not have any contained resources because contained resources cannot themselves have contained resources. References among the contained resources SHALL be maintained.</p>
 	
 <a name="duplicate-data"> </a>
 <h5>Duplicate Data</h5>

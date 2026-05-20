@@ -99,7 +99,7 @@ MedicationRequest
             period: 1
             periodUnit: d
         doseAndRate
-          doseQuantity: 10 mg
+          doseQuantity: 2.5 mg
 </pre>
  </div>
 
@@ -630,7 +630,8 @@ MedicationRequest
     safety
       doseLimit
         valueInteger: 2
-        Period: 6 months
+        scope: period
+        period: 6 months
 </pre>
  </div>
 
@@ -852,6 +853,7 @@ MedicationRequest
     "safety": {
       "doseLimit": [{
         "valueInteger": 2,
+        "scope": "period",
         "period": {
           "value": 6,
           "unit": "months",
@@ -1059,6 +1061,7 @@ MedicationRequest
     &lt;safety&gt;
       &lt;doseLimit&gt;
         &lt;valueInteger value=&quot;2&quot;/&gt;
+        &lt;scope value=&quot;period&quot;/&gt;
         &lt;period&gt;
           &lt;value value=&quot;6&quot;/&gt;
           &lt;unit value=&quot;months&quot;/&gt;

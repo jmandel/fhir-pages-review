@@ -343,11 +343,9 @@ applied.
 </p>
 <p>
 Constraints have a key that is used to identify the constraint, for example, in an 
-error message. The constraint keys are required to be unique when they are declared.
-However constraints are repeated throughout profiles where ever the original element
-definitions, which means that there's no simple way to constrain the keys to be 
-unique. FHIR validators will validate that constraint keys are meaningfully unique
-as they can.
+error message. Constraint ids SHALL be defined such that they are unique within a
+StructureDefinition, though they may appear in multiple places in derived models
+due to slicing.
 </p>
 
 <a name="summary"></a>

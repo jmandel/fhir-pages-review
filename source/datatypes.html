@@ -214,7 +214,7 @@ the section about <a href="extensibility.html#primitives">Extensions on Primitiv
 
 <tr>
   <td>instant<a name="instant"></a></td>
-  <td>An instant in time in a format that is a subset of <a href="https://www.iso.org/iso-8601-date-and-time-format.html">[ISO8601]</a>: YYYY-MM-DDThh:mm:ss.sss+zz:zz (e.g., 2015-02-07T13:28:17.239+02:00 or 2017-01-01T00:00:00Z). The time SHALL specified at least to the second and SHALL include a timezone offset.
+  <td>An instant in time in a format that is a subset of <a href="https://www.iso.org/iso-8601-date-and-time-format.html">[ISO8601]</a>: YYYY-MM-DDThh:mm:ss.sss+zz:zz (e.g., 2015-02-07T13:28:17.239+02:00 or 2017-01-01T00:00:00Z). The time SHALL be specified at least to the second and SHALL include a timezone offset.
     Actual timezone codes can be sent using the [[[http://hl7.org/fhir/StructureDefinition/timezone extension]]], if desired.  Sub-millisecond precision is optionally allowed.
     Note: This is intended for when precisely observed times are required (typically system logs etc.), and not human-reported times - for those, use date or dateTime (which can be as precise as <code>instant</code>, but is not required to be). <code>instant</code> is a more constrained dateTime</td>
   <td>xs:dateTime</td>
@@ -1311,7 +1311,7 @@ for each time point. If there is more than one dimension, the different dimensio
 interlaced - all the data points for a particular time are represented together.
 </p>
 <p>
-Data points are separated by by a single space (Unicode character u20). Each data
+Data points are separated by a single space (Unicode character u20). Each data
 point is either a decimal value or a code. Three special codes are defined:
 </p>
 <ul>
@@ -1323,10 +1323,10 @@ point is either a decimal value or a code. Three special codes are defined:
 Other codes may be used. In this case, the meaning of the codes is specified by the <code>codeMap</code>
 property which references a <a href="conceptmap.html">ConceptMap</a> that defines the codes used
 in the data, and maps the codes to properly defined concepts in a <a href="codesystem.html">CodeSystem</a>.
-Note that in this case, source system defined in the ConceptMap is not used in the SampledData and is
+Note that in this case, the source system defined in the ConceptMap is not used in the SampledData and is
 ignored. There SHALL only be one group in the ConceptMap. The ConceptMap cannot define meanings for
 any numerical values, nor for the codes 'E', 'U', or 'L' (nor, for safety, 'e', 'u', or 'l'),
-since they always have the meaning as defined above. There is no escape sequences; codes cannot
+since they always have the meaning as defined above. There are no escape sequences; codes cannot
 contain spaces. Also, to make parsing simpler, codes cannot start with numerals.
 </p>
 
@@ -1391,7 +1391,7 @@ others would appear on <a href="servicerequest.html">ServiceRequest</a>.
 <p>
   The <code>value</code> SHALL be unique within the defined <code>system</code>
   and have a consistent meaning wherever it appears. Identifier.system is always case sensitive. <code>Identifier.value</code> is
-  to be treated as case sensitive unless knowledge of the <code>Identifier.system</code> allows the processer to be confident
+  to be treated as case sensitive unless knowledge of the <code>Identifier.system</code> allows the processor to be confident
   that non-case-sensitive processing is safe.
 </p>
 <p>
@@ -1404,7 +1404,7 @@ or community to identify that collection of identifiers
 <p>
 When using globally unique identifiers that are expressible as URIs as a value, a system SHALL be provided.
 If there is no assigned system, then the system SHALL be <code>urn:ietf:rfc:3986</code> and the value is
-expressed as a URI (OIDs and UUIDs using <code>urn:oid:</code> and <code>urn:uuid:</code> - see 
+expressed as a URI (OIDs and UUIDs using <code>urn:oid:</code> and <code>urn:uuid:</code>) - see
 <a href="datatypes-mappings.html#ii">note on the V3 mapping</a> and the <a href="datatypes-examples.html#Identifier">examples</a>.
 </p>
 <p>
@@ -1636,7 +1636,7 @@ the specified duration or in relation to some repeating real-world event.
 <p>
 Unless the Timing.repeat specifies a <code>boundsPeriod</code>, the bounds of the repeating cycle are 
 at a time specified in the context where the Timing is used, or the cycle starts immediately. If the repeat 
-is not limited by providing <code>bounds[x]</code> or <cod>count</cod> the bounds of the repeating cycle
+is not limited by providing <code>bounds[x]</code> or <code>count</code>, the bounds of the repeating cycle
 are expressed in some criteria elsewhere, either explicitly or implicitly.
 </p>
 <p>

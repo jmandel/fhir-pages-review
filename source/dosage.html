@@ -112,6 +112,15 @@ DosageDetails
   <li>Either a simple dosage expressed as a single <code>step</code> or a complex dosage course expressed with one or more <code>step</code>s, able to represent multiple dose regimes with tapering doses, and event relationships</li>
   <li><code>safety</code> information that represents dose limits for relevant medications</li>
 </ul>
+<p>
+The safety elements are used to apply safety considerations to the same level where they appear:
+<code>DosageDetails.step.component.safety</code> represents safety considerations for each individual component,
+<code>DosageDetails.step.safety</code> represents safety considerations for all components in the step, and
+<code>DosageDetails.safety</code> represents safety considerations for the entire dosage. Higher-level safety
+elements may aggregate lower-level safety elements, or may present considerations that are not directly an aggregation
+of those lower-level safety elements, for example, a lifetime limit. If there is one single step,
+<code>DosageDetails.safety</code> SHALL be used, and <code>DosageDetails.step.safety</code> SHALL NOT be populated.
+</p>
 
 [%dt DosageDetails 2%]
 

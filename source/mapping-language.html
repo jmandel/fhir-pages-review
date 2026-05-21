@@ -409,7 +409,7 @@ running these FHIRPath statements, so that the individual items being transforme
   }]
 </pre>
 <p>
-Will result in the the rule firing 4 times: row #1 &amp; "John", row #2 &amp; "Peter", row #2 &amp; "John", and row #1 &amp; "Peter". 
+Will result in the rule firing 4 times: row #1 &amp; "John", row #2 &amp; "Peter", row #2 &amp; "John", and row #1 &amp; "Peter".
 This somewhat contrived example shows how the iteration works; it's unlikely that this combination of source 
 statements would be useful. The same mapping statement with this data:
 </p>
@@ -629,31 +629,31 @@ The following list specifies that transforms that can be specified. Each transfo
   <td>cc</td> 
   <td>(text) or (system. Code[, display])</td> 
   <td>Create a CodeableConcept from the parameters provided</td>
-  <td><a href="fhirpath.html#fn-factory-CodeableConcept">%factory.CodeableConcept()</a>"></td>
+  <td><a href="fhirpath.html#fn-factory-CodeableConcept">%factory.CodeableConcept()</a></td>
  </tr>
  <tr>
   <td>c</td> 
   <td>system. Code[, display]</td> 
   <td>Create a Coding from the parameters provided</td>
-  <td><a href="fhirpath.html#fn-factory-Coding">%factory.Coding()</a>"></td>
+  <td><a href="fhirpath.html#fn-factory-Coding">%factory.Coding()</a></td>
  </tr>
  <tr>
   <td>qty</td> 
   <td>(text) or (value, unit, [system, code])</td> 
   <td>Create a quantity. Parameters = (text) or (value, unit, [system, code]) where text =s the natural representation e.g., [comparator]value[space]unit</td>
-  <td><a href="fhirpath.html#fn-factory-Quantity">%factory.Quantity()</a>"></td>
+  <td><a href="fhirpath.html#fn-factory-Quantity">%factory.Quantity()</a></td>
  </tr>
  <tr>
   <td>id</td> 
   <td>system, value[, type]</td> 
   <td>Create an identifier. where type is a code from the identifier type value set</td>
-  <td><a href="fhirpath.html#fn-factory-Identifier">%factory.Identifier()</a>"></td>
+  <td><a href="fhirpath.html#fn-factory-Identifier">%factory.Identifier()</a></td>
  </tr>
  <tr>
   <td>cp</td> 
   <td>(value) or (system, value)</td> 
   <td>Create a contact detail. If no system is provided, the system should be inferred from the content of the value</td>
-  <td><a href="fhirpath.html#fn-factory-ContactPoint">%factory.ContactPoint()</a>"></td>
+  <td><a href="fhirpath.html#fn-factory-ContactPoint">%factory.ContactPoint()</a></td>
  </tr>
 </table>
 
@@ -667,7 +667,7 @@ TODO: explain how optional parameters work with transforms (append only?), docum
   Parsing textual content into date/time values is a complex task, given the wide variety of formats in use in the real world. 
   The date and time translations provide a way to parse a wide variety of date/time formats into FHIR date/time types.
   Unfortunately, there is no single standard for date/time formats across the contexts where FHIR is used (e.g., most programming
-  languages have their own date/time formats), so the this specification defines the following format codes below.
+  languages have their own date/time formats), so this specification defines the following format codes below.
 </p>
 <p>
   Note that:
@@ -910,7 +910,7 @@ It is not necessary to explicitly invoke groups for each mapping. Instead groups
 Groups marked with <code>types</code> are used by default when the engine encounters a mapping with a source and target type where the types match the source and target type of the group. Of course, there can be only one such group for each combination of source and target type for the engine to unambiguously determine which default group to invoke.
 </p>
 <p>
-In addition to the above use, groups may be marked with <code>type+</code>. They will act like a default mapping group, just like <codes>types</codes>, but additionally they will be invoked when the target type is not fixed, i.e., when mapping to an element with a choice type. This means that a <code>type+</code> group will be used as the default as long as the source type of the instance to map matches the source type of the group. Even so, the target will then always be taken to be the target type of the group.
+In addition to the above use, groups may be marked with <code>type+</code>. They will act like a default mapping group, just like <code>types</code>, but additionally they will be invoked when the target type is not fixed, i.e., when mapping to an element with a choice type. This means that a <code>type+</code> group will be used as the default as long as the source type of the instance to map matches the source type of the group. Even so, the target will then always be taken to be the target type of the group.
 </p>
 <a name="grammar"></a>
 <h3>Formal Grammar</h3>

@@ -60,10 +60,10 @@ demographics, health conditions and procedures) as well as administrative inform
 support the technical exchange of information by describing what systems are able to do, defining allowed sets
 of codes, etc.  FHIR repositories might be electronic health record (EHR) systems, pharmacy systems,
 hospital information systems (HIS), etc.  Some systems, such as clinical decision support engines, may
-expose FHIR interfaces even though they don't actually store any patient or administrative information themselves.
+expose FHIR interfaces even though they do not actually store any patient or administrative information themselves.
 </p>
 <p>
-Each Resource defines a small amount of highly-focused data. A single resource doesn't say very much, but a collection of Resources
+Each Resource defines a small amount of highly-focused data. A single resource does not say very much, but a collection of Resources
 taken together creates a useful clinical record. Information systems map the actions that a user takes (look up patient records, make a
 note in their history, etc.) to operations on the relevant resources.
 </p>
@@ -84,8 +84,8 @@ are used by the receiving system.
 </p>
 <p>
 To keep the base forms that everyone uses from being overly complex, FHIR has a rule that, in most cases, a
-resource will only include data elements if there's an expectation that most implementations will use that particular
-data element.  That doesn't mean the data must always exist.  For example, most systems in the world are capable
+resource will only include data elements if there is an expectation that most implementations will use that particular
+data element.  That does not mean the data must always exist.  For example, most systems in the world are capable
 of tracking "deceased date" for a patient, even though that element will be blank for many patient records.  On
 the other hand, not as many systems track hair color, so hair color would be omitted from the base form and those
 systems that need it (perhaps in a specialty clinical or research setting) can use a FHIR extension to
@@ -107,7 +107,7 @@ FHIR is intended to support sharing data in a computable manner.  i.e., The info
 the same and not all systems are able to recognize all discrete data.  Also, there is still considerable value in data exchange
 in circumstances where not all or even none of that data is captured in a discrete manner.  For this reason, FHIR resources
 support sharing not only discrete data for computation, but also a human-readable view so that the humans
-on each end of a healthcare information exchange can still get a full picture of what's going on.
+on each end of a healthcare information exchange can still get a full picture of what is going on.
 </p>
 <p>
 Narrative is expected to exist for most resource instances, although it can be omitted in a few limited circumstances.
@@ -157,7 +157,7 @@ file folder.  To see the history of a resource, you simply have to flip through 
 <p>
 Note that a typical medical record is generally a big "folder-of-folders" with many different
 types of 'forms' or 'reports' gathered together. This is convenient for someone who wants to review
-the whole record, but inconvenient for someone updating bits of it.  There's always contention for access
+the whole record, but inconvenient for someone updating bits of it.  There is always contention for access
 to it to update the right part. In the computer application the record will be decomposed to its smallest components
 for management purposes, and a computer will (or should) assemble the correct bits as required, by
 following references that exist from one piece of information to the next.
@@ -178,7 +178,7 @@ you can do the following:
 <li><i>operation</i>: Ask the clerk to perform an action or procedure on papers from one or more of the folders - for example, averaging numbers across patients, producing a summary record, or perform a complex search just by ticking a box on a requisition saying "do that one"</li>
 </ul>
 <p>
-EHRs and other systems may present a more sophisticated interface to their end users, but behind the scenes they're all
+EHRs and other systems may present a more sophisticated interface to their end users, but behind the scenes they are all
 making these same types of requests to the file clerk.
 </p>
 
@@ -186,14 +186,14 @@ making these same types of requests to the file clerk.
 <h4>Documents</h4>
 <p>
 Documents are a familiar mechanism for sharing information in the healthcare space.  They are useful whenever
-there's a desire to guide how a consumer of information will navigate it and there's a need to have a "frozen" view
+there is a desire to guide how a consumer of information will navigate it and there is a need to have a "frozen" view
 of information that can be reliably retrieved even years in the future.  Examples of document-like things in
 healthcare include discharge summaries and lab reports.
 </p>
 <p>
-In FHIR, there's a special resource called <a href="composition.html">Composition</a> that acts as the "cover page"
+In FHIR, there is a special resource called <a href="composition.html">Composition</a> that acts as the "cover page"
 for a document.  It identifies the title, author date, relevant patient and the table of contents.  A FHIR document
-can be thought of as a set of sheets (Resource <i>instances</i>) stacked together with a title page on top that's stapled
+can be thought of as a set of sheets (Resource <i>instances</i>) stacked together with a title page on top that is stapled
 together.  That stapled collection can then be stored or passed around, conveying a complete set of information at
 once.
 </p>
@@ -205,13 +205,13 @@ Much healthcare information exchange happens using a messaging paradigm.  In mes
 from one system to another, typically triggered by an event in the sender system.  For example,
 a patient being admitted, a lab test being ordered, a drug being administered, the clock striking 12:00 or someone pressing a button.  The message serves to notify the receiver that the event occurred as well as
 provide details about any existing data that was modified or new data that was created.  Typically
-receiving a message means there's an expectation that the receiving system will "do something" in response.
+receiving a message means there is an expectation that the receiving system will "do something" in response.
 </p>
 <p>A message might request that a lab order be
 fulfilled or notify a system that two patient records have been merged or that a patient has been transferred from one bed to
 another.  A message is similar to a document in that it collects resources together, however for a message, the
 "cover page" is a <a href="messageheader.html">MessageHeader</a> that acts as a requisition.  And rather than using a staple, the
-resources are joined together with a paper-clip and there's no expectation that the receiving system will store the
+resources are joined together with a paper-clip and there is no expectation that the receiving system will store the
 contents of the message exactly as received, if at all.
 </p>
 
@@ -222,7 +222,7 @@ Services can be thought of as a light-weight way of doing messaging.  Rather tha
 note is attached to the front of a resource.  And sometimes rather than sending a full piece of paper, the relevant
 pieces are cut out and sent as fragments.  The response to a requisition is a similarly paper-clipped bundle of resource
 instances.  Services are likely to be used for things like decision support. e.g., "<i>Is there a problem with prescribing medication
-X for patient Y?</i>" or "<i>What's the recommended care plan for a patient with conditions A, B and C?</i>"
+X for patient Y?</i>" or "<i>What is the recommended care plan for a patient with conditions A, B and C?</i>"
 </p>
 
 <a name="Approaching"></a>
@@ -248,7 +248,7 @@ found in the following modules:
 </ul>
 <p>
 Instructions on how to interpret the information found on the resource pages can be found <a href="formats.html">here</a>.  The
-<i>Logical table</i> or the <i>UML</i> views are likely to be easiest to understand.  Don't forget to look at the examples
+<i>Logical table</i> or the <i>UML</i> views are likely to be easiest to understand.  Do not forget to look at the examples
 tab for an idea of what kind of information can be expressed.  Seeing how elements are used to convey real data is often more
 useful than just looking at definitions.  Also, look at the Profiles tab to see examples of how different resources can be
 constrained for use in particular contexts.

@@ -45,7 +45,7 @@ extensions.  The use of extensions is what allows the FHIR specification to reta
 simplicity for everyone.
 </p>
 <p>
-To make the use of extensions safe and managable, there is
+To make the use of extensions safe and manageable, there is
 strict governance applied to the definition and use of extensions. Although
 any implementer can define and use extensions, there is a set of requirements
 that must be met as part of their use and definition.
@@ -291,20 +291,20 @@ by a fake organization, and not appropriate for re-use by implementers.
 Primitive datatypes can carry extensions. The extensions may appear in place of the value of the primitive datatype. 
 The <a href="xml.html#primitive">XML</a>, <a href="json.html#primitive">JSON</a> and <a href="rdf.html#primitiveExtension">RDF</a> pages describe how this 
 looks in those respective formats.
-Implementers should be aware that a mandatory primitive datatype (i.e., mininum cardinality=1) may
-be present with extensions but no value. Type use case are extensions such as 
+Implementers should be aware that a mandatory primitive datatype (i.e., minimum cardinality = 1) may
+be present with extensions but no value. Typical use cases are extensions such as
 <a href="[%extensions-location%]StructureDefinition-data-absent-reason.html">DataAbsentReason</a>,
 <a href="[%extensions-location%]StructureDefinition-iso21090-nullFlavor.html">nullFlavor</a> and
 <a href="[%extensions-location%]StructureDefinition-cqf-expression.html">expression</a>.
 </p>
 <p>
 However, the use of an extension such as <a href="[%extensions-location%]StructureDefinition-data-absent-reason.html">DataAbsentReason</a> 
-cannot be used to bypass a required binding requirements.
+cannot be used to bypass required binding requirements.
 </p>
 <p>
 Note that this restriction also applies to extensible bindings on Coding and CodeableConcept datatypes.
 The use of an extension such as <a href="[%extensions-location%]StructureDefinition-data-absent-reason.html">DataAbsentReason</a> 
-cannot be used to bypass a required or extensible binding requirements.  For example, if a value set includes
+cannot be used to bypass required or extensible binding requirements.  For example, if a value set includes
 the concept of "unknown", then a <a href="[%extensions-location%]StructureDefinition-data-absent-reason.html">DataAbsentReason</a>  of "unknown" 
 cannot be sent without sending a Coding with the "unknown" concept.  
 (In which case also sending an 'unknown' code would be inappropriate and unnecessary.)

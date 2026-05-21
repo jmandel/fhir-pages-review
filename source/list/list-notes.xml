@@ -4,15 +4,13 @@
 <h2>Querying Lists vs. the underlying resources</h2>
 <p>
 When a client system is interested in a patient's medications, allergies, problems, 
-family history or other information typically handled via <b>List</b>, they have three options:
+family history or other information typically handled via <b>List</b>, they have two options:
 </p>
 <ul>
-  <li>They can query for List instances of the appropriate type; or </li>
+  <li>They can query for List instances of the appropriate type; or</li>
   <li>They can query against the resource endpoint for the resources that make up the list
     (e.g. <a href="allergyintolerance.html">AllergyIntolerance</a>, <a href="condition.html">Condition</a>
-    <a href="medicationstatement.html">MedicationStatement</a>, etc.), possibly filtering by time, etc.</li>
-  <li>They can query against the resource endpoint, requesting one of the 
-  <a href="lifecycle.html#current">Current</a> resource lists</li>
+    <a href="medicationstatement.html">MedicationStatement</a>, etc.), possibly filtering by time, status, category, etc.</li>
 </ul>
 <p>
 Querying directly against the clinical resource endpoints will provide an un-curated view of information.  
@@ -30,10 +28,9 @@ that the list author's notion of "current" or "relevant" may differ from the per
 the query.  Also, there's the challenge that multiple lists may exist, with different author and different perspectives
 </p>
 <p>
-The <a href="lifecycle.html#current">Current</a> resource lists get around the problem
-of multiple lists and make it clear which list is considered authoritative, but not all systems will necessarily
-support this capability, and there's still the possibility that the list won't be completely up-to-date or will
-exclude information that is of interest to the querying system.
+The core specification previously defined a small set of functional "current resource list" literals, but that
+guidance has been removed due to lack of implementation experience and feedback. Implementations that need
+standardized current-list behavior should define it in an implementation guide or other extension to the FHIR API.
 </p>
 <p>
 There's no right and wrong way to retrieve allergy, medication and other such information.  Sometimes retrieving

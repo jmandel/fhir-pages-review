@@ -56,7 +56,7 @@
  </concept>
  <concept>
   <code value="current"/>
-  <definition value="My system manages lists of [current resources](lifecycle.html#current) correctly"/>
+  <definition value="My system documents how [Lists](list.html) of current resources are curated and retrieved"/>
  </concept>
  <concept>
   <code value="error-checks"/>

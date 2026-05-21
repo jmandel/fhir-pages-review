@@ -76,9 +76,9 @@ in order to support consistent definitions for schema and UML derived code.
                 <a href="resource.html#simple-tags">tag</a> on the resource that indicates the request is intended to be acted upon, not merely stored.</li>
             <li>The filler synchronously responds with a "201" indicating that they have received and stored (created) the resource on their system</li>
             <li>At some later point, the filler POSTs an 'event' resource (e.g., <a href="medicationdispense.html">MedicationDispense</a>,
-                <a href="diagnosticreport.html">DiagosticReport</a>, <a href="encounter.html">Encounter</a>, etc.) to the appropriate resource endpoint on the placer system, including a <code>basedOn</code> link to the 'request' resource that the action
+                <a href="diagnosticreport.html">DiagnosticReport</a>, <a href="encounter.html">Encounter</a>, etc.) to the appropriate resource endpoint on the placer system, including a <code>basedOn</code> link to the 'request' resource that the action
                 was performed in fulfillment of.</li>
-            <li>The placer system synchronously responds with a "201" indicating they've received and store (created) the resource on their system</li>
+            <li>The placer system synchronously responds with a "201" indicating they've received and stored (created) the resource on their system</li>
         </ol>
         <h4>Benefits</h4>
         <ul>
@@ -88,7 +88,7 @@ in order to support consistent definitions for schema and UML derived code.
         <h4>Limitations</h4>
         <ul>
             <li>Can only use when requesting fulfillment (can't use to request status change or other updates)</li>
-            <li>Placer and filler must be able to communicate directly (i.e., know each other's respective endpoints), must each have a FHIR server, and must have "write" permissions to each other's servers. This could become unmanagable if there are a
+            <li>Placer and filler must be able to communicate directly (i.e., know each other's respective endpoints), must each have a FHIR server, and must have "write" permissions to each other's servers. This could become unmanageable if there are a
                 large (or dynamic) number of placers and fillers that need to communicate</li>
             <li>No indication of agreement to act on the request</li>
             <li>There's no ability to negotiate fulfillment - no ability to say "no"</li>
@@ -109,10 +109,10 @@ in order to support consistent definitions for schema and UML derived code.
         <h4>Steps</h4>
         <ol>
             <li>Placer system creates a 'request' resource (e.g., ServiceRequest etc.) by a system action or a POST on either its own system or a third-party queue server system and places an "actionable" tag on the resource
-                that indicates the request is intended to be acted upon. The request explicitly identifies the intended fullfiller</li>
+                that indicates the request is intended to be acted upon. The request explicitly identifies the intended fulfiller</li>
             <li>The filler system uses polling (or a subscription) at the placer or queue server system to see if there are any "new" requests that: are tagged as "actionable", have the filler identified as the intended performer, and are a type of request
                 "of interest" to the filler.</li>
-            <li>At some later point, the filler creates an 'event' resource (e.g., MedicationDispense, DiagosticReport, Encounter, etc.) via a system action, or a POST on either its own system, the same queue server as the request was placed on, or some alternate
+            <li>At some later point, the filler creates an 'event' resource (e.g., MedicationDispense, DiagnosticReport, Encounter, etc.) via a system action, or a POST on either its own system, the same queue server as the request was placed on, or some alternate
                 queue server, including a link to the 'request' resource that the action was performed in fulfillment of</li>
             <li>The placer system uses polling (or a subscription) to the filler or queue server system to see if there are any "new" events that are tied to any outstanding requests the placer has initiated</li>
         </ol>
@@ -185,7 +185,7 @@ in order to support consistent definitions for schema and UML derived code.
         <ol>
             <li>Placer may create and store a Request resource on their own system or a queue server.</li>
             <li>Placer invokes a service on the filler system saying "please fulfill this order", including the content or a reference to the request resource and any other relevant data</li>
-            <li>Filler system responds (synchronously if using HTTP, but may be asynchronous if using SOAP or other transport mechanisms) with conformation of receipt and, optionally indication of intention to fulfill and/or results</li>
+            <li>Filler system responds (synchronously if using HTTP, but may be asynchronous if using SOAP or other transport mechanisms) with confirmation of receipt and, optionally indication of intention to fulfill and/or results</li>
             <li></li>
         </ol>
         <h4>Benefits</h4>
@@ -217,7 +217,7 @@ in order to support consistent definitions for schema and UML derived code.
         <h4>Querying the status of a workflow using services</h4>
         <ol>
             <li>Placer invokes a "what's the status of this order" service, passing the request business identifier or URL of the request</li>
-            <li>Services responds with a Task showing the current state of the fulfillment of the request</li>
+            <li>Service responds with a Task showing the current state of the fulfillment of the request</li>
         </ol>
 
         <h4>Cancellation of a Task using REST - placer owns</h4>

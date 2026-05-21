@@ -243,6 +243,14 @@ sometimes in particular contexts of use. Additional bindings have the following 
 </table>
 
 <p>
+If a binding is present on an element with multiple types, the binding applies to all types that are bindable.
+If there is a need to define type-specific bindings, they can be expressed using type-specific constraints on the
+choice element (see <a href="elementdefinition.html#typesx">Constraining elements with a choice of Type</a>),
+including <a href="elementdefinition-definitions.html#ElementDefinition.binding.additional">additional bindings</a>
+where appropriate.
+</p>
+
+<p>
 It's possible for there to be multiple applicable required bindings to non-overlapping value sets
 If the data type is CodeableConcept or CodeableReference, then that would mean that multiple Codings
 are needed to satisfy the bindings. For other data types, this would be an error (in way or another).

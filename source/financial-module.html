@@ -461,7 +461,7 @@ Deferred responses, those which could not be returned in real-time, and those re
 <a name="3-tier"></a>
 <h3>3-Tier Line Item Hierarchy</h3>
 <p>
-While most current eClaim data models current only support a single tier structure for line items, that is there is only a list of 'n' line items
+While most current eClaim data models currently only support a single tier structure for line items, that is, there is only a list of 'n' line items
 to support exchanging multiple services where complex relations between line items are expressed through business rules such as 'put the professional fee
 line item before the lab/device/service line item', the FHIR claim-related resources (Claim, ClaimResponse and ExplanationOfBenefit) all support a 3-tier
 structure, as illustrated in the diagram below. The tiers are:
@@ -478,8 +478,8 @@ structure, as illustrated in the diagram below. The tiers are:
     </div>
 
 <p>
-The base FHIR specification provides for an unlimited numer of .items and within each .item and unlimited number or .details, and similarly 
-and unlimited number of .subDetails within each .detail. It is up to the implementation guides and profiles to determine when .details and .subDetails are permitted
+The base FHIR specification provides for an unlimited number of .items and within each .item an unlimited number of .details, and similarly
+an unlimited number of .subDetails within each .detail. It is up to the implementation guides and profiles to determine when .details and .subDetails are permitted
  and the allowable numbers of .items, .details and .subDetails.
 </p>
 
@@ -493,8 +493,8 @@ guide should clarify whether line items are inclusive or exclusive of tax.
 </p>
 <p>
 For jurisdictions where tax is applied per line item/detail/sub-detail etc. a single tax element shall be added to the respective 
-strictures for .item, ,item.detail, .item.detail.subdetail and similarly in the addItem structure of the Claim, ClaimResponse and 
-ExplanationOfBenefit resources. The Tax element contains the total of any taxes and extensions may be used to breakdown the Tax should 
+structures for .item, .item.detail, .item.detail.subDetail and similarly in the addItem structure of the Claim, ClaimResponse and
+ExplanationOfBenefit resources. The Tax element contains the total of any taxes and extensions may be used to break down the Tax should
 that be required. Therefore: .net= (.quantity * .unitPrice * .factor) + .tax. The total tax may be reflected in the resource.total 
 structure if appropriate.
 </p>

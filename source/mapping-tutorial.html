@@ -558,13 +558,13 @@ also passed back to the host application for it to determine how to represent th
 <a name="step14"></a>
 <h3>Step #14: Multiple structures #2</h3>
 <p>
-For our second example, we're going to look at the reverse: where  multiple input structures create a single input structure.
+For our second example, we're going to look at the reverse: where multiple source structures create a single target structure.
 </p>
 <table>
   <tr><td><b>Source Structure</b></td><td><b>Target Structure</b></td></tr>
   <tr><td><pre>
     TLeft
-      ptr : Resource(TLeft2) [0..*]
+      item : Resource(TLeft2) [0..*]
 
     TLeft2
       f2 : String [0..*];
@@ -572,17 +572,18 @@ For our second example, we're going to look at the reverse: where  multiple inpu
     TRight
       f2 : String [1..*];
   </pre></td></tr>
-  <tr><td colspan="2">The left instance is transformed to the right instance finding each ptr reference, getting
-   its value for f1, and adding this in tgt.f2</td></tr>
+  <tr><td colspan="2">The left instance is transformed to the right instance by finding each inline item resource, getting
+   its value for f2, and adding this in tgt.f2</td></tr>
 </table>
 <p>
-The first task of the map is to ask the application host to find the structure
-identified by src.ptr, and create a variable for it
+The first task of the map is to create a variable for each inline source resource at <code>src.item</code>.
+This example uses <code>Resource(TLeft2)</code>, not <code>Reference(TLeft2)</code>; resolving references
+is a host/application concern and is not implied by this syntax.
 </p>
 <pre>
-  src.ptr as t then {
-    t.f2 -> tgt.f2
-  }
+  src.item as t then {
+    t.f2 -> tgt.f2;
+  };
 </pre>
 
 

@@ -51,8 +51,8 @@ effective FHIR implementation, providing a roadmap on how to optimize your imple
 most effective.
 </p>
 <p>
-This section is being included as FHIR offers a highly flexible framework for interoperability that can be deployed that
-can be used in a variety of different ways, and in ways that have the potential to hinder interoperability if not done
+This section is being included as FHIR offers a highly flexible framework for interoperability that can be deployed and
+used in a variety of different ways, and in ways that have the potential to hinder interoperability if not done
 thoughtfully or consistently.  Use of SOA patterns and approaches can mitigate this risk, limiting the potential liability
 resulting from the extreme flexibility of FHIR and fostering an overall framework that leads to deployment and consistency.
 SOA provides guidance for how components interact, how to partition responsibilities, and how to manage workflows among
@@ -303,7 +303,7 @@ may arise.
 <p>
 The FHIR specification does not specifically address error handling between and across servers and clients. When
 implementing within larger or more complex environments, particularly in situations where multiple FHIR servers may be
-involved (especially if they are provided by different vendors/implementations), error handing and management can quickly
+involved (especially if they are provided by different vendors/implementations), error handling and management can quickly
 become complex and untenable.
 </p>
 <p>
@@ -343,7 +343,7 @@ At present, to support this complexity within a FHIR setting without the use of 
 manually coded, either by having a directed sequence of calls, or by creating an independent capability effectively acting
 as an orchestrator. This can be supported within FHIR exclusively, but all the steps and corresponding state management
 would need to be done by hand. FHIR Batch provides some of this capability, allowing for aggregation of multiple steps, but
-does not necessarily support the event processing needed in complex.
+does not necessarily support the event processing needed in complex workflows.
 </p>
 <p>
 <b>Security</b>.  Security is inherently a dimension of any enterprise SOA architecture, meaning that the responsibility within a

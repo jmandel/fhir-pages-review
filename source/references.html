@@ -402,14 +402,14 @@ then any application looking for the correct version SHALL first look through th
 when resolving the reference. If no matching version is found in the package or its dependencies, the application
 can then look through any other resources it has available. This rule applies even once the resource is removed 
 from the package. Systems could consider using the 
-<a href="http://hl7.org.fhir/extensions/StructureDefinition-package-source.html">package-source extension</a> to
+<a href="https://hl7.org/fhir/extensions/StructureDefinition-package-source.html">package-source extension</a> to
 track which resources came from which packages to support this.
 </p>
 <p>
 Some contexts of use require that applications consult a manifest that provides a default or mandatory version to 
 use for each canonical resource. In these contexts, the application SHALL use the version specified in the manifest
 when resolving the reference. This specification itself defines no such contexts, but implementation guides 
-based on this specification can detail how a manifest is applied to any particular context of us. Two examples
+based on this specification can detail how a manifest is applied to any particular context of use. Two examples
 of use of manifests are the <a href="https://build.fhir.org/ig/HL7/crmi-ig">CRMI</a> IG, and in the 
 <a href="https://build.fhir.org/ig/HL7/fhir-tx-ecosystem-ig">terminology ecosystem</a>, which both 
 use a <a href="parameters.html">Parameters</a> resource for this purpose. Typically, these manifests 
@@ -478,9 +478,6 @@ the fallback approach, but may choose some other approach.
 The following resources have <a href="canonicalresource.html">canonical URLs</a> and are allowed to be the target of references to a canonical URLs:
 </p>
 [%canonical-resources%]
-<p>
-In addition, some types of <a href="resource.html#additional">Additional Resources</a> 
-</p>
 <p>
 A few elements that have references to canonical URLs have a <a href="elementdefinition-definitions.html#ElementDefinition.type.targetProfile">targetProfile</a> of <code>http://hl7.org/fhir/StructureDefinition/Resource</code>,
 which is shown as canonical(Any) in this specification. Such references SHALL only reference one of these types of resources.

@@ -198,8 +198,8 @@ Patient.name.given.getValue().is(System.string)
 This also applies to e.g. Resource.id:
 </p>
 <pre class="fhirpath">
-Patient.id is System.String
-(Patient.id is FHIR.id).not
+Patient.id is FHIR.id
+(Patient.id is System.String).not()
 </pre>
 <p>
 As shown, all FHIR primitives have the operation <code>getValue()</code> defined (see below)

@@ -79,7 +79,7 @@ LOINC system, the version of LOINC used for the definition, and the display assi
  <tr><td><a href="datatypes.html#code">code</a><a name="code"></a></td><td>The instance represents the <i>code</i> only. The <i>system</i> is implicit - it is defined as part of the definition of the element, and not carried in the instance. </td></tr>
  <tr><td><a href="datatypes.html#Coding">Coding</a><a name="Coding"></a></td><td>A datatype that has a <i>code</i> and a <i>system</i> element that identifies where the definition of the code comes from</td></tr>
  <tr><td><a href="datatypes.html#CodeableConcept">CodeableConcept</a><a name="CodeableConcept"></a></td><td>A type that represents a concept by plain text and/or one or more <code>coding</code> elements (See the <a href="datatypes.html#CodeableConcept">datatype notes</a> for a discussion of code translations and using text in CodeableConcept)</td></tr>
- <tr><td><a href="references.html#CodeableReference">CodeableReference</a><a name="CodeableReference"></a></td><td>A type that can have either a reference to another resource, or a to a concept using a <a href="datatypes.html#CodeableConcept">CodeableConcept</a></td></tr>
+ <tr><td><a href="references.html#CodeableReference">CodeableReference</a><a name="CodeableReference"></a></td><td>A type that can have either a reference to another resource, or a concept using a <a href="datatypes.html#CodeableConcept">CodeableConcept</a></td></tr>
  <tr><td colspan="2">In addition, the following datatypes also carry coded values, or content that can be treated as a code and bound to a valueset:</td></tr>
  <tr><td><a href="datatypes.html#Quantity">Quantity</a><a name="Quantity"></a></td><td>The instance has <i>system</i> and <i>code</i> elements for carrying a code for the type of unit, and these can be bound to a value set</td></tr>
  <tr><td><a href="datatypes.html#string">string</a><a name="string"></a></td><td>The instance carries a string. In some cases, applications may wish to control the set of valid strings for a particular element, so the string value can be treated as a coded element (like <code>code</code>)</td></tr>
@@ -243,9 +243,9 @@ sometimes in particular contexts of use. Additional bindings have the following 
 </table>
 
 <p>
-It's possible for there to be multiple applicable required bindings to non-overlapping value sets
+It's possible for there to be multiple applicable required bindings to non-overlapping value sets.
 If the data type is CodeableConcept or CodeableReference, then that would mean that multiple Codings
-are needed to satisfy the bindings. For other data types, this would be an error (in way or another).
+are needed to satisfy the bindings. For other data types, this would be an error in one way or another.
 </p>
 
 	
@@ -615,36 +615,36 @@ For clarity, this table summarizes the rules around extensibility for each binda
 <tr><td>CodeableConcept</td><td> 
 <ol>
 <li>a Coding drawn from the ValueSet is present, or</li>
-<li>a Coding that represents a concept inexpressable by the ValueSet is present, or</li>
-<li>CodeableConcept.text present with no Codings, or</li>
-<li>any extension is present that conveys an alternative concept inexpressable by the ValueSet</li>
+<li>a Coding that represents a concept inexpressible by the ValueSet is present, or</li>
+<li>CodeableConcept.text is present with no Codings, or</li>
+<li>any extension is present that conveys an alternative concept inexpressible by the ValueSet</li>
 </ol>
 </td></tr>
 <tr><td>Coding </td><td> 
 <ol>
 <li>a Coding drawn from the ValueSet is present, or</li>
-<li>a Coding that represents a concept inexpressable by the ValueSet is present, or</li>
-<li>any extension is present that conveys an alternative concept inexpressable by the ValueSet</li>
+<li>a Coding that represents a concept inexpressible by the ValueSet is present, or</li>
+<li>any extension is present that conveys an alternative concept inexpressible by the ValueSet</li>
 </ol>
 </td></tr>
 <tr><td>Quantity </td><td> 
 <ol>
 <li>Quantity.code and Quantity.system are from the ValueSet, or</li>
-<li>Quantity.code and Quantity.system represents a concept inexpressable by the ValueSet is present, or</li>
-<li>any Quantity.extension is present that conveys an alternate unit concept inexpressable by the ValueSet</li>
+<li>Quantity.code and Quantity.system represent a concept inexpressible by the ValueSet, or</li>
+<li>any Quantity.extension is present that conveys an alternate unit concept inexpressible by the ValueSet</li>
 </ol>
 </td></tr>
 <tr><td>uri, string </td><td> 
 <ol>
   <li>a value drawn from the ValueSet is present, or</li>
-  <li>A value expressing a concept inexpressable by the ValueSet is present</li>
-  <li>any extension is present that conveys an alternative concept inexpressable by the ValueSet (e.g., if a datatype other than URI needs to be conveyed)</li>
+  <li>a value expressing a concept inexpressible by the ValueSet is present, or</li>
+  <li>any extension is present that conveys an alternative concept inexpressible by the ValueSet (e.g., if a datatype other than URI needs to be conveyed)</li>
 </ol>
 </td></tr>
 <tr><td>code </td><td> 
 <ol>
 <li>a value drawn from the ValueSet is present, or</li>
-<li>any extension is present that conveys an alternative concept inexpressable by the ValueSet</li>
+<li>any extension is present that conveys an alternative concept inexpressible by the ValueSet</li>
 </ol>
 </td></tr>
 </table>

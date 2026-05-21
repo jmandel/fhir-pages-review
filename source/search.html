@@ -3253,6 +3253,7 @@ Notes:
   <li>A relative reference resolving to the same value as a specified absolute URL, or vice versa, qualifies as a match.</li>
   <li><span class="fhir-conformance">If a reference value is a non-versioned relative reference (e.g., does not contain <code>[url]</code> or <code>_history/[version]</code> parts), the search 
     SHOULD match instances that match the reference in it contains a versioned reference.</span></li>
+  <li>Instead of <code>Reference.reference</code>, some elements might instead contain the <a href="references.html#additional"><code>alternate-reference</code> extension</a>. <span class="fhir-conformance">Systems SHOULD support indexing and searching against content found in this extension as well, unless constraints ensure that the extension is never present.</span></li>
 </ul>
 </p>
 <p>

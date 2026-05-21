@@ -588,25 +588,25 @@ POST [base]/ValueSet/$validate-code
 [other headers]
 
 {
-  "ResourceType" : "Parameters",
+  "resourceType" : "Parameters",
   "parameter" : [
     {
-    "name" : "coding",
-    "valueCodeableConcept" : {
-      "coding" : {
-        "system" : "http://loinc.org",
+      "name" : "codeableConcept",
+      "valueCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://loinc.org",
           "code" : "1963-8",
-      "display" : "test"
+          "display" : "test"
+        }]
+      }
+    },
+    {
+      "name" : "valueSet",
+      "resource": {
+        "resourceType" : "ValueSet",
+        "url" : "http://example.org/fhir/ValueSet/example"
       }
     }
-  },
-  {
-    "name" : "valueSet",
-    "resource": {
-      "resourceType" : "ValueSet",
-    [etc.]
-    }
-  }
   ]
 }
 </pre>
@@ -718,7 +718,7 @@ HTTP/1.1 200 OK
     {
     "name" : "outcome",
     "valueCode" : "subsumes"
-  },
+  }
   ]
 }
 </pre>
@@ -743,18 +743,18 @@ POST [base]
 [other headers]
 
 {
-  "ResourceType": "Bundle",
+  "resourceType": "Bundle",
   "type": "batch",
   "entry": [{
     "request": {
-      "method": "Get",
+      "method": "GET",
       "url": "ValueSet/$validate-code?system=http://loinc.org&amp;code=2324-4&amp;uri=urn:oid:1.2.3.4.6"
     }
   },
   {
     "request": {
       "method": "GET",
-      "url": "ValueSet/$validate-code?system=http://snomed.info/sct&amp;codes=22298006&amp;uri=urn:oid:1.2.3.4.7"
+      "url": "ValueSet/$validate-code?system=http://snomed.info/sct&amp;code=22298006&amp;uri=urn:oid:1.2.3.4.7"
     }
   }]
 }
@@ -768,7 +768,7 @@ HTTP/1.1 200 OK
 [other headers]
 
 {
-  "ResourceType": "Bundle",
+  "resourceType": "Bundle",
   "type": "batch-response",
   "entry": [{
     "resource": {
@@ -798,8 +798,9 @@ HTTP/1.1 200 OK
         "name": "display",
         "valueString": "Myocardial infarction"
       }]
-    }]
-  }
+    }
+  }]
+}
 </pre>
 
 </div>
@@ -836,9 +837,9 @@ Translate from FHIR Composition status to <a href="https://www.hl7.org/implement
 <a href="cm-composition-status-v3.html">this defined concept map</a>):
 </p>
 <pre class="http">
-GET [base]/ConceptMap/$translate?system=http://hl7.org/fhir/composition-status
-  &amp;code=preliminary&amp;source=http://hl7.org/fhir/ValueSet/composition-status
-  &amp;target=http://terminology.hl7.org/ValueSet/v3-ActStatus
+GET [base]/ConceptMap/$translate?sourceSystem=http://hl7.org/fhir/composition-status
+  &amp;sourceCode=preliminary&amp;sourceScope=http://hl7.org/fhir/ValueSet/composition-status
+  &amp;targetScope=http://terminology.hl7.org/ValueSet/v3-ActStatus
 </pre>
 <p>
 The server responds with validation information:
@@ -858,7 +859,7 @@ HTTP/1.1 200 OK
       "name" : "outcome",
       "valueCoding" : {
         "system" : "http://terminology.hl7.org/CodeSystem/v3-ActStatus",
-        "code" : "active",
+        "code" : "active"
       }
     }
   ]
@@ -886,20 +887,22 @@ POST [base]
 [other headers]
 
 {
-  "ResourceType": "Bundle",
+  "resourceType": "Bundle",
   "type": "batch",
   "entry": [{
     "resource": {
-      "ResourceType": "Parameters",
+      "resourceType": "Parameters",
       "parameter": [{
-        "name": "concept",
+        "name": "sourceCodeableConcept",
         "valueCodeableConcept": {
-          "system": "http://loinc.org",
-          "code": "2324-4"
+          "coding": [{
+            "system": "http://loinc.org",
+            "code": "2324-4"
+          }]
         }
       },
       {
-        "name": "target",
+        "name": "targetScope",
         "valueUri": "urn:oid:1.2.3.4.6"
       }]
     },
@@ -910,26 +913,27 @@ POST [base]
   },
   {
     "resource": {
-      "ResourceType": "Parameters",
+      "resourceType": "Parameters",
       "parameter": [{
-        "name": "concept",
+        "name": "sourceCodeableConcept",
         "valueCodeableConcept": {
-          "system": "http://snomed.info/sct",
-          "code": "22298006"
+          "coding": [{
+            "system": "http://snomed.info/sct",
+            "code": "22298006"
+          }]
         }
       },
       {
-        "name": "target",
+        "name": "targetScope",
         "valueUri": "urn:oid:1.2.3.4.7"
       }]
     },
-    {
-      "request": {
-        "method": "POST",
-        "url": "ConceptMap/$translate"
-      }
-    }]
-  }
+    "request": {
+      "method": "POST",
+      "url": "ConceptMap/$translate"
+    }
+  }]
+}
 </pre>
 <p>
 The server responds with a series of translation outcomes:
@@ -939,7 +943,7 @@ HTTP/1.1 200 OK
 [other headers]
 
 {
-  "ResourceType": "Bundle",
+  "resourceType": "Bundle",
   "type": "batch-response",
   "entry": [{
     "resource": {
@@ -964,10 +968,10 @@ HTTP/1.1 200 OK
       {
         "name": "outcome",
         "valueCodeableConcept": {
-          "coding": {
+          "coding": [{
             "system": "http://example.com/codesystems/example",
             "code": "xxxx"
-          }
+          }]
         }
       }]
     }

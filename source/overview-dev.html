@@ -262,7 +262,7 @@ Submit a new patient to the server, and ask it to store the patient with an id o
 Notes:
 </p>
 <ul>
-  <li><b>/Patient</b> (line 1) - the manager for all patients - use the name of the type of resource</li>
+  <li><b>/base/Patient</b> (line 1) - the manager for all patients - use the name of the type of resource</li>
   <li><b>Authorization</b> (line 2) - see <a href="security.html">Security for FHIR</a></li>
   <li><b>Accept, Content-Type</b> (lines 3-4) - the content type for all FHIR resources as represented in JSON (or application/fhir+xml for the XML version). FHIR resources are always represented in UTF-8</li>
   <li><b>id</b> - The client does not need to provide an id for a resource that is being created - the server will assign one. If the client assigns one, the server will overwrite it</li>
@@ -370,7 +370,7 @@ Here's an example.
 Notes:
 </p>
 <ul>
-  <li><b>347</b> (line 1) - The id of the resource that is being fetched</li>
+  <li><b>f001</b> (line 1) - The id of the resource that is being fetched</li>
   <li><b>_format=xml</b> (line 1) - this is another method for clients to indicate the desired response format, in addition to using the accept header, and is useful for clients that don't have access to the HTTP Headers (e.g., XSLT transforms) (see <a href="http.html#mimetypes">Mime Types</a>)</li>
   <li><b>cache control</b> (line 4) - Cache control is important, though FHIR itself says nothing about it - see <a href="http://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html">http://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</a> or <a href="https://www.mnot.net/cache_docs/">https://www.mnot.net/cache_docs/</a></li>
 </ul>
@@ -392,7 +392,7 @@ The response to a GET contains the Resource.
 <code> </code>
 <code>&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</code>
 <code>&lt;Patient xmlns=&quot;http://hl7.org/fhir&quot;&gt;</code>
-<code>  &lt;id value=&quot;347&quot;/&gt;</code>
+<code>  &lt;id value=&quot;f001&quot;/&gt;</code>
 <code>  &lt;meta&gt;</code>
 <code>    &lt;versionId value=&quot;1&quot;/&gt;</code>
 <code>    &lt;lastUpdated value=&quot;2014-08-17T15:43:30Z&quot;/&gt;</code>
@@ -522,7 +522,7 @@ Here is an example of updating a patient:
 <code> </code>
 <code>{</code>
 <code>  "resourceType": "Patient",</code>
-<code>  "id" : "347",</code>
+<code>  "id" : "f001",</code>
 <code>  "meta" : {</code>
 <code>    "versionId" : "1",</code>
 <code>    "lastUpdated" : "2014-08-18T15:43:30Z"    </code>
@@ -537,7 +537,7 @@ Notes:
 </p>
 <ul>
   <li><b>resourceType</b> (line 1) - "Patient" in the URL must match the resource type in the resource (line 9)</li>
-  <li><b>resource id</b> (line 1, "347") - This must match the id in the resource (line 10)</li>
+  <li><b>resource id</b> (line 1, "f001") - This must match the id in the resource (line 10)</li>
   <li><b>If-Match</b> (line 6) - if this is provided, it must match the value in meta.versionId (line 12), and the server must check the version integrity, or return 412 if it doesn't support versions</li>
   <li><b>meta.lastUpdated</b> (line 13) - This value is ignored, and will be updated by the server (mostly, but not always, if the server does not support versioning)</li>
   <li><b>resource content</b> (line 14) - Not shown here, the same as Patient above</li>

@@ -96,7 +96,7 @@ There are a few base rules that apply for all operations:
      <code>resolve()</code> SHALL only be used to refer to contained resource within the resource being patched.
      Servers SHALL NOT allow patch operations to alter other resources than the nominated target, and SHOULD return an error if the patch operation tries</li>
  <li>The type of the value must be correct for the place at which it will be added/inserted. Servers SHALL return an error if the type is wrong</li>
- <li>Servers SHALL return an error if the outcome of the patch operation is a not a valid resource</li>
+ <li>Servers SHALL return an error if the outcome of the patch operation is not a valid resource</li>
  <li>Except for the delete operation, it is an error if no element matches the specified path</li>
  <li>Operations are applied in order, with each operation applied to the result of the previous patch operation</li>
 </ul>

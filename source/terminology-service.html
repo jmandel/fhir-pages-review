@@ -71,14 +71,14 @@ A FHIR terminology service SHALL support:
 </ul>
 <a name="operations"></a>
 <h4>Terminology Service Operations</h4>
-A FHIR Terminology Service SHALL support the following operations with the associated level and required input parameters:
+A FHIR Terminology Service SHALL support the following operations with the associated invocation levels and input parameters that must be supported:
 <table class="grid">
   <tr>
     <td><b>Operation</b></td>
     <td><b>System Level</b></td>
     <td><b>Type Level</b></td>
     <td><b>Instance Level</b></td>
-    <td><b>Required input parameters</b></td>
+    <td><b>Input parameters that must be supported</b></td>
   </tr>
   <tr>
     <td><a href="codesystem-operation-lookup.html">CodeSystem-lookup</a></td>
@@ -159,7 +159,7 @@ A FHIR Terminology Service SHALL support the following operations with the assoc
       <ul>
         <li><code>url</code></li>
         <li><code>sourceCode</code></li>
-        <li><code>system</code></li>   
+        <li><code>sourceSystem</code></li>
         <li><code>targetCode</code></li>   
         <li><code>targetSystem</code></li>   
       </ul>

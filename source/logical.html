@@ -26,6 +26,9 @@ Logical models contain data elements (entities and attributes) and their constra
 <p>Although FHIR logical models use FHIR for their representation, this does not imply that the logical models represent or are attached to FHIR resources. 
 Logical models are abstract data structures, normally defined for a given purpose, which can be instantiated into one or more "physical" FHIR resources (or profiles) to be implemented in data exchange. But they can also be implemented in other standards.
 </p>
+<p>
+Logical-model-shaped instances are not FHIR resources solely because their structure is defined using FHIR artifacts. This specification does not define regular FHIR RESTful CRUD endpoints for logical models. If logical-model instances are exchanged directly, that interface is outside the regular FHIR RESTful resource model unless another specification defines how the instances are exposed.
+</p>
 
     <h2 id="defining-logical-models">Defining logical models</h2>
     <p>A logical model is defined in FHIR as a StructureDefinition which is a <a href="structuredefinition-definitions.html#StructureDefinition.derivation">specialization</a> of a base type (<a href="types.html#Element">Element</a> or <a href="types.html#Base">Base</a>) where <a href="structuredefinition-definitions.html#StructureDefinition.kind">StructureDefinition.kind</a> = logical.</p>

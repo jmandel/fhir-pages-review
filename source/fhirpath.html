@@ -1123,15 +1123,15 @@ Parameters:
 %server.update(resource) : Resource
 </h4>
 <p>
-Store a resource on the server.
+Update a resource on the server.
 </p>
 <p>
 Parameters:
 </p>
 <ul>
-  <li><b>resource</b>: The resource to create. The resource must have an id.</li>
+  <li><b>resource</b>: The resource to update. The resource must have an id.</li>
 </ul>
-<p><b>Return Value:</b> The resource after it was stored. If the create operation failed, the return value is empty.</p>
+<p><b>Return Value:</b> The resource after it was stored. If the update operation failed, the return value is empty.</p>
 
 <hr/>
 
@@ -1200,7 +1200,7 @@ Parameters:
 <ul>
   <li><b>mode</b>: Optional: the mode to fetch.</li>
 </ul>
-<p><b>Return Value:</b> The resource returned (CapabilitiesStatement or TerminologyCapabilities resource). If not available, the return value is empty.</p>
+<p><b>Return Value:</b> The resource returned (CapabilityStatement or TerminologyCapabilities resource). If not available, the return value is empty.</p>
 
 <hr/>
 
@@ -1246,14 +1246,14 @@ Parameters:
 %server.everything(type, id, parameters) : Bundle
 </h4>
 <p>
-Get a resource from the server.
+Run the $everything operation on the server.
 </p>
 <p>
 Parameters:
 </p>
 <ul>
-  <li><b>type</b>: The type of the resource to read.</li>
-  <li><b>id</b>: The id of the resource to read.</li>
+  <li><b>type</b>: The type of the resource for the $everything operation.</li>
+  <li><b>id</b>: The id of the resource for the $everything operation.</li>
   <li><b>parameters</b>: A parameters resource, or a string with URL parameters (name=value&amp;etc.)</li>
 </ul>
 <p><b>Return Value:</b> The Bundle for type/id. If not available, the return value is empty.</p>
@@ -1265,7 +1265,7 @@ Parameters:
 %server.apply(resource, subject, parameters) : Bundle
 </h4>
 <p>
-Get a resource from the server.
+Run the $apply operation on the server.
 </p>
 <p>
 Parameters:

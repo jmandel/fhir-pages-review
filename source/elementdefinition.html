@@ -411,10 +411,10 @@ same path must conform.
 <ul>
 		<li>Slicing is only allowed when constraining an existing structure</li>
 		<li><code>slicing</code> can only be used on the first repetition of an element.  This first element that declares <code>slicing</code> is considered to be the slicing entry</li>
-		<li>All elements following the first repeat that containing a slicing SHALL have a <code>sliceName</code></li>
+		<li>All elements following the first repeat that declares <code>slicing</code> SHALL have a <code>sliceName</code></li>
 		<li>The special slice name <code>@default</code> applies to all entries that are not in any other slice</li>
 		<li>The first entry (the one having the <code>slicing</code> information) is understood to be the set of constraints that apply to all slices and entries, whether they have a defined slice or not
-			It's use follows the &quot;normal case&quot;, except:
+			Its use follows the &quot;normal case&quot;, except:
 				<ul>
 						<li><code>slicing</code> must be present</li>
 						<li><code>min</code> governs the number of total occurrences of the sliced element including the number of occurrences in the open portion of the slice (individual slices may have a different <code>min</code> value). </li>
@@ -468,7 +468,7 @@ same path must conform.
 
 <p>
 All primitive data types have a value and also extensions. Even if the element is present, 
-the value might not be present; instead, an extension may be present the either provides information
+the value might not be present; instead, an extension may be present that either provides information
 about why the value is not present, or provides an expression that might be used to generate a 
 value in a particular context. Some common extensions that might appear in place of a primitive value:
 </p>
@@ -492,7 +492,7 @@ Alternatively, profiles may wish to allow the primitive value to be replaced by 
 but not others. In this case, the profiles can list the allowable extensions using the 
 <code>valueAlternatives</code> element, which contains a list of the extensions that can appear 
 if the primitive value is not present. Note that this list is a short cut for actually profiling
-the extensions on the primitive data type and making a co-occurence constraint, 
+the extensions on the primitive data type and making a co-occurrence constraint,
 but <b>has no effect when the value is present</b>.
 </p>
 <p>

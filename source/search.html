@@ -5204,7 +5204,7 @@ resource. It can contain one of the following values:
 </p>
 <table class="codes">
  <tr>
-  <td><a href="#summary-true">true</a></td>
+  <td><a name="summary-true"></a><a href="#summary-true">true</a></td>
   <td>
     Return a limited subset of elements from the resource. <span class="fhir-conformance">This subset SHOULD consist solely of all supported 
     elements that are marked as "summary" in the base definition of the resource(s) (see 
@@ -5212,7 +5212,7 @@ resource. It can contain one of the following values:
   </td>
  </tr>
  <tr>
-  <td><a href="#summary-text">text</a></td>
+  <td><a name="summary-text"></a><a href="#summary-text">text</a></td>
   <td>
     <span class="fhir-conformance">Return only the <code>text</code>, <code>id</code>, <code>meta</code>, and top-level mandatory elements
     (these mandatory elements are included to ensure that the payload is valid FHIR; servers MAY omit elements 
@@ -5222,15 +5222,15 @@ resource. It can contain one of the following values:
   </td>
  </tr>
  <tr>
-  <td><a href="#summary-data">data</a></td>
+  <td><a name="summary-data"></a><a href="#summary-data">data</a></td>
   <td>Remove the <code>text</code> element</td>
  </tr>
  <tr>
-  <td><a href="#summary-count">count</a></td>
+  <td><a name="summary-count"></a><a href="#summary-count">count</a></td>
   <td>Search only: just return a count of the matching resources, without returning the actual matches</td>
  </tr>
  <tr>
-  <td><a href="#summary-false">false</a></td>
+  <td><a name="summary-false"></a><a href="#summary-false">false</a></td>
   <td>Return all parts of the resource(s)</td>
  </tr>
 </table>
@@ -5798,7 +5798,7 @@ ingredient-code=abc&amp;_contained=true&amp;_containedType=container</span>
 </span>
 </p>
 
-<a name="Paging"></a>
+<a name="paging"></a>
 <h5>Paging and Other Resources</h5>
 <p>
 <span class="fhir-conformance">When returning paged results for a search with <code>_include</code> resources, all <code>_include</code> resources that are
@@ -6356,7 +6356,7 @@ _type=Observation,Condition&amp;patient=Patient/123</span>
   excluded, since <code>patient</code> is not a search parameter that works across all resources.
 </p>
 <p>
-  More information can be found in the section <a href="#types">Searching Multiple Resource Types</a>.
+  More information can be found in the section <a href="#type">Searching Multiple Resource Types</a>.
 </p>
 
 <a name="parameters"></a>

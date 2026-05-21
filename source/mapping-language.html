@@ -445,7 +445,8 @@ Puts a plain string in the log file. Alternatively, the log statement can contai
  log (src.field)
 </pre>
 <p>
-Log statements are often used to note that some particular source element is not yet mapped.
+Log statements are often used to record source content that passed the <code>where</code> and
+<code>check</code> clauses and is being processed by the rule.
 </p>
 <p>
 Note that the log statement is equivalent to the <a href="http://hl7.org/fhirpath/N1/#tracename-string-projection-expression-collection">trace() function in FHIRPath</a> 

@@ -75,7 +75,7 @@ paramPath     = paramName (("[" filter "]") "." paramValue)
 paramName     = nameCharStart (nameChar)*
 nameCharStart = "_" / ALPHA
 nameChar      = "_" / "-" / DIGIT / ALPHA
-numberOrDate  = DIGIT (DateChar)*
+numberOrDate  = DIGIT (dateChar)*
 dateChar      = DIGIT / "T" / "-" / "." / "+" / ":" / "Z"
 </pre>
 

@@ -71,7 +71,8 @@ resources required.
 
 <h2>Basic Messaging Assumptions</h2>
 <p>
-The message bundle SHALL include only the MessageHeader resource, and any resources directly or indirectly (e.g., recursively) referenced from it.
+The message Bundle SHALL satisfy the message Bundle content rules above, including the connected-graph
+requirement that links all included resources to the MessageHeader.
 </p>
 <p>
 This specification assumes that content will be delivered from one application to

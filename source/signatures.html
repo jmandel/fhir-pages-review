@@ -469,8 +469,8 @@ pre-adopted when working with earlier versions of the FHIR specification).
 <a name="examples"></a>
 <h2>Worked Examples</h2>
 
-<p>Note: the example below is based on Bundle.signature, and needs to be reworked. Here's a reformatted 
-  example of a bundle that is invalid (for now)</p>
+<p>Note: the example below is based on deprecated <code>Bundle.signature</code> and needs to be reworked
+  into a Provenance-based example. Here's a reformatted example of a bundle that is invalid (for now).</p>
 
 <pre class="json">
 {
@@ -538,10 +538,11 @@ pre-adopted when working with earlier versions of the FHIR specification).
 
 
 <a name="example-jws"></a>
-<h3>JWS example</h3>
+<h3>Legacy JWS Bundle.signature example</h3>
 
 <p>
-Here's an example of a signed Bundle.
+This legacy example shows a JWS detached signature carried in the deprecated <code>Bundle.signature</code> element.
+The preferred R6 pattern for signing Bundles is <code>Provenance.signature</code> as described above.
 </p>
 
 <pre class="json">

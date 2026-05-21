@@ -259,7 +259,7 @@ identifier is used. Sometimes this is global (e.g., a national identifier) but o
 <p>
 For this reason, none of the useful mechanisms described for working with references (e.g.
 <a href="search.html#chaining">chaining</a>, <a href="search.html#include">includes</a>) are
-possible, nor should servers be expected to be able to automatically resolve the reference, nor does, for example, <a href="elementdefinition-definitions.html#ElementDefinition.type.aggregation">aggregation</a> restrictions.
+possible. Servers should not be expected to be able to automatically resolve the reference, and <a href="elementdefinition-definitions.html#ElementDefinition.type.aggregation">aggregation</a> restrictions do not apply.
 Servers may accept an identifier based reference untouched, resolve it, and/or reject it - see
 <a href="capabilitystatement-definitions.html#CapabilityStatement.rest.resource.referencePolicy">CapabilityStatement.rest.resource.referencePolicy</a>.
 </p>
@@ -326,7 +326,7 @@ inter-version resource profile on Basic.
 In some cases, an additional resource may migrate to be a core resource and become allowed as a
 target resource. Systems that have not yet updated to support that new core resource may
 struggle with the migration of the reference from the <code>additional-reference</code> to the standard
-<code>Reference.reference</code> element. Communication partners will need to manage this transition."
+<code>Reference.reference</code> element. Communication partners will need to manage this transition.
 </p>
 
 <a name="canonical"></a>

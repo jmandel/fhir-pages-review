@@ -12,6 +12,12 @@ nav { position:sticky; top:16px; align-self:start; background:white; border:1px 
 nav ul { list-style:none; padding:0; margin:0; }
 nav li { margin:0 0 10px; font-size:13px; }
 nav a { color:#174ea6; text-decoration:none; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.nav-group { border:1px solid #e0e4ea; border-radius:7px; margin:0 0 12px; padding:10px; background:#fbfcfe; }
+.nav-group h3 { margin:0; font-size:13px; line-height:1.25; }
+.nav-group h3 a { font-family:system-ui, -apple-system, Segoe UI, sans-serif; }
+.nav-group h3 span { float:right; color:#5f6368; font-weight:600; }
+.nav-path { margin:3px 0 8px; color:#6b7280; font-size:11px; overflow-wrap:anywhere; }
+.nav-group li:last-child { margin-bottom:0; }
 .commit { background:white; border:1px solid #d7dbe2; border-radius:9px; margin:0 0 24px; overflow:hidden; }
 .commit > h2 { margin:0; padding:14px 18px; background:#fff; border-bottom:1px solid #e8eaed; font-size:18px; }
 .commit h2 a { color:#174ea6; text-decoration:none; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
@@ -59,93 +65,443 @@ pre { white-space:pre-wrap; margin:0; font-family: ui-monospace, SFMono-Regular,
 <body>
 <header><h1>FHIR Pages Review: Previously Applied/Published but Incomplete</h1><p>Commit-first synthetic semantic diffs. No rendered-output attribution required.</p></header>
 <main>
-<nav><h2>Commits</h2><ul><li><a href="#c-f848b1e49b">f848b1e49b</a> FHIR-41202: Remove stray parenthesis in async conformance text</li>
-<li><a href="#c-329214c8f9">329214c8f9</a> FHIR-53085: Point CDS-on-FHIR handoff to live CI IG</li>
-<li><a href="#c-a52ed4e067">a52ed4e067</a> FHIR-53004: Mark evidence and statistics informative</li>
-<li><a href="#c-c80860adf9">c80860adf9</a> FHIR-30433: Document REST interaction coding for PlanDefinition</li>
-<li><a href="#c-7728eb59be">7728eb59be</a> FHIR-30209: Fix language element in update example</li>
-<li><a href="#c-5e033ee82f">5e033ee82f</a> FHIR-53083: Add missing Guideline table example</li>
-<li><a href="#c-a6baff1a4f">a6baff1a4f</a> FHIR-53085: Fix CDS services module link</li>
-<li><a href="#c-939f7e0631">939f7e0631</a> FHIR-50484: Align quality reporting invocation with $evaluate</li>
-<li><a href="#c-74117d12c7">74117d12c7</a> FHIR-55967: Align ad-hoc organization parameter names</li>
-<li><a href="#c-61ca02f593">61ca02f593</a> FHIR-37698: Fix medication device participant path</li>
-<li><a href="#c-efd1d046a4">efd1d046a4</a> FHIR-53086: Mark supporting documentation informative</li>
-<li><a href="#c-c49cc0875b">c49cc0875b</a> FHIR-35981: Use cql-identifier for qualified examples</li>
-<li><a href="#c-36d226dd45">36d226dd45</a> FHIR-28283: Correct UCUM system URL</li>
-<li><a href="#c-289218c280">289218c280</a> FHIR-53080: Fix cql-identifier markup</li>
-<li><a href="#c-abcc38ad33">abcc38ad33</a> FHIR-37692: Clarify constraint key uniqueness</li>
-<li><a href="#c-9d8e08942d">9d8e08942d</a> FHIR-25034: Update SampledData example interval</li>
-<li><a href="#c-9127e79948">9127e79948</a> FHIR-20670: Restore Timing example roots</li>
-<li><a href="#c-1a2673457e">1a2673457e</a> FHIR-47467: Fix datatype mapping see-also links</li>
-<li><a href="#c-dda3e94052">dda3e94052</a> FHIR-40624: Fix Age quantity variation heading</li>
-<li><a href="#c-ff71d73ab2">ff71d73ab2</a> FHIR-46789: Clarify document Bundle signature guidance</li>
-<li><a href="#c-37e3fc4d2d">37e3fc4d2d</a> FHIR-45507: State document Bundle graph requirement</li>
-<li><a href="#c-2d67c406bf">2d67c406bf</a> FHIR-52892: Remove copied doseAdministrationAid comment</li>
-<li><a href="#c-5235cb3e0d">5235cb3e0d</a> FHIR-54014: Align dosage renderedInstruction prose</li>
-<li><a href="#c-01f38c9745">01f38c9745</a> FHIR-31735: Restore reference implementations link</li>
-<li><a href="#c-698d4bb86d">698d4bb86d</a> FHIR-19608: Fix ElementDefinition JSON examples</li>
-<li><a href="#c-3d9b8a3ddf">3d9b8a3ddf</a> FHIR-50391: Add slicer snapshot rendering caveat</li>
-<li><a href="#c-d0971cc69a">d0971cc69a</a> FHIR-47279: Align Exchange subscriptions wording</li>
-<li><a href="#c-07d6025842">07d6025842</a> FHIR-34212: Align participation profile canonical</li>
-<li><a href="#c-db323f9559">db323f9559</a> FHIR-34212: Move extension cardinality to roots</li>
-<li><a href="#c-18e0ecf760">18e0ecf760</a> FHIR-37903: Fix modifier example fragments</li>
-<li><a href="#c-0a81502a98">0a81502a98</a> FHIR-18362: Align unknown extension summary</li>
-<li><a href="#c-070549553e">070549553e</a> FHIR-23867: State complex extension authoring rule</li>
-<li><a href="#c-b489c57d03">b489c57d03</a> FHIR-53088: Fix Extension canonical literal</li>
-<li><a href="#c-2f4a8f1d75">2f4a8f1d75</a> FHIR-33256: Fix FHIRPatch extension example</li>
-<li><a href="#c-63acbb06ef">63acbb06ef</a> FHIR-44817: Correct Resource.id type example</li>
-<li><a href="#c-ed89ce0f19">ed89ce0f19</a> FHIR-45455: Disambiguate subsumes anchors</li>
-<li><a href="#c-c68547fac7">c68547fac7</a> FHIR-20846: Clean up Type Factory examples</li>
-<li><a href="#c-48fe339a7f">48fe339a7f</a> FHIR-45455: Fix Observation value ofType example</li>
-<li><a href="#c-65b49ac1f1">65b49ac1f1</a> FHIR-38872: Clean up General Service API wording</li>
-<li><a href="#c-92bd362afc">92bd362afc</a> FHIR-37635/FHIR-29689: Clean up financial module prose</li>
-<li><a href="#c-a9fe7ac4b0">a9fe7ac4b0</a> FHIR-25408: Remove stale R3 GraphQL wording</li>
-<li><a href="#c-c2359bcae9">c2359bcae9</a> FHIR-24866: Fix glossary page metadata</li>
-<li><a href="#c-4f67bfcbda">4f67bfcbda</a> FHIR-49646: Align conditional summary paths</li>
-<li><a href="#c-aef0ecd2e7">aef0ecd2e7</a> FHIR-40496: Complete capabilities 404 sentence</li>
-<li><a href="#c-7067667075">7067667075</a> FHIR-50863: Align resourceDefinition format guidance</li>
-<li><a href="#c-75a197123d">75a197123d</a> FHIR-47629: Remove stray JSON warning colon</li>
-<li><a href="#c-b6ce18ff07">b6ce18ff07</a> FHIR-28295: Refer LOINC copyright notice to THO</li>
-<li><a href="#c-26c01501ba">26c01501ba</a> FHIR-32152: Fix Appointment lifecycle link</li>
-<li><a href="#c-6bd55934ac">6bd55934ac</a> FHIR-46548: Align log statement guidance</li>
-<li><a href="#c-00c5108c5b">00c5108c5b</a> FHIR-28465: Fix tutorial conversion alias</li>
-<li><a href="#c-0e8fb51241">0e8fb51241</a> FHIR-53486: Complete medications module cleanup</li>
-<li><a href="#c-036b368227">036b368227</a> FHIR-39096: Qualify message identifier changes</li>
-<li><a href="#c-41b2f58843">41b2f58843</a> FHIR-43295: Align basic messaging graph wording</li>
-<li><a href="#c-39aaa8ab13">39aaa8ab13</a> FHIR-37416: Connect operation Parameters example</li>
-<li><a href="#c-b3170a51b0">b3170a51b0</a> FHIR-45507: Remove messaging graph placeholder</li>
-<li><a href="#c-5583cc7aaa">5583cc7aaa</a> FHIR-19572: Fix conformance checklist grammar</li>
-<li><a href="#c-802c29d141">802c29d141</a> FHIR-31425: Fix self-referential NDJSON intro</li>
-<li><a href="#c-e1a3486683">e1a3486683</a> FHIR-51046: Align operation GET criteria</li>
-<li><a href="#c-708de3bdb2">708de3bdb2</a> FHIR-41220: Replace simple operation parameters wording</li>
-<li><a href="#c-c712a84ba3">c712a84ba3</a> FHIR-32015: Fix Bundle response paragraph markup</li>
-<li><a href="#c-48136ca481">48136ca481</a> FHIR-20569: Correct profiling slicing example syntax</li>
-<li><a href="#c-7552041a72">7552041a72</a> FHIR-50391: Add profiling obligations cross-reference</li>
-<li><a href="#c-77d1718609">77d1718609</a> FHIR-46201: Fix profiling obligations link</li>
-<li><a href="#c-ae8e3167d6">ae8e3167d6</a> FHIR-49834: Align RDF XHTML datatype prose</li>
-<li><a href="#c-428c72bed0">428c72bed0</a> FHIR-39715: Correct contained-resource XPath</li>
-<li><a href="#c-9428df64ca">9428df64ca</a> FHIR-43371: Add Observation to Family History guide row</li>
-<li><a href="#c-b2c25300c9">b2c25300c9</a> FHIR-42989: Complete safety checklist implicitRules update</li>
-<li><a href="#c-2cf6a1ed1a">2cf6a1ed1a</a> FHIR-34155: Add SearchParameter checks to safety page</li>
-<li><a href="#c-c7e4663b21">c7e4663b21</a> FHIR-53569: Add client search naming guidance</li>
-<li><a href="#c-04dff83737">04dff83737</a> FHIR-34400: Fix OWASP paragraph spacing</li>
-<li><a href="#c-94cac536a1">94cac536a1</a> FHIR-11071: Restore Security Classification heading</li>
-<li><a href="#c-d181a91a3d">d181a91a3d</a> FHIR-50934: Clarify narrative canonicalization Bundle links</li>
-<li><a href="#c-1c7babece2">1c7babece2</a> FHIR-51099: Label Bundle.signature examples as legacy</li>
-<li><a href="#c-e15e3d4b9b">e15e3d4b9b</a> FHIR-38967: Correct binding example copy defects</li>
-<li><a href="#c-659734ffbd">659734ffbd</a> FHIR-31385: Restore binding extension-bypass guidance</li>
-<li><a href="#c-81ac7830d9">81ac7830d9</a> FHIR-35891: Restore multi-type binding clarification</li>
-<li><a href="#c-6c97d61676">6c97d61676</a> FHIR-22670: Remove stale string binding cross-reference</li>
-<li><a href="#c-00c7281a1a">00c7281a1a</a> FHIR-24698/FHIR-32129: Clarify terminology service parameter support</li>
-<li><a href="#c-7313cbd7d2">7313cbd7d2</a> FHIR-31735: Remove stale XML Tools references</li>
-<li><a href="#c-fbd16f9d99">fbd16f9d99</a> FHIR-42924: Fix R6 to R5 xver package label</li>
-<li><a href="#c-ae336265d8">ae336265d8</a> FHIR-46220: Reapply workflow option renumbering</li>
-<li><a href="#c-7e09cafcaa">7e09cafcaa</a> FHIR-46220: Remove obsolete sub-Task workflow example</li>
-<li><a href="#c-b04d78e6f3">b04d78e6f3</a> FHIR-28105: Move SpecimenDefinition rationale out of open issues</li></ul></nav>
+<nav><h2>Commits by Spec Page</h2>
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/async.html">Async</a> <span>1</span></h3>
+              <div class="nav-path">source/async.html</div>
+              <ul><li><a href="#c-f848b1e49b">f848b1e49b</a> <a href="https://jira.hl7.org/browse/FHIR-41202">FHIR-41202</a>: Remove stray parenthesis in async conformance text</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/clinicalreasoning-cds-on-fhir.html">Clinical Reasoning CDS on FHIR</a> <span>1</span></h3>
+              <div class="nav-path">source/clinicalreasoning-cds-on-fhir.html</div>
+              <ul><li><a href="#c-329214c8f9">329214c8f9</a> <a href="https://jira.hl7.org/browse/FHIR-53085">FHIR-53085</a>: Point CDS-on-FHIR handoff to live CI IG</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/clinicalreasoning-evidence-and-statistics.html">Clinical Reasoning Evidence and Statistics</a> <span>1</span></h3>
+              <div class="nav-path">source/clinicalreasoning-evidence-and-statistics.html</div>
+              <ul><li><a href="#c-a52ed4e067">a52ed4e067</a> <a href="https://jira.hl7.org/browse/FHIR-53004">FHIR-53004</a>: Mark evidence and statistics informative</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/clinicalreasoning-knowledge-artifact-representation.html">Clinical Reasoning Knowledge Artifact Representation</a> <span>3</span></h3>
+              <div class="nav-path">source/clinicalreasoning-knowledge-artifact-representation.html</div>
+              <ul><li><a href="#c-c80860adf9">c80860adf9</a> <a href="https://jira.hl7.org/browse/FHIR-30433">FHIR-30433</a>: Document REST interaction coding for PlanDefinition</li>
+<li><a href="#c-7728eb59be">7728eb59be</a> <a href="https://jira.hl7.org/browse/FHIR-30209">FHIR-30209</a>: Fix language element in update example</li>
+<li><a href="#c-5e033ee82f">5e033ee82f</a> <a href="https://jira.hl7.org/browse/FHIR-53083">FHIR-53083</a>: Add missing Guideline table example</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/clinicalreasoning-module.html">Clinical Reasoning Module</a> <span>1</span></h3>
+              <div class="nav-path">source/clinicalreasoning-module.html</div>
+              <ul><li><a href="#c-a6baff1a4f">a6baff1a4f</a> <a href="https://jira.hl7.org/browse/FHIR-53085">FHIR-53085</a>: Fix CDS services module link</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/clinicalreasoning-quality-reporting.html">Clinical Reasoning Quality Reporting</a> <span>2</span></h3>
+              <div class="nav-path">source/clinicalreasoning-quality-reporting.html</div>
+              <ul><li><a href="#c-939f7e0631">939f7e0631</a> <a href="https://jira.hl7.org/browse/FHIR-50484">FHIR-50484</a>: Align quality reporting invocation with $evaluate</li>
+<li><a href="#c-74117d12c7">74117d12c7</a> <a href="https://jira.hl7.org/browse/FHIR-55967">FHIR-55967</a>: Align ad-hoc organization parameter names</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/clinicalreasoning-topics-definitional-resources.html">Clinical Reasoning Topics Definitional Resources</a> <span>1</span></h3>
+              <div class="nav-path">source/clinicalreasoning-topics-definitional-resources.html</div>
+              <ul><li><a href="#c-61ca02f593">61ca02f593</a> <a href="https://jira.hl7.org/browse/FHIR-37698">FHIR-37698</a>: Fix medication device participant path</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/clinicalreasoning-topics-supporting-documentation.html">Clinical Reasoning Topics Supporting Documentation</a> <span>1</span></h3>
+              <div class="nav-path">source/clinicalreasoning-topics-supporting-documentation.html</div>
+              <ul><li><a href="#c-efd1d046a4">efd1d046a4</a> <a href="https://jira.hl7.org/browse/FHIR-53086">FHIR-53086</a>: Mark supporting documentation informative</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/clinicalreasoning-topics-using-expressions.html">Clinical Reasoning Topics Using Expressions</a> <span>3</span></h3>
+              <div class="nav-path">source/clinicalreasoning-topics-using-expressions.html</div>
+              <ul><li><a href="#c-c49cc0875b">c49cc0875b</a> <a href="https://jira.hl7.org/browse/FHIR-35981">FHIR-35981</a>: Use cql-identifier for qualified examples</li>
+<li><a href="#c-36d226dd45">36d226dd45</a> <a href="https://jira.hl7.org/browse/FHIR-28283">FHIR-28283</a>: Correct UCUM system URL</li>
+<li><a href="#c-289218c280">289218c280</a> <a href="https://jira.hl7.org/browse/FHIR-53080">FHIR-53080</a>: Fix cql-identifier markup</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/conformance-rules.html">Conformance Rules</a> <span>1</span></h3>
+              <div class="nav-path">source/conformance-rules.html</div>
+              <ul><li><a href="#c-abcc38ad33">abcc38ad33</a> <a href="https://jira.hl7.org/browse/FHIR-37692">FHIR-37692</a>: Clarify constraint key uniqueness</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/datatypes-examples.html">Data Types Examples</a> <span>2</span></h3>
+              <div class="nav-path">source/datatypes-examples.html</div>
+              <ul><li><a href="#c-9d8e08942d">9d8e08942d</a> <a href="https://jira.hl7.org/browse/FHIR-25034">FHIR-25034</a>: Update SampledData example interval</li>
+<li><a href="#c-9127e79948">9127e79948</a> <a href="https://jira.hl7.org/browse/FHIR-20670">FHIR-20670</a>: Restore Timing example roots</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/datatypes-mappings.html">Data Types Mappings</a> <span>1</span></h3>
+              <div class="nav-path">source/datatypes-mappings.html</div>
+              <ul><li><a href="#c-1a2673457e">1a2673457e</a> <a href="https://jira.hl7.org/browse/FHIR-47467">FHIR-47467</a>: Fix datatype mapping see-also links</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/datatypes.html">Data Types</a> <span>1</span></h3>
+              <div class="nav-path">source/datatypes.html</div>
+              <ul><li><a href="#c-dda3e94052">dda3e94052</a> <a href="https://jira.hl7.org/browse/FHIR-40624">FHIR-40624</a>: Fix Age quantity variation heading</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/documents.html">Documents</a> <span>2</span></h3>
+              <div class="nav-path">source/documents.html</div>
+              <ul><li><a href="#c-ff71d73ab2">ff71d73ab2</a> <a href="https://jira.hl7.org/browse/FHIR-46789">FHIR-46789</a>: Clarify document Bundle signature guidance</li>
+<li><a href="#c-37e3fc4d2d">37e3fc4d2d</a> <a href="https://jira.hl7.org/browse/FHIR-45507">FHIR-45507</a>: State document Bundle graph requirement</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3>Structuredefinition MedicationDispense <span>1</span></h3>
+              <div class="nav-path">source/medicationdispense/structuredefinition-MedicationDispense.xml</div>
+              <ul><li><a href="#c-2d67c406bf">2d67c406bf</a> <a href="https://jira.hl7.org/browse/FHIR-52892">FHIR-52892</a>: Remove copied doseAdministrationAid comment</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/dosage.html">Dosage</a> <span>1</span></h3>
+              <div class="nav-path">source/dosage.html</div>
+              <ul><li><a href="#c-5235cb3e0d">5235cb3e0d</a> <a href="https://jira.hl7.org/browse/FHIR-54014">FHIR-54014</a>: Align dosage renderedInstruction prose</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/downloads.html">Downloads</a> <span>1</span></h3>
+              <div class="nav-path">source/downloads.html</div>
+              <ul><li><a href="#c-01f38c9745">01f38c9745</a> <a href="https://jira.hl7.org/browse/FHIR-31735">FHIR-31735</a>: Restore reference implementations link</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/elementdefinition-examples.html">Elementdefinition Examples</a> <span>1</span></h3>
+              <div class="nav-path">source/elementdefinition-examples.html</div>
+              <ul><li><a href="#c-698d4bb86d">698d4bb86d</a> <a href="https://jira.hl7.org/browse/FHIR-19608">FHIR-19608</a>: Fix ElementDefinition JSON examples</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/elementdefinition.html">Elementdefinition</a> <span>1</span></h3>
+              <div class="nav-path">source/elementdefinition.html</div>
+              <ul><li><a href="#c-3d9b8a3ddf">3d9b8a3ddf</a> <a href="https://jira.hl7.org/browse/FHIR-50391">FHIR-50391</a>: Add slicer snapshot rendering caveat</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/exchange-module.html">Exchange Module</a> <span>1</span></h3>
+              <div class="nav-path">source/exchange-module.html</div>
+              <ul><li><a href="#c-d0971cc69a">d0971cc69a</a> <a href="https://jira.hl7.org/browse/FHIR-47279">FHIR-47279</a>: Align Exchange subscriptions wording</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/extensibility-examples.html">Extensibility Examples</a> <span>3</span></h3>
+              <div class="nav-path">source/extensibility-examples.html</div>
+              <ul><li><a href="#c-07d6025842">07d6025842</a> <a href="https://jira.hl7.org/browse/FHIR-34212">FHIR-34212</a>: Align participation profile canonical</li>
+<li><a href="#c-db323f9559">db323f9559</a> <a href="https://jira.hl7.org/browse/FHIR-34212">FHIR-34212</a>: Move extension cardinality to roots</li>
+<li><a href="#c-18e0ecf760">18e0ecf760</a> <a href="https://jira.hl7.org/browse/FHIR-37903">FHIR-37903</a>: Fix modifier example fragments</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/extensibility.html">Extensibility</a> <span>3</span></h3>
+              <div class="nav-path">source/extensibility.html</div>
+              <ul><li><a href="#c-0a81502a98">0a81502a98</a> <a href="https://jira.hl7.org/browse/FHIR-18362">FHIR-18362</a>: Align unknown extension summary</li>
+<li><a href="#c-070549553e">070549553e</a> <a href="https://jira.hl7.org/browse/FHIR-23867">FHIR-23867</a>: State complex extension authoring rule</li>
+<li><a href="#c-b489c57d03">b489c57d03</a> <a href="https://jira.hl7.org/browse/FHIR-53088">FHIR-53088</a>: Fix Extension canonical literal</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/fhirpatch.html">FHIR Patch</a> <span>1</span></h3>
+              <div class="nav-path">source/fhirpatch.html</div>
+              <ul><li><a href="#c-2f4a8f1d75">2f4a8f1d75</a> <a href="https://jira.hl7.org/browse/FHIR-33256">FHIR-33256</a>: Fix FHIRPatch extension example</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/fhirpath.html">FHIRPath</a> <span>5</span></h3>
+              <div class="nav-path">source/fhirpath.html</div>
+              <ul><li><a href="#c-63acbb06ef">63acbb06ef</a> <a href="https://jira.hl7.org/browse/FHIR-44817">FHIR-44817</a>: Correct Resource.id type example</li>
+<li><a href="#c-ed89ce0f19">ed89ce0f19</a> <a href="https://jira.hl7.org/browse/FHIR-45455">FHIR-45455</a>: Disambiguate subsumes anchors</li>
+<li><a href="#c-c68547fac7">c68547fac7</a> <a href="https://jira.hl7.org/browse/FHIR-20846">FHIR-20846</a>: Clean up Type Factory examples</li>
+<li><a href="#c-48fe339a7f">48fe339a7f</a> <a href="https://jira.hl7.org/browse/FHIR-45455">FHIR-45455</a>: Fix Observation value ofType example</li>
+<li><a href="#c-65b49ac1f1">65b49ac1f1</a> <a href="https://jira.hl7.org/browse/FHIR-38872">FHIR-38872</a>: Clean up General Service API wording</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/financial-module.html">Financial Module</a> <span>1</span></h3>
+              <div class="nav-path">source/financial-module.html</div>
+              <ul><li><a href="#c-92bd362afc">92bd362afc</a> <a href="https://jira.hl7.org/browse/FHIR-37635">FHIR-37635</a>/<a href="https://jira.hl7.org/browse/FHIR-29689">FHIR-29689</a>: Clean up financial module prose</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/graphql.html">Graphql</a> <span>1</span></h3>
+              <div class="nav-path">source/graphql.html</div>
+              <ul><li><a href="#c-a9fe7ac4b0">a9fe7ac4b0</a> <a href="https://jira.hl7.org/browse/FHIR-25408">FHIR-25408</a>: Remove stale R3 GraphQL wording</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/help.html">Help</a> <span>1</span></h3>
+              <div class="nav-path">source/help.html</div>
+              <ul><li><a href="#c-c2359bcae9">c2359bcae9</a> <a href="https://jira.hl7.org/browse/FHIR-24866">FHIR-24866</a>: Fix glossary page metadata</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/http.html">HTTP</a> <span>2</span></h3>
+              <div class="nav-path">source/http.html</div>
+              <ul><li><a href="#c-4f67bfcbda">4f67bfcbda</a> <a href="https://jira.hl7.org/browse/FHIR-49646">FHIR-49646</a>: Align conditional summary paths</li>
+<li><a href="#c-aef0ecd2e7">aef0ecd2e7</a> <a href="https://jira.hl7.org/browse/FHIR-40496">FHIR-40496</a>: Complete capabilities 404 sentence</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/json.html">JSON + 1 more</a> <span>1</span></h3>
+              <div class="nav-path">source/json.html</div>
+              <ul><li><a href="#c-7067667075">7067667075</a> <a href="https://jira.hl7.org/browse/FHIR-50863">FHIR-50863</a>: Align resourceDefinition format guidance</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/json.html">JSON</a> <span>1</span></h3>
+              <div class="nav-path">source/json.html</div>
+              <ul><li><a href="#c-75a197123d">75a197123d</a> <a href="https://jira.hl7.org/browse/FHIR-47629">FHIR-47629</a>: Remove stray JSON warning colon</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/license.html">License</a> <span>1</span></h3>
+              <div class="nav-path">source/license.html</div>
+              <ul><li><a href="#c-b6ce18ff07">b6ce18ff07</a> <a href="https://jira.hl7.org/browse/FHIR-28295">FHIR-28295</a>: Refer LOINC copyright notice to THO</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/lifecycle.html">Lifecycle</a> <span>1</span></h3>
+              <div class="nav-path">source/lifecycle.html</div>
+              <ul><li><a href="#c-26c01501ba">26c01501ba</a> <a href="https://jira.hl7.org/browse/FHIR-32152">FHIR-32152</a>: Fix Appointment lifecycle link</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/mapping-language.html">Mapping Language</a> <span>1</span></h3>
+              <div class="nav-path">source/mapping-language.html</div>
+              <ul><li><a href="#c-6bd55934ac">6bd55934ac</a> <a href="https://jira.hl7.org/browse/FHIR-46548">FHIR-46548</a>: Align log statement guidance</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/mapping-tutorial.html">Mapping Tutorial</a> <span>1</span></h3>
+              <div class="nav-path">source/mapping-tutorial.html</div>
+              <ul><li><a href="#c-00c5108c5b">00c5108c5b</a> <a href="https://jira.hl7.org/browse/FHIR-28465">FHIR-28465</a>: Fix tutorial conversion alias</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/medications-module.html">Medications Module</a> <span>1</span></h3>
+              <div class="nav-path">source/medications-module.html</div>
+              <ul><li><a href="#c-0e8fb51241">0e8fb51241</a> <a href="https://jira.hl7.org/browse/FHIR-53486">FHIR-53486</a>: Complete medications module cleanup</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/messaging.html">Messaging</a> <span>4</span></h3>
+              <div class="nav-path">source/messaging.html</div>
+              <ul><li><a href="#c-036b368227">036b368227</a> <a href="https://jira.hl7.org/browse/FHIR-39096">FHIR-39096</a>: Qualify message identifier changes</li>
+<li><a href="#c-41b2f58843">41b2f58843</a> <a href="https://jira.hl7.org/browse/FHIR-43295">FHIR-43295</a>: Align basic messaging graph wording</li>
+<li><a href="#c-39aaa8ab13">39aaa8ab13</a> <a href="https://jira.hl7.org/browse/FHIR-37416">FHIR-37416</a>: Connect operation Parameters example</li>
+<li><a href="#c-b3170a51b0">b3170a51b0</a> <a href="https://jira.hl7.org/browse/FHIR-45507">FHIR-45507</a>: Remove messaging graph placeholder</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/modules.html">Modules</a> <span>1</span></h3>
+              <div class="nav-path">source/modules.html</div>
+              <ul><li><a href="#c-5583cc7aaa">5583cc7aaa</a> <a href="https://jira.hl7.org/browse/FHIR-19572">FHIR-19572</a>: Fix conformance checklist grammar</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/nd-json.html">Nd JSON</a> <span>1</span></h3>
+              <div class="nav-path">source/nd-json.html</div>
+              <ul><li><a href="#c-802c29d141">802c29d141</a> <a href="https://jira.hl7.org/browse/FHIR-31425">FHIR-31425</a>: Fix self-referential NDJSON intro</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/operations.html">Operations</a> <span>3</span></h3>
+              <div class="nav-path">source/operations.html</div>
+              <ul><li><a href="#c-e1a3486683">e1a3486683</a> <a href="https://jira.hl7.org/browse/FHIR-51046">FHIR-51046</a>: Align operation GET criteria</li>
+<li><a href="#c-708de3bdb2">708de3bdb2</a> <a href="https://jira.hl7.org/browse/FHIR-41220">FHIR-41220</a>: Replace simple operation parameters wording</li>
+<li><a href="#c-c712a84ba3">c712a84ba3</a> <a href="https://jira.hl7.org/browse/FHIR-32015">FHIR-32015</a>: Fix Bundle response paragraph markup</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/profiling-examples.html">Profiling Examples</a> <span>1</span></h3>
+              <div class="nav-path">source/profiling-examples.html</div>
+              <ul><li><a href="#c-48136ca481">48136ca481</a> <a href="https://jira.hl7.org/browse/FHIR-20569">FHIR-20569</a>: Correct profiling slicing example syntax</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/profiling.html">Profiling</a> <span>2</span></h3>
+              <div class="nav-path">source/profiling.html</div>
+              <ul><li><a href="#c-7552041a72">7552041a72</a> <a href="https://jira.hl7.org/browse/FHIR-50391">FHIR-50391</a>: Add profiling obligations cross-reference</li>
+<li><a href="#c-77d1718609">77d1718609</a> <a href="https://jira.hl7.org/browse/FHIR-46201">FHIR-46201</a>: Fix profiling obligations link</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/rdf.html">Rdf</a> <span>1</span></h3>
+              <div class="nav-path">source/rdf.html</div>
+              <ul><li><a href="#c-ae8e3167d6">ae8e3167d6</a> <a href="https://jira.hl7.org/browse/FHIR-49834">FHIR-49834</a>: Align RDF XHTML datatype prose</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/references.html">References</a> <span>1</span></h3>
+              <div class="nav-path">source/references.html</div>
+              <ul><li><a href="#c-428c72bed0">428c72bed0</a> <a href="https://jira.hl7.org/browse/FHIR-39715">FHIR-39715</a>: Correct contained-resource XPath</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/resourceguide.html">Resource Guide</a> <span>1</span></h3>
+              <div class="nav-path">source/resourceguide.html</div>
+              <ul><li><a href="#c-9428df64ca">9428df64ca</a> <a href="https://jira.hl7.org/browse/FHIR-43371">FHIR-43371</a>: Add Observation to Family History guide row</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/safety.html">Safety</a> <span>2</span></h3>
+              <div class="nav-path">source/safety.html</div>
+              <ul><li><a href="#c-b2c25300c9">b2c25300c9</a> <a href="https://jira.hl7.org/browse/FHIR-42989">FHIR-42989</a>: Complete safety checklist implicitRules update</li>
+<li><a href="#c-2cf6a1ed1a">2cf6a1ed1a</a> <a href="https://jira.hl7.org/browse/FHIR-34155">FHIR-34155</a>: Add SearchParameter checks to safety page</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/search.html">Search</a> <span>1</span></h3>
+              <div class="nav-path">source/search.html</div>
+              <ul><li><a href="#c-c7e4663b21">c7e4663b21</a> <a href="https://jira.hl7.org/browse/FHIR-53569">FHIR-53569</a>: Add client search naming guidance</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/secpriv-module.html">Secpriv Module</a> <span>1</span></h3>
+              <div class="nav-path">source/secpriv-module.html</div>
+              <ul><li><a href="#c-04dff83737">04dff83737</a> <a href="https://jira.hl7.org/browse/FHIR-34400">FHIR-34400</a>: Fix OWASP paragraph spacing</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/security-labels.html">Security Labels</a> <span>1</span></h3>
+              <div class="nav-path">source/security-labels.html</div>
+              <ul><li><a href="#c-94cac536a1">94cac536a1</a> <a href="https://jira.hl7.org/browse/FHIR-11071">FHIR-11071</a>: Restore Security Classification heading</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/signatures.html">Signatures</a> <span>2</span></h3>
+              <div class="nav-path">source/signatures.html</div>
+              <ul><li><a href="#c-d181a91a3d">d181a91a3d</a> <a href="https://jira.hl7.org/browse/FHIR-50934">FHIR-50934</a>: Clarify narrative canonicalization Bundle links</li>
+<li><a href="#c-1c7babece2">1c7babece2</a> <a href="https://jira.hl7.org/browse/FHIR-51099">FHIR-51099</a>: Label Bundle.signature examples as legacy</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/terminologies-binding-examples.html">Terminologies Binding Examples</a> <span>1</span></h3>
+              <div class="nav-path">source/terminologies-binding-examples.html</div>
+              <ul><li><a href="#c-e15e3d4b9b">e15e3d4b9b</a> <a href="https://jira.hl7.org/browse/FHIR-38967">FHIR-38967</a>: Correct binding example copy defects</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/terminologies.html">Terminologies</a> <span>3</span></h3>
+              <div class="nav-path">source/terminologies.html</div>
+              <ul><li><a href="#c-659734ffbd">659734ffbd</a> <a href="https://jira.hl7.org/browse/FHIR-31385">FHIR-31385</a>: Restore binding extension-bypass guidance</li>
+<li><a href="#c-81ac7830d9">81ac7830d9</a> <a href="https://jira.hl7.org/browse/FHIR-35891">FHIR-35891</a>: Restore multi-type binding clarification</li>
+<li><a href="#c-6c97d61676">6c97d61676</a> <a href="https://jira.hl7.org/browse/FHIR-22670">FHIR-22670</a>: Remove stale string binding cross-reference</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/terminology-service.html">Terminology Service</a> <span>1</span></h3>
+              <div class="nav-path">source/terminology-service.html</div>
+              <ul><li><a href="#c-00c7281a1a">00c7281a1a</a> <a href="https://jira.hl7.org/browse/FHIR-24698">FHIR-24698</a>/<a href="https://jira.hl7.org/browse/FHIR-32129">FHIR-32129</a>: Clarify terminology service parameter support</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/documents.html">Documents + 2 more</a> <span>1</span></h3>
+              <div class="nav-path">source/documents.html</div>
+              <ul><li><a href="#c-7313cbd7d2">7313cbd7d2</a> <a href="https://jira.hl7.org/browse/FHIR-31735">FHIR-31735</a>: Remove stale XML Tools references</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/versions.html">Versions</a> <span>1</span></h3>
+              <div class="nav-path">source/versions.html</div>
+              <ul><li><a href="#c-fbd16f9d99">fbd16f9d99</a> <a href="https://jira.hl7.org/browse/FHIR-42924">FHIR-42924</a>: Fix R6 to R5 xver package label</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/workflow-management.html">Workflow Management</a> <span>1</span></h3>
+              <div class="nav-path">source/workflow-management.html</div>
+              <ul><li><a href="#c-ae336265d8">ae336265d8</a> <a href="https://jira.hl7.org/browse/FHIR-46220">FHIR-46220</a>: Reapply workflow option renumbering</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/workflow-examples.html">Workflow Examples</a> <span>1</span></h3>
+              <div class="nav-path">source/workflow-examples.html</div>
+              <ul><li><a href="#c-7e09cafcaa">7e09cafcaa</a> <a href="https://jira.hl7.org/browse/FHIR-46220">FHIR-46220</a>: Remove obsolete sub-Task workflow example</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/workflow.html">Workflow</a> <span>1</span></h3>
+              <div class="nav-path">source/workflow.html</div>
+              <ul><li><a href="#c-b04d78e6f3">b04d78e6f3</a> <a href="https://jira.hl7.org/browse/FHIR-28105">FHIR-28105</a>: Move SpecimenDefinition rationale out of open issues</li></ul>
+            </section>
+            </nav>
 <div>
     <article class="commit" id="c-f848b1e49b">
       <h2><a href="#c-f848b1e49b">f848b1e49b</a> <a href="https://jira.hl7.org/browse/FHIR-41202">FHIR-41202</a>: Remove stray parenthesis in async conformance text <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/f848b1e49b366ba81120b09d06787907df4b3834">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Body:\n<a href="https://jira.hl7.org/browse/FHIR-41202">FHIR-41202</a> added conformance guidance to async.html explaining how operations and systems can declare synchronous, asynchronous, or either behavior. The applied text currently ends the CapabilityStatement sentence with an extra closing parenthesis: &#x27;in their CapabilityStatements.)&#x27;.\n\nThis commit removes the stray parenthesis without changing the conformance semantics.\n\nEvidence:\n- r6htmlpages/todo/abstractions/async.json: async-E-002\n- r6htmlpages/todo/actions/async.md\n- <a href="https://jira.hl7.org/browse/FHIR-41202">FHIR-41202</a> is the Jira issue for the async conformance text\n- source/async.html line 63 before this change contained the visible punctuation defect</pre></details>
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-41202">FHIR-41202</a> added conformance guidance to async.html explaining how operations and systems can declare synchronous, asynchronous, or either behavior. The applied text currently ends the CapabilityStatement sentence with an extra closing parenthesis: &#x27;in their CapabilityStatements.)&#x27;.
+
+This commit removes the stray parenthesis without changing the conformance semantics.
+
+Evidence:
+- r6htmlpages/todo/abstractions/async.json: async-E-002
+- r6htmlpages/todo/actions/async.md
+- <a href="https://jira.hl7.org/browse/FHIR-41202">FHIR-41202</a> is the Jira issue for the async conformance text
+- source/async.html line 63 before this change contained the visible punctuation defect</pre></details>
       
             <section class="file">
               <h3>source/async.html <a class="pagelink" href="https://build.fhir.org/async.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
@@ -157,7 +513,7 @@ pre { white-space:pre-wrap; margin:0; font-family: ui-monospace, SFMono-Regular,
 
     <article class="commit" id="c-329214c8f9">
       <h2><a href="#c-329214c8f9">329214c8f9</a> <a href="https://jira.hl7.org/browse/FHIR-53085">FHIR-53085</a>: Point CDS-on-FHIR handoff to live CI IG <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/329214c8f9196762c97eb07aea75aa19841dad45">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53085">FHIR-53085</a> moved most of the CDS-on-FHIR content into the Using FHIR Clinical Reasoning with CDS Hooks IG and left this page as an informative handoff to that moved material.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53085">FHIR-53085</a> moved most of the CDS-on-FHIR content into the Using FHIR Clinical Reasoning with CDS Hooks IG and left this page as an informative handoff to that moved material.
 
 The current source linked to http://hl7.org/fhir/uv/cds-hooks-clinical-reasoning, but that published URL still returns 404. The active CI build for the IG is available at https://build.fhir.org/ig/HL7/cds-hooks-clinical-reasoning/, and nearby R6 source already uses build.fhir.org/ig links for draft/moved content.
 
@@ -175,7 +531,7 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-cds-on-fhir.json findi
 
     <article class="commit" id="c-a52ed4e067">
       <h2><a href="#c-a52ed4e067">a52ed4e067</a> <a href="https://jira.hl7.org/browse/FHIR-53004">FHIR-53004</a>: Mark evidence and statistics informative <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/a52ed4e067a9c3dd4e63f4c83970babd254f6b01">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53004">FHIR-53004</a> revised the Evidence and Statistics page for R6 and its applied resolution states: &quot;Agreed, update content as suggested and update page status to informative&quot;.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53004">FHIR-53004</a> revised the Evidence and Statistics page for R6 and its applied resolution states: &quot;Agreed, update content as suggested and update page status to informative&quot;.
 
 The current source still marked the page as Normative after a later broad status cleanup commit. Update only this page&#x27;s Standards Status text to Informative, preserving the existing R6 status-table structure.
 
@@ -191,7 +547,7 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-evidence-and-statistic
 
     <article class="commit" id="c-c80860adf9">
       <h2><a href="#c-c80860adf9">c80860adf9</a> <a href="https://jira.hl7.org/browse/FHIR-30433">FHIR-30433</a>: Document REST interaction coding for PlanDefinition <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/c80860adf9a9754b739d0e75dd9fd7b8b828a1a2">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-30433">FHIR-30433</a> resolved that PlanDefinition guidance should document using the FHIR RESTful Interactions code system URL plus interaction code to refer to RESTful interactions. FHIR-I minutes for 2021-01-18 also record that this should be documented in PlanDefinition.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-30433">FHIR-30433</a> resolved that PlanDefinition guidance should document using the FHIR RESTful Interactions code system URL plus interaction code to refer to RESTful interactions. FHIR-I minutes for 2021-01-18 also record that this should be documented in PlanDefinition.
 
 The current applied paragraph only said that clients may turn PlanDefinition/ proposals into RESTful API calls. Add explicit guidance to use http://hl7.org/fhir/restful-interaction with codes such as create, update, patch, or delete, and clarify that the resource type for a type-level interaction is determined by the resource being proposed or updated.
 
@@ -235,7 +591,7 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-knowledge-artifact-rep
 
     <article class="commit" id="c-7728eb59be">
       <h2><a href="#c-7728eb59be">7728eb59be</a> <a href="https://jira.hl7.org/browse/FHIR-30209">FHIR-30209</a>: Fix language element in update example <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/7728eb59be030749097ed18c858cc9d4575d1a52">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-30209">FHIR-30209</a> added the PlanDefinition update example. The second dynamicValue expression in that example misspelled the Expression.language element as &lt;langage&gt;, which makes the example malformed for readers copying the pattern.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-30209">FHIR-30209</a> added the PlanDefinition update example. The second dynamicValue expression in that example misspelled the Expression.language element as &lt;langage&gt;, which makes the example malformed for readers copying the pattern.
 
 Correct the element spelling to &lt;language&gt;. This is an editorial/example correctness fix and does not change the surrounding update-action guidance.
 
@@ -261,7 +617,7 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-knowledge-artifact-rep
 
     <article class="commit" id="c-5e033ee82f">
       <h2><a href="#c-5e033ee82f">5e033ee82f</a> <a href="https://jira.hl7.org/browse/FHIR-53083">FHIR-53083</a>: Add missing Guideline table example <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/5e033ee82f4075c554afc2d46f8cdf24235781d1">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53083">FHIR-53083</a> added Guideline material to the knowledge artifact representation page. The new artifact-type table row for Guideline had only two cells even though the table defines three columns: Artifact Type, Description, and Example.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53083">FHIR-53083</a> added Guideline material to the knowledge artifact representation page. The new artifact-type table row for Guideline had only two cells even though the table defines three columns: Artifact Type, Description, and Example.
 
 Add an Example cell using the same Congestive Heart Failure pathway example introduced in the new Guideline section, and align the row indentation with the surrounding table rows.
 
@@ -277,7 +633,7 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-knowledge-artifact-rep
 
     <article class="commit" id="c-a6baff1a4f">
       <h2><a href="#c-a6baff1a4f">a6baff1a4f</a> <a href="https://jira.hl7.org/browse/FHIR-53085">FHIR-53085</a>: Fix CDS services module link <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/a6baff1a4f359b7bcf27a006ba86b58c2d288573">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53085">FHIR-53085</a> changed the Clinical Reasoning module&#x27;s service-provider paragraph to refer to Decision Support Services, but the applied href was https://clinicalreasoning-cds-on-fhir.html/, which is parsed as an external host rather than the local topic page.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53085">FHIR-53085</a> changed the Clinical Reasoning module&#x27;s service-provider paragraph to refer to Decision Support Services, but the applied href was https://clinicalreasoning-cds-on-fhir.html/, which is parsed as an external host rather than the local topic page.
 
 Point the link to clinicalreasoning-cds-on-fhir.html, matching the module&#x27;s own topic table and preserving the local core landing page that now hands off to the CDS Hooks/Clinical Reasoning IG.
 
@@ -293,7 +649,13 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-module.json finding cl
 
     <article class="commit" id="c-939f7e0631">
       <h2><a href="#c-939f7e0631">939f7e0631</a> <a href="https://jira.hl7.org/browse/FHIR-50484">FHIR-50484</a>: Align quality reporting invocation with $evaluate <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/939f7e06310f8038eae88518a578af3522c9c7a9">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-50484">FHIR-50484</a> applies the R6 change to align the core Measure $evaluate operation with DEQM STU5 and explicitly calls for correcting $evaluate-measure to $evaluate. The current Measure OperationDefinition defines $evaluate as a type-level operation using measureUrl, while $evaluate-measure is marked deprecated/retired for backward compatibility.\n\n<a href="https://jira.hl7.org/browse/FHIR-50486">FHIR-50486</a> records that $evaluate-measure was already deprecated, and <a href="https://jira.hl7.org/browse/FHIR-45727">FHIR-45727</a> records the patient example correction to use subject=Patient/124.\n\nUpdate the Invoking Measures narrative to link to operation-measure-evaluate.html, describe the Measure type-level $evaluate invocation, remove the instance-level $evaluate-measure example, and update the examples and result description accordingly.\n\nEvidence: r6htmlpages/todo/abstractions/clinicalreasoning-quality-reporting.json finding clinicalreasoning-quality-reporting-H-001, r6htmlpages/todo/actions/clinicalreasoning-quality-reporting.md, r6htmlpages/todo/research/clinicalreasoning-quality-reporting.md, source/measure/operationdefinition-Measure-evaluate.xml, and source/measure/operationdefinition-Measure-evaluate-measure.xml.</pre></details>
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-50484">FHIR-50484</a> applies the R6 change to align the core Measure $evaluate operation with DEQM STU5 and explicitly calls for correcting $evaluate-measure to $evaluate. The current Measure OperationDefinition defines $evaluate as a type-level operation using measureUrl, while $evaluate-measure is marked deprecated/retired for backward compatibility.
+
+<a href="https://jira.hl7.org/browse/FHIR-50486">FHIR-50486</a> records that $evaluate-measure was already deprecated, and <a href="https://jira.hl7.org/browse/FHIR-45727">FHIR-45727</a> records the patient example correction to use subject=Patient/124.
+
+Update the Invoking Measures narrative to link to operation-measure-evaluate.html, describe the Measure type-level $evaluate invocation, remove the instance-level $evaluate-measure example, and update the examples and result description accordingly.
+
+Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-quality-reporting.json finding clinicalreasoning-quality-reporting-H-001, r6htmlpages/todo/actions/clinicalreasoning-quality-reporting.md, r6htmlpages/todo/research/clinicalreasoning-quality-reporting.md, source/measure/operationdefinition-Measure-evaluate.xml, and source/measure/operationdefinition-Measure-evaluate-measure.xml.</pre></details>
       
             <section class="file">
               <h3>source/clinicalreasoning-quality-reporting.html <a class="pagelink" href="https://build.fhir.org/clinicalreasoning-quality-reporting.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">5 text region(s), 1 attribute change(s)</span></h3>
@@ -322,7 +684,11 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-module.json finding cl
 
     <article class="commit" id="c-74117d12c7">
       <h2><a href="#c-74117d12c7">74117d12c7</a> <a href="https://jira.hl7.org/browse/FHIR-55967">FHIR-55967</a>: Align ad-hoc organization parameter names <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/74117d12c7a1d75d55a83161e6f7535dab30c295">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55967">FHIR-55967</a> applied the R6 change that aligns the reporting provider parameters across Measure $evaluate, $care-gaps, and $collect-data by using reporter and reporterResource, and removing the older organization/organizationResource variants. The current operation definitions for all three operations now expose reporter and reporterResource.\n\nUpdate the Clinical Reasoning quality reporting ad-hoc Organization guidance so its SHALL sentence names reporter and reporterResource rather than the stale provider/providerResource pair.\n\nEvidence: r6htmlpages/todo/abstractions/clinicalreasoning-quality-reporting.json finding clinicalreasoning-quality-reporting-H-002, r6htmlpages/todo/actions/clinicalreasoning-quality-reporting.md, r6htmlpages/todo/research/clinicalreasoning-quality-reporting.md, Jira <a href="https://jira.hl7.org/browse/FHIR-53278">FHIR-53278</a>, Jira <a href="https://jira.hl7.org/browse/FHIR-55967">FHIR-55967</a>, source/measure/operationdefinition-Measure-evaluate.xml, source/measure/operationdefinition-Measure-care-gaps.xml, and source/measure/operationdefinition-Measure-collect-data.xml.</pre></details>
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55967">FHIR-55967</a> applied the R6 change that aligns the reporting provider parameters across Measure $evaluate, $care-gaps, and $collect-data by using reporter and reporterResource, and removing the older organization/organizationResource variants. The current operation definitions for all three operations now expose reporter and reporterResource.
+
+Update the Clinical Reasoning quality reporting ad-hoc Organization guidance so its SHALL sentence names reporter and reporterResource rather than the stale provider/providerResource pair.
+
+Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-quality-reporting.json finding clinicalreasoning-quality-reporting-H-002, r6htmlpages/todo/actions/clinicalreasoning-quality-reporting.md, r6htmlpages/todo/research/clinicalreasoning-quality-reporting.md, Jira <a href="https://jira.hl7.org/browse/FHIR-53278">FHIR-53278</a>, Jira <a href="https://jira.hl7.org/browse/FHIR-55967">FHIR-55967</a>, source/measure/operationdefinition-Measure-evaluate.xml, source/measure/operationdefinition-Measure-care-gaps.xml, and source/measure/operationdefinition-Measure-collect-data.xml.</pre></details>
       
             <section class="file">
               <h3>source/clinicalreasoning-quality-reporting.html <a class="pagelink" href="https://build.fhir.org/clinicalreasoning-quality-reporting.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
@@ -334,7 +700,11 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-module.json finding cl
 
     <article class="commit" id="c-61ca02f593">
       <h2><a href="#c-61ca02f593">61ca02f593</a> <a href="https://jira.hl7.org/browse/FHIR-37698">FHIR-37698</a>: Fix medication device participant path <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/61ca02f59356334d5d4178209dfdff8c1cd410a5">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-37698">FHIR-37698</a> added guidance for representing a medication administration device in an ActivityDefinition, but the applied page text names action.typeCanonical. ActivityDefinition has no action element; the corresponding R6 ActivityDefinition path is participant.typeCanonical, with participant.type set to device. PlanDefinition has action.participant.typeCanonical, but this section is describing ActivityDefinition.\n\nUpdate the guidance and XML fragment to show an ActivityDefinition participant with type=device and typeCanonical pointing to the DeviceDefinition canonical URL. This preserves the <a href="https://jira.hl7.org/browse/FHIR-37698">FHIR-37698</a> intent while making the example implementable against the current R6 structures.\n\nEvidence: r6htmlpages/todo/abstractions/clinicalreasoning-topics-definitional-resources.json finding clinicalreasoning-topics-definitional-resources-H-001, r6htmlpages/todo/actions/clinicalreasoning-topics-definitional-resources.md, r6htmlpages/todo/research/clinicalreasoning-topics-definitional-resources.md, Jira <a href="https://jira.hl7.org/browse/FHIR-37698">FHIR-37698</a>, Jira <a href="https://jira.hl7.org/browse/FHIR-37565">FHIR-37565</a>, Jira <a href="https://jira.hl7.org/browse/FHIR-53410">FHIR-53410</a>, source/activitydefinition/structuredefinition-ActivityDefinition.xml, source/plandefinition/structuredefinition-PlanDefinition.xml, and source/medicationrequest/structuredefinition-MedicationRequest.xml.</pre></details>
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-37698">FHIR-37698</a> added guidance for representing a medication administration device in an ActivityDefinition, but the applied page text names action.typeCanonical. ActivityDefinition has no action element; the corresponding R6 ActivityDefinition path is participant.typeCanonical, with participant.type set to device. PlanDefinition has action.participant.typeCanonical, but this section is describing ActivityDefinition.
+
+Update the guidance and XML fragment to show an ActivityDefinition participant with type=device and typeCanonical pointing to the DeviceDefinition canonical URL. This preserves the <a href="https://jira.hl7.org/browse/FHIR-37698">FHIR-37698</a> intent while making the example implementable against the current R6 structures.
+
+Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-topics-definitional-resources.json finding clinicalreasoning-topics-definitional-resources-H-001, r6htmlpages/todo/actions/clinicalreasoning-topics-definitional-resources.md, r6htmlpages/todo/research/clinicalreasoning-topics-definitional-resources.md, Jira <a href="https://jira.hl7.org/browse/FHIR-37698">FHIR-37698</a>, Jira <a href="https://jira.hl7.org/browse/FHIR-37565">FHIR-37565</a>, Jira <a href="https://jira.hl7.org/browse/FHIR-53410">FHIR-53410</a>, source/activitydefinition/structuredefinition-ActivityDefinition.xml, source/plandefinition/structuredefinition-PlanDefinition.xml, and source/medicationrequest/structuredefinition-MedicationRequest.xml.</pre></details>
       
             <section class="file">
               <h3>source/clinicalreasoning-topics-definitional-resources.html <a class="pagelink" href="https://build.fhir.org/clinicalreasoning-topics-definitional-resources.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
@@ -351,7 +721,11 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-module.json finding cl
 
     <article class="commit" id="c-efd1d046a4">
       <h2><a href="#c-efd1d046a4">efd1d046a4</a> <a href="https://jira.hl7.org/browse/FHIR-53086">FHIR-53086</a>: Mark supporting documentation informative <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/efd1d046a49bf434ef9d5fd03591860127e0c80c">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53086">FHIR-53086</a> requested and resolved that the Clinical Reasoning supporting documentation page status be updated to informative while also adding references to the Clinical Guidelines and EBM-on-FHIR implementation guides. The content references were applied in PR 3914, but the current page header still showed Standards Status: Normative after a later broad status update.\n\nUpdate the page header to Standards Status: Informative so the visible page status matches the applied Jira resolution and neighboring Clinical Reasoning topic pages.\n\nEvidence: r6htmlpages/todo/abstractions/clinicalreasoning-topics-supporting-documentation.json finding clinicalreasoning-topics-supporting-documentation-H-001, r6htmlpages/todo/actions/clinicalreasoning-topics-supporting-documentation.md, r6htmlpages/todo/research/clinicalreasoning-topics-supporting-documentation.md, Jira <a href="https://jira.hl7.org/browse/FHIR-53086">FHIR-53086</a>, implementation commit 645fedca25affaec5feb32826641b78c9a397275, and later status commit 7466cfc63cd0b162497a42c80a67480eed86c75a.</pre></details>
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53086">FHIR-53086</a> requested and resolved that the Clinical Reasoning supporting documentation page status be updated to informative while also adding references to the Clinical Guidelines and EBM-on-FHIR implementation guides. The content references were applied in PR 3914, but the current page header still showed Standards Status: Normative after a later broad status update.
+
+Update the page header to Standards Status: Informative so the visible page status matches the applied Jira resolution and neighboring Clinical Reasoning topic pages.
+
+Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-topics-supporting-documentation.json finding clinicalreasoning-topics-supporting-documentation-H-001, r6htmlpages/todo/actions/clinicalreasoning-topics-supporting-documentation.md, r6htmlpages/todo/research/clinicalreasoning-topics-supporting-documentation.md, Jira <a href="https://jira.hl7.org/browse/FHIR-53086">FHIR-53086</a>, implementation commit 645fedca25affaec5feb32826641b78c9a397275, and later status commit 7466cfc63cd0b162497a42c80a67480eed86c75a.</pre></details>
       
             <section class="file">
               <h3>source/clinicalreasoning-topics-supporting-documentation.html <a class="pagelink" href="https://build.fhir.org/clinicalreasoning-topics-supporting-documentation.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
@@ -363,7 +737,13 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-module.json finding cl
 
     <article class="commit" id="c-c49cc0875b">
       <h2><a href="#c-c49cc0875b">c49cc0875b</a> <a href="https://jira.hl7.org/browse/FHIR-35981">FHIR-35981</a>: Use cql-identifier for qualified examples <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/c49cc0875b2bd5c926b6792a466a19c7b927c1e6">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-35981">FHIR-35981</a> says examples in the Using Expressions topic should use text/cql-expression or text/cql-identifier as appropriate rather than generic text/cql. The multiple-library examples qualify a named CQL expression by library name, so they are expression identifiers, not inline CQL or full-library CQL.\n\n<a href="https://jira.hl7.org/browse/FHIR-49581">FHIR-49581</a> further confirms that named library expressions use text/cql-identifier, qualified when multiple libraries are in scope.\n\nUpdate the XML and JSON qualified-expression examples from text/cql to text/cql-identifier.\n\nEvidence: r6htmlpages/todo/abstractions/clinicalreasoning-topics-using-expressions.json finding clinicalreasoning-topics-using-expressions-H-001, r6htmlpages/todo/actions/clinicalreasoning-topics-using-expressions.md, r6htmlpages/todo/research/clinicalreasoning-topics-using-expressions.md, Jira <a href="https://jira.hl7.org/browse/FHIR-35981">FHIR-35981</a>, Jira <a href="https://jira.hl7.org/browse/FHIR-49581">FHIR-49581</a>, and the page&#x27;s adjacent named-expression example already using text/cql-identifier.</pre></details>
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-35981">FHIR-35981</a> says examples in the Using Expressions topic should use text/cql-expression or text/cql-identifier as appropriate rather than generic text/cql. The multiple-library examples qualify a named CQL expression by library name, so they are expression identifiers, not inline CQL or full-library CQL.
+
+<a href="https://jira.hl7.org/browse/FHIR-49581">FHIR-49581</a> further confirms that named library expressions use text/cql-identifier, qualified when multiple libraries are in scope.
+
+Update the XML and JSON qualified-expression examples from text/cql to text/cql-identifier.
+
+Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-topics-using-expressions.json finding clinicalreasoning-topics-using-expressions-H-001, r6htmlpages/todo/actions/clinicalreasoning-topics-using-expressions.md, r6htmlpages/todo/research/clinicalreasoning-topics-using-expressions.md, Jira <a href="https://jira.hl7.org/browse/FHIR-35981">FHIR-35981</a>, Jira <a href="https://jira.hl7.org/browse/FHIR-49581">FHIR-49581</a>, and the page&#x27;s adjacent named-expression example already using text/cql-identifier.</pre></details>
       
             <section class="file">
               <h3>source/clinicalreasoning-topics-using-expressions.html <a class="pagelink" href="https://build.fhir.org/clinicalreasoning-topics-using-expressions.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s)</span></h3>
@@ -390,7 +770,11 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-module.json finding cl
 
     <article class="commit" id="c-36d226dd45">
       <h2><a href="#c-36d226dd45">36d226dd45</a> <a href="https://jira.hl7.org/browse/FHIR-28283">FHIR-28283</a>: Correct UCUM system URL <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/36d226dd45cb92142ffab22549d80ad852859df9">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-28283">FHIR-28283</a> added the Using Expressions Quantity guidance by mirroring the FHIRPath quantity discussion. The current page text misspells the UCUM system URL as http://unitsofmeausure.org, while the FHIRPath source and canonical UCUM URL use http://unitsofmeasure.org.\n\nCorrect the URL in the CQL System.Quantity mapping guidance so copied examples use the canonical UCUM system.\n\nEvidence: r6htmlpages/todo/abstractions/clinicalreasoning-topics-using-expressions.json finding clinicalreasoning-topics-using-expressions-H-002, r6htmlpages/todo/actions/clinicalreasoning-topics-using-expressions.md, r6htmlpages/todo/research/clinicalreasoning-topics-using-expressions.md, Jira <a href="https://jira.hl7.org/browse/FHIR-28283">FHIR-28283</a>, source/clinicalreasoning-topics-using-expressions.html, and source/fhirpath.html.</pre></details>
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-28283">FHIR-28283</a> added the Using Expressions Quantity guidance by mirroring the FHIRPath quantity discussion. The current page text misspells the UCUM system URL as http://unitsofmeausure.org, while the FHIRPath source and canonical UCUM URL use http://unitsofmeasure.org.
+
+Correct the URL in the CQL System.Quantity mapping guidance so copied examples use the canonical UCUM system.
+
+Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-topics-using-expressions.json finding clinicalreasoning-topics-using-expressions-H-002, r6htmlpages/todo/actions/clinicalreasoning-topics-using-expressions.md, r6htmlpages/todo/research/clinicalreasoning-topics-using-expressions.md, Jira <a href="https://jira.hl7.org/browse/FHIR-28283">FHIR-28283</a>, source/clinicalreasoning-topics-using-expressions.html, and source/fhirpath.html.</pre></details>
       
             <section class="file">
               <h3>source/clinicalreasoning-topics-using-expressions.html <a class="pagelink" href="https://build.fhir.org/clinicalreasoning-topics-using-expressions.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
@@ -402,7 +786,11 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-module.json finding cl
 
     <article class="commit" id="c-289218c280">
       <h2><a href="#c-289218c280">289218c280</a> <a href="https://jira.hl7.org/browse/FHIR-53080">FHIR-53080</a>: Fix cql-identifier markup <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/289218c280a230ee6dc2518a49bbc72b212771e5">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53080">FHIR-53080</a> added the Using Expressions backwards-compatibility note for text/cql, text/cql-identifier, and text/cql-expression. The note rendered text/cql-identifier using a stray &lt;text&gt; element while the surrounding media types use code markup.\n\nReplace the stray &lt;text&gt; element with &lt;code&gt; so the page markup is valid and renders consistently. This is an editorial markup correction only.\n\nEvidence: r6htmlpages/todo/abstractions/clinicalreasoning-topics-using-expressions.json finding clinicalreasoning-topics-using-expressions-E-001, r6htmlpages/todo/actions/clinicalreasoning-topics-using-expressions.md, r6htmlpages/todo/research/clinicalreasoning-topics-using-expressions.md, Jira <a href="https://jira.hl7.org/browse/FHIR-53080">FHIR-53080</a>, and source/clinicalreasoning-topics-using-expressions.html.</pre></details>
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53080">FHIR-53080</a> added the Using Expressions backwards-compatibility note for text/cql, text/cql-identifier, and text/cql-expression. The note rendered text/cql-identifier using a stray &lt;text&gt; element while the surrounding media types use code markup.
+
+Replace the stray &lt;text&gt; element with &lt;code&gt; so the page markup is valid and renders consistently. This is an editorial markup correction only.
+
+Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-topics-using-expressions.json finding clinicalreasoning-topics-using-expressions-E-001, r6htmlpages/todo/actions/clinicalreasoning-topics-using-expressions.md, r6htmlpages/todo/research/clinicalreasoning-topics-using-expressions.md, Jira <a href="https://jira.hl7.org/browse/FHIR-53080">FHIR-53080</a>, and source/clinicalreasoning-topics-using-expressions.html.</pre></details>
       
             <section class="file">
               <h3>source/clinicalreasoning-topics-using-expressions.html <a class="pagelink" href="https://build.fhir.org/clinicalreasoning-topics-using-expressions.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 tag change(s)</span></h3>
@@ -414,7 +802,7 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-module.json finding cl
 
     <article class="commit" id="c-abcc38ad33">
       <h2><a href="#c-abcc38ad33">abcc38ad33</a> <a href="https://jira.hl7.org/browse/FHIR-37692">FHIR-37692</a>: Clarify constraint key uniqueness <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/abcc38ad3303c834d7dc76750c178f9ab5490c6d">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-37692">FHIR-37692</a> resolved that constraint ids SHALL be defined such that they are unique within a StructureDefinition, while recognizing that they may appear in multiple places in derived models due to slicing.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-37692">FHIR-37692</a> resolved that constraint ids SHALL be defined such that they are unique within a StructureDefinition, while recognizing that they may appear in multiple places in derived models due to slicing.
 
 The current conformance-rules page had weaker wording about keys being unique when declared and validators checking they are as meaningfully unique as possible. Align the page with the published Jira resolution so implementers and tooling authors see the intended scope and slicing exception.
 
@@ -430,7 +818,7 @@ Evidence: r6htmlpages/todo/abstractions/conformance-rules.json finding conforman
 
     <article class="commit" id="c-9d8e08942d">
       <h2><a href="#c-9d8e08942d">9d8e08942d</a> <a href="https://jira.hl7.org/browse/FHIR-25034">FHIR-25034</a>: Update SampledData example interval <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/9d8e08942db7528be7daad8ed510e03f7aa7c684">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-25034">FHIR-25034</a> changed SampledData.period to SampledData.interval and added intervalUnit. <a href="https://jira.hl7.org/browse/FHIR-35948">FHIR-35948</a> later confirmed the R6 SampledData shape around interval/offset timing.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-25034">FHIR-25034</a> changed SampledData.period to SampledData.interval and added intervalUnit. <a href="https://jira.hl7.org/browse/FHIR-35948">FHIR-35948</a> later confirmed the R6 SampledData shape around interval/offset timing.
 
 Update the SampledData example XML to use interval and intervalUnit, and update the paired JSON to include intervalUnit and JSON numeric primitives for the touched numeric fields. This keeps the example consistent with the current R6 datatype definition.
 
@@ -474,7 +862,7 @@ Evidence: r6htmlpages/todo/abstractions/datatypes-examples.json finding datatype
 
     <article class="commit" id="c-9127e79948">
       <h2><a href="#c-9127e79948">9127e79948</a> <a href="https://jira.hl7.org/browse/FHIR-20670">FHIR-20670</a>: Restore Timing example roots <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/9127e799483fb5b08ca258c73d89b96975650c9d">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-20670">FHIR-20670</a> reported that the Timing datatype examples were using schedule as the root node. The issue was resolved for R5 as a persuasive correction so that the examples would use the less confusing Timing root name.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-20670">FHIR-20670</a> reported that the Timing datatype examples were using schedule as the root node. The issue was resolved for R5 as a persuasive correction so that the examples would use the less confusing Timing root name.
 
 The correction was originally introduced by commit b1a191ea63c373039d54c387aced8a9f11daea24, but the examples later reverted to schedule while RatioRange examples were added in b9fd58139d35c8aa90083ae99a279c8a6d3dd854.
 
@@ -582,7 +970,7 @@ Evidence: r6htmlpages/todo/abstractions/datatypes-examples.json finding datatype
 
     <article class="commit" id="c-1a2673457e">
       <h2><a href="#c-1a2673457e">1a2673457e</a> <a href="https://jira.hl7.org/browse/FHIR-47467">FHIR-47467</a>: Fix datatype mapping see-also links <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/1a2673457efcf27be1e9c9e8768dd743ce34d652">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-47467">FHIR-47467</a> updated R6 mapping-page links because the mappings are now maintained in a separate IG. The applied change on datatypes-mappings.html also changed each non-primitive extension link to extensions-datatypes.html#primitive and changed the conversions link label to Extensions, leaving two visible Extensions links in every see-also row.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-47467">FHIR-47467</a> updated R6 mapping-page links because the mappings are now maintained in a separate IG. The applied change on datatypes-mappings.html also changed each non-primitive extension link to extensions-datatypes.html#primitive and changed the conversions link label to Extensions, leaving two visible Extensions links in every see-also row.
 
 Restore the datatype-specific extension anchors and relabel the conversions links as Conversions. This keeps the <a href="https://jira.hl7.org/browse/FHIR-47467">FHIR-47467</a> intent of avoiding the old R4-specific label while making the two links distinguishable and routing readers to the matching datatype sections.
 
@@ -634,7 +1022,7 @@ Evidence: r6htmlpages/todo/abstractions/datatypes-mappings.json finding datatype
 
     <article class="commit" id="c-dda3e94052">
       <h2><a href="#c-dda3e94052">dda3e94052</a> <a href="https://jira.hl7.org/browse/FHIR-40624">FHIR-40624</a>: Fix Age quantity variation heading <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/dda3e940522fd65043f249560bfe21b0f561f0ea">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-40624">FHIR-40624</a> requested separate subheaders for the defined Quantity variations so each variation is easier to locate. The implemented datatypes page created the Age row but left the surrounding anchor and h4 copied as Distance, producing duplicate Distance subheaders.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-40624">FHIR-40624</a> requested separate subheaders for the defined Quantity variations so each variation is easier to locate. The implemented datatypes page created the Age row but left the surrounding anchor and h4 copied as Distance, producing duplicate Distance subheaders.
 
 Change the copied subheader and anchor to Age so the visible Quantity variation section matches the Age table row and generated navigation intent.
 
@@ -651,7 +1039,7 @@ Evidence: r6htmlpages/todo/abstractions/datatypes.json finding datatypes-E-001, 
 
     <article class="commit" id="c-ff71d73ab2">
       <h2><a href="#c-ff71d73ab2">ff71d73ab2</a> <a href="https://jira.hl7.org/browse/FHIR-46789">FHIR-46789</a>: Clarify document Bundle signature guidance <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/ff71d73ab25a264aeac203646ad9432ffaca11df">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-46789">FHIR-46789</a> removed the problematic attester/KeyInfo guidance for document Bundle signatures and asked the documents page to make the signing mechanism clearer.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-46789">FHIR-46789</a> removed the problematic attester/KeyInfo guidance for document Bundle signatures and asked the documents page to make the signing mechanism clearer.
 
 R6 signature work later deprecated Bundle.signature and the current digital signatures page says embedded document Bundle signatures use Provenance resources contained within the Bundle. Update documents.html to point directly to the Provenance-based signing-Bundles rules instead of using a generic signatures-page sentence or reviving the deprecated Bundle.signature wording.
 
@@ -668,7 +1056,7 @@ Evidence: r6htmlpages/todo/abstractions/documents.json finding documents-H-001, 
 
     <article class="commit" id="c-37e3fc4d2d">
       <h2><a href="#c-37e3fc4d2d">37e3fc4d2d</a> <a href="https://jira.hl7.org/browse/FHIR-45507">FHIR-45507</a>: State document Bundle graph requirement <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/37e3fc4d2db98dbbda4282906d02d6181a3700d2">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-45507">FHIR-45507</a> requested that the documents page point to the new Graph-connected Bundles guidance with the explicit rule that all document Bundles SHALL be a fully-interconnected graph.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-45507">FHIR-45507</a> requested that the documents page point to the new Graph-connected Bundles guidance with the explicit rule that all document Bundles SHALL be a fully-interconnected graph.
 
 The current page only included a trailing &quot;See Graph-connected Bundles&quot; sentence inside the supporting-information list item, and the sentence was missing punctuation after URI. Keep the <a href="https://jira.hl7.org/browse/FHIR-43295">FHIR-43295</a> reference-mechanism wording on the supporting-information item, add the missing period, and state the document-Bundle-level graph requirement as its own paragraph.
 
@@ -703,7 +1091,7 @@ Evidence: r6htmlpages/todo/abstractions/documents.json findings documents-H-002 
 
     <article class="commit" id="c-2d67c406bf">
       <h2><a href="#c-2d67c406bf">2d67c406bf</a> <a href="https://jira.hl7.org/browse/FHIR-52892">FHIR-52892</a>: Remove copied doseAdministrationAid comment <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/2d67c406bfd9c1f2006a6e10f33af6676baaad27">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-52892">FHIR-52892</a> added MedicationDispense.doseAdministrationAid to describe adherence packaging for a dispense.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-52892">FHIR-52892</a> added MedicationDispense.doseAdministrationAid to describe adherence packaging for a dispense.
 
 The added element carried a copied dosageInstruction comment about tapering doses and multiple dosage instructions. That comment does not describe doseAdministrationAid, duplicates obsolete R6 dosageInstruction guidance, and was not part of the <a href="https://jira.hl7.org/browse/FHIR-52892">FHIR-52892</a> resolution.
 
@@ -721,7 +1109,7 @@ Evidence: Jira <a href="https://jira.hl7.org/browse/FHIR-52892">FHIR-52892</a>, 
 
     <article class="commit" id="c-5235cb3e0d">
       <h2><a href="#c-5235cb3e0d">5235cb3e0d</a> <a href="https://jira.hl7.org/browse/FHIR-54014">FHIR-54014</a>: Align dosage renderedInstruction prose <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/5235cb3e0dc6c3f86d410e52c0f153a6db246d37">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-54014">FHIR-54014</a> made DosageDetails.renderedInstruction mandatory and added guidance that renderedInstructions must always be present to communicate full dosage intent.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-54014">FHIR-54014</a> made DosageDetails.renderedInstruction mandatory and added guidance that renderedInstructions must always be present to communicate full dosage intent.
 
 The datatype source already reflects the 1..1 cardinality and updated comment, but dosage.html still said dosages may contain renderedInstruction and that applications SHOULD consider populating it. Update the prose to state that dosages SHALL contain renderedInstruction, while structured dosage data remains optional depending on use case.
 
@@ -740,7 +1128,7 @@ Evidence: r6htmlpages/todo/abstractions/dosage.json finding dosage-H-004, r6html
 
     <article class="commit" id="c-01f38c9745">
       <h2><a href="#c-01f38c9745">01f38c9745</a> <a href="https://jira.hl7.org/browse/FHIR-31735">FHIR-31735</a>: Restore reference implementations link <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/01f38c9745ba36ac72502542d28e9ada8a142354">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-31735">FHIR-31735</a> and <a href="https://jira.hl7.org/browse/FHIR-30088">FHIR-30088</a> both resolved to keep reference implementation/library lists outside the core specification but reachable from the downloads page through Confluence.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-31735">FHIR-31735</a> and <a href="https://jira.hl7.org/browse/FHIR-30088">FHIR-30088</a> both resolved to keep reference implementation/library lists outside the core specification but reachable from the downloads page through Confluence.
 
 PR <a href="https://github.com/HL7/fhir/issues/3987">#3987</a> removed the remaining Reference Implementations row while updating the R6 package links, leaving downloads.html with only the FHIR Tools Registry handoff. Restore a concise Reference Implementations row pointing to the Open Source Implementations Confluence page so the external list remains discoverable from downloads.html.
 
@@ -781,7 +1169,7 @@ Evidence: r6htmlpages/todo/abstractions/downloads.json finding downloads-H-001, 
 
     <article class="commit" id="c-698d4bb86d">
       <h2><a href="#c-698d4bb86d">698d4bb86d</a> <a href="https://jira.hl7.org/browse/FHIR-19608">FHIR-19608</a>: Fix ElementDefinition JSON examples <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/698d4bb86d83483248fd42e8e82a1ee3be401eee">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-19608">FHIR-19608</a> added JSON tabs/examples so low-level datatype and ElementDefinition examples could be shown in both XML and JSON.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-19608">FHIR-19608</a> added JSON tabs/examples so low-level datatype and ElementDefinition examples could be shown in both XML and JSON.
 
 Two JSON snippets on elementdefinition-examples.html were malformed: the complex Coding example had corrupted extension url/value pairs, and the invalid repeating-value example omitted the closing coding array bracket before text.
 
@@ -878,7 +1266,7 @@ Evidence: r6htmlpages/todo/abstractions/elementdefinition-examples.json finding 
 
     <article class="commit" id="c-3d9b8a3ddf">
       <h2><a href="#c-3d9b8a3ddf">3d9b8a3ddf</a> <a href="https://jira.hl7.org/browse/FHIR-50391">FHIR-50391</a>: Add slicer snapshot rendering caveat <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/3d9b8a3ddf832ff1aaf1f4f4f98ec2daf3811d9c">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-50391">FHIR-50391</a> resolved the slicing guidance for constraints, mustSupport, and obligations on repeating elements. The applied ElementDefinition text includes the main constraint list and mustSupport/obligation ambiguity guidance, but omits a follow-up Jira comment and Zulip conclusion explaining that slicer constraints may not be shown on each slice in generated snapshots.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-50391">FHIR-50391</a> resolved the slicing guidance for constraints, mustSupport, and obligations on repeating elements. The applied ElementDefinition text includes the main constraint list and mustSupport/obligation ambiguity guidance, but omits a follow-up Jira comment and Zulip conclusion explaining that slicer constraints may not be shown on each slice in generated snapshots.
 
 Add the missing caveat under the slicing rules: constraints on the slicing entry apply even when not explicitly rendered on each slice in the snapshot; authors who want the constraints displayed in the snapshot must define them on the slices, although this is not necessary for validation.
 
@@ -896,7 +1284,7 @@ Evidence: r6htmlpages/todo/abstractions/elementdefinition.json finding elementde
 
     <article class="commit" id="c-d0971cc69a">
       <h2><a href="#c-d0971cc69a">d0971cc69a</a> <a href="https://jira.hl7.org/browse/FHIR-47279">FHIR-47279</a>: Align Exchange subscriptions wording <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/d0971cc69a08c2875d4273c62ea1468ef1f13da2">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-47279">FHIR-47279</a> resolved that subscriptions should not be described as establishing &quot;proactive&quot; notifications and updated the canonical Subscriptions page to say subscriptions establish a request for event or change notifications.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-47279">FHIR-47279</a> resolved that subscriptions should not be described as establishing &quot;proactive&quot; notifications and updated the canonical Subscriptions page to say subscriptions establish a request for event or change notifications.
 
 The Exchange module retained the earlier &quot;proactive event notifications&quot; wording in its Subscriptions Framework summary. Update that summary to use the same request-for-event-or-change-notifications phrasing so the module index matches the R6 subscription clarification.
 
@@ -912,7 +1300,7 @@ Evidence: r6htmlpages/todo/abstractions/exchange-module.json finding exchange-mo
 
     <article class="commit" id="c-07d6025842">
       <h2><a href="#c-07d6025842">07d6025842</a> <a href="https://jira.hl7.org/browse/FHIR-34212">FHIR-34212</a>: Align participation profile canonical <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/07d602584203688843f81a30efe52a97522cfcb9">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-34212">FHIR-34212</a> resolved that the participation-agreement extension URL in the instance and the referencing Patient profile should match the canonical URL in the extension definition.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-34212">FHIR-34212</a> resolved that the participation-agreement extension URL in the instance and the referencing Patient profile should match the canonical URL in the extension definition.
 
 The Patient instance had been corrected, but the XML Patient profile and later JSON Patient profile still referenced http://example.org/phr/documents/fhir/StructureDefinition/participation-agreement. Update both profile references to http://example.org/fhir/StructureDefinition/participation-agreement.
 
@@ -951,7 +1339,7 @@ Evidence: r6htmlpages/todo/abstractions/extensibility-examples.json finding exte
 
     <article class="commit" id="c-db323f9559">
       <h2><a href="#c-db323f9559">db323f9559</a> <a href="https://jira.hl7.org/browse/FHIR-34212">FHIR-34212</a>: Move extension cardinality to roots <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/db323f9559c35feff7e99bbb60d698420224e98a">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-34212">FHIR-34212</a> resolved that the example extension cardinalities should be on the Extension root element rather than Extension.value. The current examples had removed the old value max but still omitted root cardinalities, and the name-qualifier simple extension still showed value min 0.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-34212">FHIR-34212</a> resolved that the example extension cardinalities should be on the Extension root element rather than Extension.value. The current examples had removed the old value max but still omitted root cardinalities, and the name-qualifier simple extension still showed value min 0.
 
 Add the participation-agreement root cardinality as 1..* and the name-qualifier root cardinality as 0..* in both XML and JSON snippets. Keep simple extension values constrained to one value when the extension is present by changing the name-qualifier value min to 1.
 
@@ -1028,7 +1416,7 @@ Evidence: r6htmlpages/todo/abstractions/extensibility-examples.json finding exte
 
     <article class="commit" id="c-18e0ecf760">
       <h2><a href="#c-18e0ecf760">18e0ecf760</a> <a href="https://jira.hl7.org/browse/FHIR-37903">FHIR-37903</a>: Fix modifier example fragments <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/18e0ecf7604907ce21045b176a6c890ca79b70b4">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-37903">FHIR-37903</a> added the worked modifier-extension example using a Communication resource. The XML and JSON instance blocks were labelled with fragment=&quot;Patient&quot;, even though the example content is Communication.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-37903">FHIR-37903</a> added the worked modifier-extension example using a Communication resource. The XML and JSON instance blocks were labelled with fragment=&quot;Patient&quot;, even though the example content is Communication.
 
 Change both fragment labels to Communication so the example/tab tooling and visible resource content agree.
 
@@ -1045,7 +1433,7 @@ Evidence: r6htmlpages/todo/abstractions/extensibility-examples.json finding exte
 
     <article class="commit" id="c-0a81502a98">
       <h2><a href="#c-0a81502a98">0a81502a98</a> <a href="https://jira.hl7.org/browse/FHIR-18362">FHIR-18362</a>: Align unknown extension summary <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/0a81502a983b168d5fe538fcc8cadf128beb03cb">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-18362">FHIR-18362</a> removed the recommendation to ignore unknown non-modifier extensions, replacing it with guidance not to reject instances and to preserve unrecognized non-modifier extensions when possible.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-18362">FHIR-18362</a> removed the recommendation to ignore unknown non-modifier extensions, replacing it with guidance not to reject instances and to preserve unrecognized non-modifier extensions when possible.
 
 The body text already reflects that rule, but the summary still told readers to process known extensions and ignore other extensions except modifier extensions. Update the summary bullet to preserve unrecognized non-modifier extensions when possible and ignore them only when preservation is not possible.
 
@@ -1061,7 +1449,7 @@ Evidence: r6htmlpages/todo/abstractions/extensibility.json finding extensibility
 
     <article class="commit" id="c-070549553e">
       <h2><a href="#c-070549553e">070549553e</a> <a href="https://jira.hl7.org/browse/FHIR-23867">FHIR-23867</a>: State complex extension authoring rule <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/070549553e7fbbcad90f71ca132bf951b28f2afc">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-23867">FHIR-23867</a> resolved that the extensibility page should identify the exact StructureDefinition fields that make an extension complex: value[x] constrained to 0..0 and at least one nested extension defined.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-23867">FHIR-23867</a> resolved that the extensibility page should identify the exact StructureDefinition fields that make an extension complex: value[x] constrained to 0..0 and at least one nested extension defined.
 
 The current page describes complex extensions as nested extensions with no value, but does not state the authoring rule. Add that explicit StructureDefinition guidance in the Extension Element introduction.
 
@@ -1077,7 +1465,7 @@ Evidence: r6htmlpages/todo/abstractions/extensibility.json finding extensibility
 
     <article class="commit" id="c-b489c57d03">
       <h2><a href="#c-b489c57d03">b489c57d03</a> <a href="https://jira.hl7.org/browse/FHIR-53088">FHIR-53088</a>: Fix Extension canonical literal <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/b489c57d03a41f4b5e62e2c64ef3de551ba2ced5">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53088">FHIR-53088</a> clarified the URL exception for child extension slices introduced while defining a complex extension based on http://hl7.org/fhir/StructureDefinition/Extension.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53088">FHIR-53088</a> clarified the URL exception for child extension slices introduced while defining a complex extension based on http://hl7.org/fhir/StructureDefinition/Extension.
 
 The applied text includes a stray apostrophe inside the canonical URL literal. Remove the apostrophe so readers do not copy an invalid canonical URL from the SHALL sentence.
 
@@ -1093,7 +1481,7 @@ Evidence: r6htmlpages/todo/abstractions/extensibility.json finding extensibility
 
     <article class="commit" id="c-2f4a8f1d75">
       <h2><a href="#c-2f4a8f1d75">2f4a8f1d75</a> <a href="https://jira.hl7.org/browse/FHIR-33256">FHIR-33256</a>: Fix FHIRPatch extension example <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/2f4a8f1d75e4b3acec0eb6fbe6d30ed7f4589d8a">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-33256">FHIR-33256</a> added examples for using extensions with FHIRPath Patch. The applied extension examples were labelled as JSON while containing XML, used valueString for the operation type, and represented Reference.reference as an invalid XML attribute/element shape.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-33256">FHIR-33256</a> added examples for using extensions with FHIRPath Patch. The applied extension examples were labelled as JSON while containing XML, used valueString for the operation type, and represented Reference.reference as an invalid XML attribute/element shape.
 
 Mark the XML examples as XML, use valueCode for the add operation type to match the FHIRPath Patch Parameters profile and patch-operation binding, and represent Device/1 as a valid valueReference/reference element.
 
@@ -1190,7 +1578,7 @@ Evidence: r6htmlpages/todo/abstractions/fhirpatch.json finding fhirpatch-H-001, 
 
     <article class="commit" id="c-63acbb06ef">
       <h2><a href="#c-63acbb06ef">63acbb06ef</a> <a href="https://jira.hl7.org/browse/FHIR-44817">FHIR-44817</a>: Correct Resource.id type example <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/63acbb06efeb9eb0e4d3787fef6d2b2266176fbf">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-44817">FHIR-44817</a> resolved that Resource.id should be treated as FHIR.id and not System.String for FHIRPath type tests. The current example stated the opposite: Patient.id is System.String and not FHIR.id.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-44817">FHIR-44817</a> resolved that Resource.id should be treated as FHIR.id and not System.String for FHIRPath type tests. The current example stated the opposite: Patient.id is System.String and not FHIR.id.
 
 Reverse the example so it shows Patient.id is FHIR.id and Patient.id is not System.String, matching the Jira resolution and later Zulip clarification.
 
@@ -1209,7 +1597,7 @@ Evidence: r6htmlpages/todo/abstractions/fhirpath.json finding fhirpath-H-001, r6
 
     <article class="commit" id="c-ed89ce0f19">
       <h2><a href="#c-ed89ce0f19">ed89ce0f19</a> <a href="https://jira.hl7.org/browse/FHIR-45455">FHIR-45455</a>: Disambiguate subsumes anchors <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/ed89ce0f19ef8489dcdd439968888dfa2eb3d509">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-45455">FHIR-45455</a> added bookmark anchors for FHIRPath functions. The page currently has two fn-subsumes anchors: one for the FHIR-specific subsumes() function and one for %terminologies.subsumes().
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-45455">FHIR-45455</a> added bookmark anchors for FHIRPath functions. The page currently has two fn-subsumes anchors: one for the FHIR-specific subsumes() function and one for %terminologies.subsumes().
 
 Give the terminology-service API anchor a distinct fn-terminologies-subsumes name so links to the FHIR-specific subsumes() function remain unambiguous.
 
@@ -1225,7 +1613,7 @@ Evidence: r6htmlpages/todo/abstractions/fhirpath.json finding fhirpath-E-001, r6
 
     <article class="commit" id="c-c68547fac7">
       <h2><a href="#c-c68547fac7">c68547fac7</a> <a href="https://jira.hl7.org/browse/FHIR-20846">FHIR-20846</a>: Clean up Type Factory examples <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/c68547fac784de478f0df335c70f3de9b9a0c4dc">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-20846">FHIR-20846</a> added the Type Factory API examples for common FHIR datatypes. The current examples include several copy/paste defects: HumanName.family is described as HumanName.system, the Address example uses an email address as the city, the Quantity example quotes a decimal value, the Coding example has a broken string literal, and two examples contain malformed http:/ URLs or a URL where a property name belongs.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-20846">FHIR-20846</a> added the Type Factory API examples for common FHIR datatypes. The current examples include several copy/paste defects: HumanName.family is described as HumanName.system, the Address example uses an email address as the city, the Quantity example quotes a decimal value, the Coding example has a broken string literal, and two examples contain malformed http:/ URLs or a URL where a property name belongs.
 
 Correct the examples and parameter descriptions so the Type Factory section uses valid property mappings and copyable example expressions.
 
@@ -1246,7 +1634,7 @@ Evidence: r6htmlpages/todo/abstractions/fhirpath.json finding fhirpath-E-002, r6
 
     <article class="commit" id="c-48fe339a7f">
       <h2><a href="#c-48fe339a7f">48fe339a7f</a> <a href="https://jira.hl7.org/browse/FHIR-45455">FHIR-45455</a>: Fix Observation value ofType example <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/48fe339a7fc5d5a4322c217466df69a524f01637">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-45455">FHIR-45455</a> added examples for FHIR-specific FHIRPath functions. The current ofType() example uses Observation.value.ofType(canonical), but Observation.value[x] does not allow canonical as one of its datatypes.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-45455">FHIR-45455</a> added examples for FHIR-specific FHIRPath functions. The current ofType() example uses Observation.value.ofType(canonical), but Observation.value[x] does not allow canonical as one of its datatypes.
 
 Use CodeableConcept, which is one of the valid Observation.value[x] datatypes, so the example demonstrates type filtering against a real polymorphic choice.
 
@@ -1264,7 +1652,7 @@ Evidence: r6htmlpages/todo/abstractions/fhirpath.json finding fhirpath-E-003, r6
 
     <article class="commit" id="c-65b49ac1f1">
       <h2><a href="#c-65b49ac1f1">65b49ac1f1</a> <a href="https://jira.hl7.org/browse/FHIR-38872">FHIR-38872</a>: Clean up General Service API wording <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/65b49ac1f1733e9ebf7167a4299e069e5aafab95">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-38872">FHIR-38872</a> added the General Service API for FHIRPath server interactions. Several current descriptions retained copy/paste text from nearby operations: update described create behavior, capabilities named CapabilitiesStatement, and the everything/apply operations both said they get a resource from the server.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-38872">FHIR-38872</a> added the General Service API for FHIRPath server interactions. Several current descriptions retained copy/paste text from nearby operations: update described create behavior, capabilities named CapabilitiesStatement, and the everything/apply operations both said they get a resource from the server.
 
 Correct the affected descriptions so each entry names the operation it performs and uses the current CapabilityStatement resource name.
 
@@ -1287,7 +1675,7 @@ Evidence: r6htmlpages/todo/abstractions/fhirpath.json finding fhirpath-E-004, r6
 
     <article class="commit" id="c-92bd362afc">
       <h2><a href="#c-92bd362afc">92bd362afc</a> <a href="https://jira.hl7.org/browse/FHIR-37635">FHIR-37635</a>/<a href="https://jira.hl7.org/browse/FHIR-29689">FHIR-29689</a>: Clean up financial module prose <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/92bd362afc62802c94160e19a01fee1b990c8a96">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-37635">FHIR-37635</a> introduced the 3-tier line-item explanation, and <a href="https://jira.hl7.org/browse/FHIR-29689">FHIR-29689</a> introduced the related tax guidance. The current Financial Module prose contains visible typo and copy defects in those sections, including &quot;current only&quot;, &quot;unlimited numer&quot;, &quot;unlimited number or .details&quot;, &quot;strictures&quot;, a malformed ,item.detail path, inconsistent .subdetail casing, and &quot;breakdown&quot; where the verb phrase is intended.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-37635">FHIR-37635</a> introduced the 3-tier line-item explanation, and <a href="https://jira.hl7.org/browse/FHIR-29689">FHIR-29689</a> introduced the related tax guidance. The current Financial Module prose contains visible typo and copy defects in those sections, including &quot;current only&quot;, &quot;unlimited numer&quot;, &quot;unlimited number or .details&quot;, &quot;strictures&quot;, a malformed ,item.detail path, inconsistent .subdetail casing, and &quot;breakdown&quot; where the verb phrase is intended.
 
 Correct the wording and element-path spelling while preserving the intended 3-tier hierarchy and tax formulas.
 
@@ -1305,7 +1693,7 @@ Evidence: r6htmlpages/todo/abstractions/financial-module.json finding financial-
 
     <article class="commit" id="c-a9fe7ac4b0">
       <h2><a href="#c-a9fe7ac4b0">a9fe7ac4b0</a> <a href="https://jira.hl7.org/browse/FHIR-25408">FHIR-25408</a>: Remove stale R3 GraphQL wording <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/a9fe7ac4b009cebfe011ab28d2cebe948e0cd7a5">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-25408">FHIR-25408</a> identified R3-specific wording and examples in the GraphQL field-selection section. The implementation replaced hardcoded test-server URLs with the release-neutral test-server variable, but the visible prose still described the example as a Patient resource (r3).
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-25408">FHIR-25408</a> identified R3-specific wording and examples in the GraphQL field-selection section. The implementation replaced hardcoded test-server URLs with the release-neutral test-server variable, but the visible prose still described the example as a Patient resource (r3).
 
 Remove the stale release marker and make the sentence describe a GraphQL query against the Patient resource without tying it to STU3.
 
@@ -1321,7 +1709,7 @@ Evidence: r6htmlpages/todo/abstractions/graphql.json finding graphql-E-001, r6ht
 
     <article class="commit" id="c-c2359bcae9">
       <h2><a href="#c-c2359bcae9">c2359bcae9</a> <a href="https://jira.hl7.org/browse/FHIR-24866">FHIR-24866</a>: Fix glossary page metadata <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/c2359bcae97b0fae56b03b6399c76cf5385a01dc">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-24866">FHIR-24866</a> replaced the old help.html placeholder with the FHIR Glossary. The visible page heading is Glossary, but the source still declared the page title as Version History and kept a stale top-level history anchor.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-24866">FHIR-24866</a> replaced the old help.html placeholder with the FHIR Glossary. The visible page heading is Glossary, but the source still declared the page title as Version History and kept a stale top-level history anchor.
 
 Update the settitle macro and top anchor to glossary-specific values so generated metadata and deep links match the current page content.
 
@@ -1339,7 +1727,7 @@ Evidence: r6htmlpages/todo/abstractions/help.json finding help-E-001, r6htmlpage
 
     <article class="commit" id="c-4f67bfcbda">
       <h2><a href="#c-4f67bfcbda">4f67bfcbda</a> <a href="https://jira.hl7.org/browse/FHIR-49646">FHIR-49646</a>: Align conditional summary paths <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/4f67bfcbda8c1a37c31821538f00ed73e8d22576">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-49646">FHIR-49646</a> added the missing conditional patch URL as PATCH [base]/[type]?[search parameters], while the summary table still showed patch-conditional as /[type]/[id]?.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-49646">FHIR-49646</a> added the missing conditional patch URL as PATCH [base]/[type]?[search parameters], while the summary table still showed patch-conditional as /[type]/[id]?.
 
 The conditional update body uses the same type-level search form, PUT [base]/[type]?[search parameters], but its summary row also showed /[type]/[id]?.
 
@@ -1358,7 +1746,7 @@ Evidence: r6htmlpages/todo/abstractions/http.json finding http-H-002, r6htmlpage
 
     <article class="commit" id="c-aef0ecd2e7">
       <h2><a href="#c-aef0ecd2e7">aef0ecd2e7</a> <a href="https://jira.hl7.org/browse/FHIR-40496">FHIR-40496</a>: Complete capabilities 404 sentence <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/aef0ecd2e744036f28c5279f618f0575d2e8d519">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-40496">FHIR-40496</a>&#x27;s approved resolution says the capabilities interaction should state that, if GET returns 404, FHIR or the specified version is not supported on the nominated service URL.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-40496">FHIR-40496</a>&#x27;s approved resolution says the capabilities interaction should state that, if GET returns 404, FHIR or the specified version is not supported on the nominated service URL.
 
 The implementation left that sentence dangling after &quot;is not supported on the&quot;. Add the missing phrase so the source matches the accepted wording.
 
@@ -1374,7 +1762,7 @@ Evidence: r6htmlpages/todo/abstractions/http.json finding http-H-003, r6htmlpage
 
     <article class="commit" id="c-7067667075">
       <h2><a href="#c-7067667075">7067667075</a> <a href="https://jira.hl7.org/browse/FHIR-50863">FHIR-50863</a>: Align resourceDefinition format guidance <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/7067667075e728153e74722699a3d7a3da0943dd">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-50863">FHIR-50863</a> allows the JSON resourceDefinition property and XML resourceDefinition attribute to remain present after an additional resource moves into core, for backward compatibility. It also says they SHOULD NOT be added and that any present version SHALL match the published core FHIR version.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-50863">FHIR-50863</a> allows the JSON resourceDefinition property and XML resourceDefinition attribute to remain present after an additional resource moves into core, for backward compatibility. It also says they SHOULD NOT be added and that any present version SHALL match the published core FHIR version.
 
 The JSON and XML format pages still stated that resourceDefinition is not present when the resource is defined in core. Align both format pages with the later moved-to-core compatibility rule.
 
@@ -1397,7 +1785,7 @@ Evidence: r6htmlpages/todo/abstractions/json.json finding json-H-001, r6htmlpage
 
     <article class="commit" id="c-75a197123d">
       <h2><a href="#c-75a197123d">75a197123d</a> <a href="https://jira.hl7.org/browse/FHIR-47629">FHIR-47629</a>: Remove stray JSON warning colon <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/75a197123d5f706de4d2fd55a64a21f9fbf93ca0">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-47629">FHIR-47629</a> added a dragon warning to the JSON page about cardinality changes across versions. The applied source left a standalone colon between the warning block and the primitive-elements heading.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-47629">FHIR-47629</a> added a dragon warning to the JSON page about cardinality changes across versions. The applied source left a standalone colon between the warning block and the primitive-elements heading.
 
 Remove the stray punctuation so the rendered page does not show an extra colon outside the warning text.
 
@@ -1413,7 +1801,7 @@ Evidence: r6htmlpages/todo/abstractions/json.json finding json-E-002, r6htmlpage
 
     <article class="commit" id="c-b6ce18ff07">
       <h2><a href="#c-b6ce18ff07">b6ce18ff07</a> <a href="https://jira.hl7.org/browse/FHIR-28295">FHIR-28295</a>: Refer LOINC copyright notice to THO <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/b6ce18ff07e41fc12ef818f5c81977e1f67df710">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-28295">FHIR-28295</a> resolved that the FHIR LOINC guidance should remove the hard-coded &#x27;LOINC is copyright 1995-2020...&#x27; statement and instead refer to terminology.hl7.org for copyright information. Jira comments specifically note that license.html#loinc is the source of the statement used by the LOINC guidance and should be updated to match.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-28295">FHIR-28295</a> resolved that the FHIR LOINC guidance should remove the hard-coded &#x27;LOINC is copyright 1995-2020...&#x27; statement and instead refer to terminology.hl7.org for copyright information. Jira comments specifically note that license.html#loinc is the source of the statement used by the LOINC guidance and should be updated to match.
 
 Update the license page LOINC row to point to the THO LOINC CodeSystem page for copyright information, avoiding stale embedded copyright dates and license wording while preserving the LOINC source and registered trademark notice.
 
@@ -1430,7 +1818,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-28295">FHIR-28295</a>, Vocab
 
     <article class="commit" id="c-26c01501ba">
       <h2><a href="#c-26c01501ba">26c01501ba</a> <a href="https://jira.hl7.org/browse/FHIR-32152">FHIR-32152</a>: Fix Appointment lifecycle link <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/26c01501ba18b37d2709af0a5f8a517829846611">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-32152">FHIR-32152</a> added Appointment.status to the lifecycle examples so Appointment would be surfaced alongside Encounter as using the Clinical Workflow Process Life Cycle pattern. The displayed text is Appointment.status, but the href points to appointment-definitions.html#Encounter.status, which is a copy/paste anchor from the neighboring Encounter row.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-32152">FHIR-32152</a> added Appointment.status to the lifecycle examples so Appointment would be surfaced alongside Encounter as using the Clinical Workflow Process Life Cycle pattern. The displayed text is Appointment.status, but the href points to appointment-definitions.html#Encounter.status, which is a copy/paste anchor from the neighboring Encounter row.
 
 Point the link to appointment-definitions.html#Appointment.status.
 
@@ -1446,7 +1834,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-32152">FHIR-32152</a>, r6htm
 
     <article class="commit" id="c-6bd55934ac">
       <h2><a href="#c-6bd55934ac">6bd55934ac</a> <a href="https://jira.hl7.org/browse/FHIR-46548">FHIR-46548</a>: Align log statement guidance <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/6bd55934ac568524a8a3343959c35a3c8101d34d">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-46548">FHIR-46548</a> clarified that Mapping Language where, check, and log clauses run in order: where filters the source set, check validates what passed the filter, and log records what passed the checks after aliases are mapped.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-46548">FHIR-46548</a> clarified that Mapping Language where, check, and log clauses run in order: where filters the source set, check validates what passed the filter, and log records what passed the checks after aliases are mapped.
 
 The page still said log statements are often used to note source elements that are not yet mapped. That conflicts with the applied execution model and with the Zulip follow-up where the stale sentence was identified as a problem to remove.
 
@@ -1464,7 +1852,7 @@ Evidence: r6htmlpages/todo/abstractions/mapping-language.json finding mapping-la
 
     <article class="commit" id="c-00c5108c5b">
       <h2><a href="#c-00c5108c5b">00c5108c5b</a> <a href="https://jira.hl7.org/browse/FHIR-28465">FHIR-28465</a>: Fix tutorial conversion alias <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/00c5108c5bc8feda657c64a4469f70c59c700b36">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-28465">FHIR-28465</a> replaced the nonexistent FHIRPath isInteger() calls in the Mapping Language Tutorial with convertsToInteger(), but the third Step 4 example still referenced at1 even though the source alias in that rule is a.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-28465">FHIR-28465</a> replaced the nonexistent FHIRPath isInteger() calls in the Mapping Language Tutorial with convertsToInteger(), but the third Step 4 example still referenced at1 even though the source alias in that rule is a.
 
 Update the final conversion rule to use a.convertsToInteger().not(), matching the alias declared in the rule and making the tutorial snippet copyable.
 
@@ -1483,7 +1871,7 @@ Evidence: r6htmlpages/todo/abstractions/mapping-tutorial.json finding mapping-tu
 
     <article class="commit" id="c-0e8fb51241">
       <h2><a href="#c-0e8fb51241">0e8fb51241</a> <a href="https://jira.hl7.org/browse/FHIR-53486">FHIR-53486</a>: Complete medications module cleanup <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/0e8fb5124170ceda51482633a8838f827d2385c9">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53486">FHIR-53486</a> accepted medications-module page cleanup for R6: typographical fixes, separation of Normative and Additional Resources, moving FormularyItem, ImmunizationEvaluation, and ImmunizationRecommendation to Additional Resources, and updated Additional Resource descriptions.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53486">FHIR-53486</a> accepted medications-module page cleanup for R6: typographical fixes, separation of Normative and Additional Resources, moving FormularyItem, ImmunizationEvaluation, and ImmunizationRecommendation to Additional Resources, and updated Additional Resource descriptions.
 
 Current main had the ballot note and part of the Additional Resources work, but the module index still listed the moved Additional Resources alongside core resources and FormularyItem was not present in the Additional Resources table. Complete the page structure by keeping the main index/core sections to core resources, adding FormularyItem to Additional Resources, and applying the remaining patient medication-list typo fix.
 
@@ -1515,7 +1903,7 @@ Evidence: r6htmlpages/todo/abstractions/medications-module.json finding medicati
 
     <article class="commit" id="c-036b368227">
       <h2><a href="#c-036b368227">036b368227</a> <a href="https://jira.hl7.org/browse/FHIR-39096">FHIR-39096</a>: Qualify message identifier changes <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/036b3682275fcc3b7f54a06726c69762aea6ccce">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-39096">FHIR-39096</a> moved message identity and reliable-messaging behavior to Bundle.identifier. The reliable-messaging table intentionally requires or recommends retaining the same Bundle.identifier for consequence and some notification resends, while currency resends use a different Bundle.identifier.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-39096">FHIR-39096</a> moved message identity and reliable-messaging behavior to Bundle.identifier. The reliable-messaging table intentionally requires or recommends retaining the same Bundle.identifier for consequence and some notification resends, while currency resends use a different Bundle.identifier.
 
 The general identifier paragraph still said each time a message is sent the Bundle.identifier should change, which conflicts with the category-specific resend rules. Qualify that guidance so identifier changes apply to newly created or re-triggered message instances, while automated resends follow the reliable-messaging table.
 
@@ -1531,7 +1919,7 @@ Evidence: r6htmlpages/todo/abstractions/messaging.json finding messaging-H-001, 
 
     <article class="commit" id="c-41b2f58843">
       <h2><a href="#c-41b2f58843">41b2f58843</a> <a href="https://jira.hl7.org/browse/FHIR-43295">FHIR-43295</a>: Align basic messaging graph wording <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/41b2f588432eeef0b901d990f6328526f7b58e8b">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-43295">FHIR-43295</a> and <a href="https://jira.hl7.org/browse/FHIR-45507">FHIR-45507</a> broadened the message Bundle rule from resources directly or indirectly referenced from MessageHeader to a connected graph of RESTful references that includes MessageHeader, with additional details in the Bundle Graph-connected Bundles section.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-43295">FHIR-43295</a> and <a href="https://jira.hl7.org/browse/FHIR-45507">FHIR-45507</a> broadened the message Bundle rule from resources directly or indirectly referenced from MessageHeader to a connected graph of RESTful references that includes MessageHeader, with additional details in the Bundle Graph-connected Bundles section.
 
 The Basic Messaging Assumptions section still restated the older narrower rule. Replace that duplicate sentence with a reference to the message Bundle content rules and connected-graph requirement above.
 
@@ -1547,7 +1935,7 @@ Evidence: r6htmlpages/todo/abstractions/messaging.json finding messaging-H-002, 
 
     <article class="commit" id="c-39aaa8ab13">
       <h2><a href="#c-39aaa8ab13">39aaa8ab13</a> <a href="https://jira.hl7.org/browse/FHIR-37416">FHIR-37416</a>: Connect operation Parameters example <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/39aaa8ab13ca82071b19ce437a7b8b51fc385e9a">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-37416">FHIR-37416</a> updated messaging operation prose from obsolete MessageHeader.data wording to MessageHeader.focus. The operation example contains a Parameters entry, but the MessageHeader did not reference it with focus, leaving the example inconsistent with the operation instructions and with the graph-connected message Bundle rule.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-37416">FHIR-37416</a> updated messaging operation prose from obsolete MessageHeader.data wording to MessageHeader.focus. The operation example contains a Parameters entry, but the MessageHeader did not reference it with focus, leaving the example inconsistent with the operation instructions and with the graph-connected message Bundle rule.
 
 Add a MessageHeader.focus.reference to the Parameters entry fullUrl in the operation invocation example.
 
@@ -1575,7 +1963,7 @@ Evidence: r6htmlpages/todo/abstractions/messaging.json finding messaging-H-003, 
 
     <article class="commit" id="c-b3170a51b0">
       <h2><a href="#c-b3170a51b0">b3170a51b0</a> <a href="https://jira.hl7.org/browse/FHIR-45507">FHIR-45507</a>: Remove messaging graph placeholder <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/b3170a51b05a1c72d28aac1437aa64535253ea8a">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-45507">FHIR-45507</a> added the Bundle Graph-connected Bundles section and directed the messaging page to link to it. The messaging page already links to bundle.html#graphs in the preceding message Bundle rules, but it also retained the raw Markdown placeholder text &#x27;All message Bundles SHALL be a [fully-interconnected graph](link to above).&#x27;
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-45507">FHIR-45507</a> added the Bundle Graph-connected Bundles section and directed the messaging page to link to it. The messaging page already links to bundle.html#graphs in the preceding message Bundle rules, but it also retained the raw Markdown placeholder text &#x27;All message Bundles SHALL be a [fully-interconnected graph](link to above).&#x27;
 
 Remove the duplicate unfinished placeholder sentence so the normative page does not render raw Markdown or a placeholder link.
 
@@ -1591,7 +1979,7 @@ Evidence: r6htmlpages/todo/abstractions/messaging.json finding messaging-E-001, 
 
     <article class="commit" id="c-5583cc7aaa">
       <h2><a href="#c-5583cc7aaa">5583cc7aaa</a> <a href="https://jira.hl7.org/browse/FHIR-19572">FHIR-19572</a>: Fix conformance checklist grammar <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/5583cc7aaa27f2e600e08966305d65cc10e75518">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-19572">FHIR-19572</a> added a Getting Started checklist item pointing implementers to the Conformance module, but the applied sentence reads as a fragment: &#x27;How the information conforms to the FHIR specification and implementation guides?&#x27;
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-19572">FHIR-19572</a> added a Getting Started checklist item pointing implementers to the Conformance module, but the applied sentence reads as a fragment: &#x27;How the information conforms to the FHIR specification and implementation guides?&#x27;
 
 Rephrase the bullet as a well-formed question while preserving the intended Conformance module guidance.
 
@@ -1607,7 +1995,7 @@ Evidence: r6htmlpages/todo/abstractions/modules.json finding modules-E-002, r6ht
 
     <article class="commit" id="c-802c29d141">
       <h2><a href="#c-802c29d141">802c29d141</a> <a href="https://jira.hl7.org/browse/FHIR-31425">FHIR-31425</a>: Fix self-referential NDJSON intro <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/802c29d1410ef16a69987d82a9db7a9ac4a9ada4">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-31425">FHIR-31425</a> requested that the ND-JSON page consistently use the term NDJSON and link to the external NDJSON specification. The applied wording accidentally said NDJSON is a variant of the NDJSON format, which is self-referential and obscures that the format is newline-delimited JSON.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-31425">FHIR-31425</a> requested that the ND-JSON page consistently use the term NDJSON and link to the external NDJSON specification. The applied wording accidentally said NDJSON is a variant of the NDJSON format, which is self-referential and obscures that the format is newline-delimited JSON.
 
 Update the introductory sentence to describe NDJSON as a newline-delimited JSON format while preserving the existing external specification link and bulk data context. This is an editorial correction to align the page with the published Jira intent.
 
@@ -1623,7 +2011,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-31425">FHIR-31425</a>, r6htm
 
     <article class="commit" id="c-e1a3486683">
       <h2><a href="#c-e1a3486683">e1a3486683</a> <a href="https://jira.hl7.org/browse/FHIR-51046">FHIR-51046</a>: Align operation GET criteria <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/e1a348668314e1329388d9e65fe4c1bbe60db53c">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-51046">FHIR-51046</a> changed the operation GET rule from primitive/simple parameters to parameters whose data type has a corresponding search type, explicitly permitting datatypes such as Identifier and Reference where they have a token search representation.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-51046">FHIR-51046</a> changed the operation GET rule from primitive/simple parameters to parameters whose data type has a corresponding search type, explicitly permitting datatypes such as Identifier and Reference where they have a token search representation.
 
 Two other paragraphs on operations.html still described GET invocation in primitive-only terms. <a href="https://jira.hl7.org/browse/FHIR-56194">FHIR-56194</a> later identified those remaining paragraphs as inconsistent with the applied <a href="https://jira.hl7.org/browse/FHIR-51046">FHIR-51046</a> rule.
 
@@ -1645,7 +2033,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-51046">FHIR-51046</a>, <a hr
 
     <article class="commit" id="c-708de3bdb2">
       <h2><a href="#c-708de3bdb2">708de3bdb2</a> <a href="https://jira.hl7.org/browse/FHIR-41220">FHIR-41220</a>: Replace simple operation parameters wording <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/708de3bdb2018e37be9a7b89470ef74e6960eb5f">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-41220">FHIR-41220</a> resolved that operations.html should stop linking to undefined simple parameters and instead describe parameters with associated search types. The implementation updated the OperationDefinition Search Type bullet, but the Resource-body-plus-query-parameters paragraph still linked to simple parameters and the new bullet was missing a needed &#x27;that&#x27;.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-41220">FHIR-41220</a> resolved that operations.html should stop linking to undefined simple parameters and instead describe parameters with associated search types. The implementation updated the OperationDefinition Search Type bullet, but the Resource-body-plus-query-parameters paragraph still linked to simple parameters and the new bullet was missing a needed &#x27;that&#x27;.
 
 Replace the lingering simple-parameters link with associated search types and link directly to the search type mapping. Also repair the Search Type bullet grammar without changing its meaning.
 
@@ -1663,7 +2051,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-41220">FHIR-41220</a>, r6htm
 
     <article class="commit" id="c-c712a84ba3">
       <h2><a href="#c-c712a84ba3">c712a84ba3</a> <a href="https://jira.hl7.org/browse/FHIR-32015">FHIR-32015</a>: Fix Bundle response paragraph markup <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/c712a84ba3bd884778217491728e56e183b374d3">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-32015">FHIR-32015</a> changed the operations page guidance for Bundle responses so Bundle.type is typically collection but can be another type, with search-set as the example for search semantics. The applied paragraph retained the intended guidance but introduced reader-facing defects: &#x27;For eample&#x27;, an anchor around page links that also swallowed &#x27;then&#x27;, and an extra closing anchor after search-set.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-32015">FHIR-32015</a> changed the operations page guidance for Bundle responses so Bundle.type is typically collection but can be another type, with search-set as the example for search semantics. The applied paragraph retained the intended guidance but introduced reader-facing defects: &#x27;For eample&#x27;, an anchor around page links that also swallowed &#x27;then&#x27;, and an extra closing anchor after search-set.
 
 Correct the typo and balance the page-links and search-set anchors while preserving the <a href="https://jira.hl7.org/browse/FHIR-32015">FHIR-32015</a> wording and semantics.
 
@@ -1679,7 +2067,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-32015">FHIR-32015</a>, r6htm
 
     <article class="commit" id="c-48136ca481">
       <h2><a href="#c-48136ca481">48136ca481</a> <a href="https://jira.hl7.org/browse/FHIR-20569">FHIR-20569</a>: Correct profiling slicing example syntax <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/48136ca4811b9b0034571d790854429101d30f6c">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-20569">FHIR-20569</a> and <a href="https://jira.hl7.org/browse/FHIR-25738">FHIR-25738</a> both directed the profiling examples to use current ElementDefinition slicing syntax, including slice/reslice ids and sliceName instead of the older name/slicename forms.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-20569">FHIR-20569</a> and <a href="https://jira.hl7.org/browse/FHIR-25738">FHIR-25738</a> both directed the profiling examples to use current ElementDefinition slicing syntax, including slice/reslice ids and sliceName instead of the older name/slicename forms.
 
 The current profiling examples still contain several reader-facing XML snippet errors: duplicate Patient.telecom child ids, a malformed Email.system element id, lowercase slicename elements, a Triglyceride slice with id/path reversed, and reslice ids using med-request while the parent sliceName is medrequest.
 
@@ -1969,7 +2357,7 @@ Evidence: r6htmlpages/todo/abstractions/profiling-examples.json finding profilin
 
     <article class="commit" id="c-7552041a72">
       <h2><a href="#c-7552041a72">7552041a72</a> <a href="https://jira.hl7.org/browse/FHIR-50391">FHIR-50391</a>: Add profiling obligations cross-reference <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/7552041a723d43d90adf59cd528032f82b871f18">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-50391">FHIR-50391</a> resolved that the profiling Must Support guidance should point implementers to the Implementation Obligations page for repeating elements and slices, then retain the corrected child/parent Must Support rule from <a href="https://jira.hl7.org/browse/FHIR-28607">FHIR-28607</a>.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-50391">FHIR-50391</a> resolved that the profiling Must Support guidance should point implementers to the Implementation Obligations page for repeating elements and slices, then retain the corrected child/parent Must Support rule from <a href="https://jira.hl7.org/browse/FHIR-28607">FHIR-28607</a>.
 
 The current page instead contains the child/parent sentence twice, with the older duplicate still saying &#x27;if it support the parent&#x27;, and lacks the <a href="https://jira.hl7.org/browse/FHIR-50391">FHIR-50391</a> cross-reference sentence.
 
@@ -1989,7 +2377,7 @@ Evidence: r6htmlpages/todo/abstractions/profiling.json finding profiling-H-001, 
 
     <article class="commit" id="c-77d1718609">
       <h2><a href="#c-77d1718609">77d1718609</a> <a href="https://jira.hl7.org/browse/FHIR-46201">FHIR-46201</a>: Fix profiling obligations link <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/77d17186094eedf52777527593de927de46c6b14">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-46201">FHIR-46201</a> moved the Must Support guidance toward ElementDefinition.comment while retaining the profiling page&#x27;s pointer to the Implementation Obligations page. The current source has the list item as href=&quot;obligations.html&gt;&quot;, so the target includes a stray greater-than sign.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-46201">FHIR-46201</a> moved the Must Support guidance toward ElementDefinition.comment while retaining the profiling page&#x27;s pointer to the Implementation Obligations page. The current source has the list item as href=&quot;obligations.html&gt;&quot;, so the target includes a stray greater-than sign.
 
 Correct the href to obligations.html so the Must Support alternatives list links to the Implementation Obligations page.
 
@@ -2005,7 +2393,7 @@ Evidence: r6htmlpages/todo/abstractions/profiling.json finding profiling-E-001, 
 
     <article class="commit" id="c-ae8e3167d6">
       <h2><a href="#c-ae8e3167d6">ae8e3167d6</a> <a href="https://jira.hl7.org/browse/FHIR-49834">FHIR-49834</a>: Align RDF XHTML datatype prose <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/ae8e3167d606f1b77b1b45951708860c85b30b25">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-49834">FHIR-49834</a> corrected FHIR RDF examples to use rdf:XMLLiteral for narrative XHTML div values, and the current RDF page already lists rdf:XMLLiteral as the RDF type for FHIR xhtml.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-49834">FHIR-49834</a> corrected FHIR RDF examples to use rdf:XMLLiteral for narrative XHTML div values, and the current RDF page already lists rdf:XMLLiteral as the RDF type for FHIR xhtml.
 
 A later primitive-value paragraph still says XHTML is represented as an escaped xsd:string, contradicting the applied example and datatype guidance. Update that stale sentence to say XHTML is represented as an rdf:XMLLiteral value.
 
@@ -2022,7 +2410,7 @@ Evidence: r6htmlpages/todo/abstractions/rdf.json finding rdf-H-001, r6htmlpages/
 
     <article class="commit" id="c-428c72bed0">
       <h2><a href="#c-428c72bed0">428c72bed0</a> <a href="https://jira.hl7.org/browse/FHIR-39715">FHIR-39715</a>: Correct contained-resource XPath <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/428c72bed057360e8e7fe8c361a2b346336777df">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-39715">FHIR-39715</a> resolved that the contained-resource XPath example should use ancestor::f:* and /f:contained/* when locating the root resource and contained resource by f:id/@value.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-39715">FHIR-39715</a> resolved that the contained-resource XPath example should use ancestor::f:* and /f:contained/* when locating the root resource and contained resource by f:id/@value.
 
 The current page has ancestor::f:[...] and /f:contained/[...], which is syntactically malformed and does not match the published correction. Update the XPath example to the resolved form.
 
@@ -2038,7 +2426,7 @@ Evidence: r6htmlpages/todo/abstractions/references.json finding references-H-002
 
     <article class="commit" id="c-9428df64ca">
       <h2><a href="#c-9428df64ca">9428df64ca</a> <a href="https://jira.hl7.org/browse/FHIR-43371">FHIR-43371</a>: Add Observation to Family History guide row <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/9428df64ca97bd1817a91e557f4cf2df7dc73da1">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-43371">FHIR-43371</a> resolved that the Guide to Resources should add Observation as a candidate resource for both Chief Complaint and Family History.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-43371">FHIR-43371</a> resolved that the Guide to Resources should add Observation as a candidate resource for both Chief Complaint and Family History.
 
 The implementation updated Chief Complaint but left Family History pointing only to FamilyMemberHistory. Add Observation to the Family History row so the visible table matches the applied Jira resolution.
 
@@ -2055,7 +2443,11 @@ Evidence: r6htmlpages/todo/abstractions/resourceguide.json finding resourceguide
 
     <article class="commit" id="c-b2c25300c9">
       <h2><a href="#c-b2c25300c9">b2c25300c9</a> <a href="https://jira.hl7.org/browse/FHIR-42989">FHIR-42989</a>: Complete safety checklist implicitRules update <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/b2c25300c95d95dd2db12725d1f86d1af66a03b9">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-42989">FHIR-42989</a> approved updating the safety checklist so modifier elements, modifierExtension elements, and Resource.implicitRules each say that systems behave properly when encountering the relevant constructs. The current R6 source added the implicitRules checklist item, but left the modifier and modifierExtension items in their older, less specific form, and used wording different from the approved disposition for implicitRules.\n\nApply the accepted <a href="https://jira.hl7.org/browse/FHIR-42989">FHIR-42989</a> disposition text to all three Conformance Related Safety Checks. This also aligns the implicitRules anchor with the checklist item code.\n\nEvidence: <a href="https://jira.hl7.org/browse/FHIR-42989">FHIR-42989</a> snapshot, FHIR Infrastructure Minutes CC 2024-04-08 Confluence page 227220068, and r6htmlpages/todo/abstractions/safety.json finding safety-H-002.</pre></details>
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-42989">FHIR-42989</a> approved updating the safety checklist so modifier elements, modifierExtension elements, and Resource.implicitRules each say that systems behave properly when encountering the relevant constructs. The current R6 source added the implicitRules checklist item, but left the modifier and modifierExtension items in their older, less specific form, and used wording different from the approved disposition for implicitRules.
+
+Apply the accepted <a href="https://jira.hl7.org/browse/FHIR-42989">FHIR-42989</a> disposition text to all three Conformance Related Safety Checks. This also aligns the implicitRules anchor with the checklist item code.
+
+Evidence: <a href="https://jira.hl7.org/browse/FHIR-42989">FHIR-42989</a> snapshot, FHIR Infrastructure Minutes CC 2024-04-08 Confluence page 227220068, and r6htmlpages/todo/abstractions/safety.json finding safety-H-002.</pre></details>
       
             <section class="file">
               <h3>source/safety.html <a class="pagelink" href="https://build.fhir.org/safety.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 2 attribute change(s)</span></h3>
@@ -2071,7 +2463,11 @@ Evidence: r6htmlpages/todo/abstractions/resourceguide.json finding resourceguide
 
     <article class="commit" id="c-2cf6a1ed1a">
       <h2><a href="#c-2cf6a1ed1a">2cf6a1ed1a</a> <a href="https://jira.hl7.org/browse/FHIR-34155">FHIR-34155</a>: Add SearchParameter checks to safety page <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/2cf6a1ed1a06aadbf8d6e8213fdd08f34af359fe">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-34155">FHIR-34155</a> was accepted to add guidance that clients cannot rely on identical search strings having identical meaning across servers, and must check both the CapabilityStatement and SearchParameter definitions.\n\nThe current safety checklist only told clients to check names in the server CapabilityStatement. Update the search-related checklist item to also require checking SearchParameter definitions for semantics, including renamed or redefined parameters. While touching the item, close the local anchor before the visible text to match the surrounding checklist style.\n\nEvidence: <a href="https://jira.hl7.org/browse/FHIR-34155">FHIR-34155</a> snapshot and r6htmlpages/todo/abstractions/safety.json finding safety-H-003.</pre></details>
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-34155">FHIR-34155</a> was accepted to add guidance that clients cannot rely on identical search strings having identical meaning across servers, and must check both the CapabilityStatement and SearchParameter definitions.
+
+The current safety checklist only told clients to check names in the server CapabilityStatement. Update the search-related checklist item to also require checking SearchParameter definitions for semantics, including renamed or redefined parameters. While touching the item, close the local anchor before the visible text to match the surrounding checklist style.
+
+Evidence: <a href="https://jira.hl7.org/browse/FHIR-34155">FHIR-34155</a> snapshot and r6htmlpages/todo/abstractions/safety.json finding safety-H-003.</pre></details>
       
             <section class="file">
               <h3>source/safety.html <a class="pagelink" href="https://build.fhir.org/safety.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 1 attribute change(s)</span></h3>
@@ -2084,7 +2480,13 @@ Evidence: r6htmlpages/todo/abstractions/resourceguide.json finding resourceguide
 
     <article class="commit" id="c-c7e4663b21">
       <h2><a href="#c-c7e4663b21">c7e4663b21</a> <a href="https://jira.hl7.org/browse/FHIR-53569">FHIR-53569</a>: Add client search naming guidance <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/c7e4663b21b8bd40fef845b14d4e989ad20fa0d8">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53569">FHIR-53569</a> approved two changes for custom SearchParameter code ambiguity: update server and IG-author custom prefix guidance, and add a client-side rule after the Search Tests paragraph that starts &#x27;Search inputs are dereferenced&#x27;.\n\nThe current R6 source already contains the server/IG-author prefix guidance near Server Conformance, but it lacks the approved client-side SHALL requiring unfamiliar clients to query the target server&#x27;s CapabilityStatement and adjust search names to the server&#x27;s conventions.\n\nAdd the missing conformance-tagged client paragraph in the Search Tests section.\n\nEvidence: <a href="https://jira.hl7.org/browse/FHIR-53569">FHIR-53569</a> snapshot, FHIR Infrastructure Minutes CC 2025-12-08 Confluence page 413042140, Zulip #implementers topic &#x27;Custom SearchParameters and preceding hyphens&#x27;, implementation commit 8b4082caae2d890a9164d9119c7db8722a31f172, and r6htmlpages/todo/abstractions/search.json finding search-H-001.</pre></details>
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53569">FHIR-53569</a> approved two changes for custom SearchParameter code ambiguity: update server and IG-author custom prefix guidance, and add a client-side rule after the Search Tests paragraph that starts &#x27;Search inputs are dereferenced&#x27;.
+
+The current R6 source already contains the server/IG-author prefix guidance near Server Conformance, but it lacks the approved client-side SHALL requiring unfamiliar clients to query the target server&#x27;s CapabilityStatement and adjust search names to the server&#x27;s conventions.
+
+Add the missing conformance-tagged client paragraph in the Search Tests section.
+
+Evidence: <a href="https://jira.hl7.org/browse/FHIR-53569">FHIR-53569</a> snapshot, FHIR Infrastructure Minutes CC 2025-12-08 Confluence page 413042140, Zulip #implementers topic &#x27;Custom SearchParameters and preceding hyphens&#x27;, implementation commit 8b4082caae2d890a9164d9119c7db8722a31f172, and r6htmlpages/todo/abstractions/search.json finding search-H-001.</pre></details>
       
             <section class="file">
               <h3>source/search.html <a class="pagelink" href="https://build.fhir.org/search.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 1978 attribute change(s)</span></h3>
@@ -4074,7 +4476,11 @@ Evidence: r6htmlpages/todo/abstractions/resourceguide.json finding resourceguide
 
     <article class="commit" id="c-04dff83737">
       <h2><a href="#c-04dff83737">04dff83737</a> <a href="https://jira.hl7.org/browse/FHIR-34400">FHIR-34400</a>: Fix OWASP paragraph spacing <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/04dff837371c7673066a86b04b66784a6966bacf">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-34400">FHIR-34400</a> added the OWASP security-warning paragraph to the Security and Privacy module. The current source renders one phrase as &#x27;OWASP Top Tenand OWASP mobile top 10&#x27; because the link and following word are adjacent.\n\nInsert the missing space after the OWASP Top Ten link. This is a visible editorial/rendering fix only.\n\nEvidence: <a href="https://jira.hl7.org/browse/FHIR-34400">FHIR-34400</a> snapshot and r6htmlpages/todo/abstractions/secpriv-module.json finding secpriv-module-E-002.</pre></details>
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-34400">FHIR-34400</a> added the OWASP security-warning paragraph to the Security and Privacy module. The current source renders one phrase as &#x27;OWASP Top Tenand OWASP mobile top 10&#x27; because the link and following word are adjacent.
+
+Insert the missing space after the OWASP Top Ten link. This is a visible editorial/rendering fix only.
+
+Evidence: <a href="https://jira.hl7.org/browse/FHIR-34400">FHIR-34400</a> snapshot and r6htmlpages/todo/abstractions/secpriv-module.json finding secpriv-module-E-002.</pre></details>
       
             <section class="file">
               <h3>source/secpriv-module.html <a class="pagelink" href="https://build.fhir.org/secpriv-module.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
@@ -4086,7 +4492,11 @@ Evidence: r6htmlpages/todo/abstractions/resourceguide.json finding resourceguide
 
     <article class="commit" id="c-94cac536a1">
       <h2><a href="#c-94cac536a1">94cac536a1</a> <a href="https://jira.hl7.org/browse/FHIR-11071">FHIR-11071</a>: Restore Security Classification heading <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/94cac536a18c1600297420a5b36827dcc6193378">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-11071">FHIR-11071</a> supplied HCS taxonomy HTML with peer headings for Security Classification, Security Category, and Security Control. The current source includes the classification text and table, but starts it without the intended Security Classification heading/link, making Security Category the first visible subsection under HCS.\n\nAdd the missing Security Classification heading and terminology link before the classification definition/table.\n\nEvidence: <a href="https://jira.hl7.org/browse/FHIR-11071">FHIR-11071</a> snapshot and r6htmlpages/todo/abstractions/security-labels.json finding security-labels-E-001.</pre></details>
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-11071">FHIR-11071</a> supplied HCS taxonomy HTML with peer headings for Security Classification, Security Category, and Security Control. The current source includes the classification text and table, but starts it without the intended Security Classification heading/link, making Security Category the first visible subsection under HCS.
+
+Add the missing Security Classification heading and terminology link before the classification definition/table.
+
+Evidence: <a href="https://jira.hl7.org/browse/FHIR-11071">FHIR-11071</a> snapshot and r6htmlpages/todo/abstractions/security-labels.json finding security-labels-E-001.</pre></details>
       
             <section class="file">
               <h3>source/security-labels.html <a class="pagelink" href="https://build.fhir.org/security-labels.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 6 attribute change(s)</span></h3>
@@ -4104,7 +4514,7 @@ Evidence: r6htmlpages/todo/abstractions/resourceguide.json finding resourceguide
 
     <article class="commit" id="c-d181a91a3d">
       <h2><a href="#c-d181a91a3d">d181a91a3d</a> <a href="https://jira.hl7.org/browse/FHIR-50934">FHIR-50934</a>: Clarify narrative canonicalization Bundle links <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/d181a91a3da9f73101865819318f5436c41defbf">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-50934">FHIR-50934</a> resolved that narrative canonicalization recursively retains resource identity and Narrative elements while removing internal references to Bundle entries, which can break narrative links.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-50934">FHIR-50934</a> resolved that narrative canonicalization recursively retains resource identity and Narrative elements while removing internal references to Bundle entries, which can break narrative links.
 
 The current signatures page said that Bundle entries themselves are removed, even though the following paragraph says Bundle.entry and Bundle.entry.resource nodes are retained when needed to reach retained Narrative elements.
 
@@ -4122,7 +4532,7 @@ Evidence: r6htmlpages/todo/abstractions/signatures.json finding signatures-H-001
 
     <article class="commit" id="c-1c7babece2">
       <h2><a href="#c-1c7babece2">1c7babece2</a> <a href="https://jira.hl7.org/browse/FHIR-51099">FHIR-51099</a>: Label Bundle.signature examples as legacy <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/1c7babece272b960777ad8a153965bc431f23dbe">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-51099">FHIR-51099</a> resolved the multiple-Bundle-signature request by deprecating Bundle.signature and using Provenance resources for Bundle signatures.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-51099">FHIR-51099</a> resolved the multiple-Bundle-signature request by deprecating Bundle.signature and using Provenance resources for Bundle signatures.
 
 The signatures page already states that deprecation, but the worked examples still presented Bundle.signature material as the concrete pattern, including a JWS example titled only &#x27;JWS example&#x27;.
 
@@ -4142,7 +4552,7 @@ Evidence: r6htmlpages/todo/abstractions/signatures.json finding signatures-H-003
 
     <article class="commit" id="c-e15e3d4b9b">
       <h2><a href="#c-e15e3d4b9b">e15e3d4b9b</a> <a href="https://jira.hl7.org/browse/FHIR-38967">FHIR-38967</a>: Correct binding example copy defects <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/e15e3d4b9bc1cd10423573426d2ff9c29a6ef4a5">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-38967">FHIR-38967</a> added Required and Example binding examples to the terminology binding examples page.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-38967">FHIR-38967</a> added Required and Example binding examples to the terminology binding examples page.
 
 The Required CodeableConcept example described itself as an Extensible binding even though the snippet had strength required, and the new text included copy defects such as &#x27;version specific finding&#x27; and &#x27;for us&#x27;. The ElementDefinition-like JSON snippets also used the obsolete valueSetCanonical property name and omitted commas before binding.
 
@@ -4207,7 +4617,7 @@ Evidence: r6htmlpages/todo/abstractions/terminologies-binding-examples.json find
 
     <article class="commit" id="c-659734ffbd">
       <h2><a href="#c-659734ffbd">659734ffbd</a> <a href="https://jira.hl7.org/browse/FHIR-31385">FHIR-31385</a>: Restore binding extension-bypass guidance <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/659734ffbd51cdd2723a44f9d6e489299099bd35">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-31385">FHIR-31385</a> was published for R5 with a resolution to add explicit guidance to the Required and Extensible binding sections of terminologies.html that DataAbsentReason and similar extensions cannot bypass required or extensible binding requirements.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-31385">FHIR-31385</a> was published for R5 with a resolution to add explicit guidance to the Required and Extensible binding sections of terminologies.html that DataAbsentReason and similar extensions cannot bypass required or extensible binding requirements.
 
 That guidance was briefly added in commit 3946ca05fec8ee0fea1bcd8de309bf1d6e447ca5, then removed the next day by commit ab0ada522243d1ecd280228fc660c8628115a383 while applying unrelated tickets. The same rule is also present on extensibility.html, but the binding sections on terminologies.html no longer state it.
 
@@ -4258,7 +4668,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-31385">FHIR-31385</a>; r6htm
 
     <article class="commit" id="c-81ac7830d9">
       <h2><a href="#c-81ac7830d9">81ac7830d9</a> <a href="https://jira.hl7.org/browse/FHIR-35891">FHIR-35891</a>: Restore multi-type binding clarification <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/81ac7830d9acd59eeb11cf270b17f4c645fc9669">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-35891">FHIR-35891</a> was published for R5 with a resolution to document that a binding on an element with multiple types applies to all bindable types, and to identify how type-specific bindings can be expressed.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-35891">FHIR-35891</a> was published for R5 with a resolution to document that a binding on an element with multiple types applies to all bindable types, and to identify how type-specific bindings can be expressed.
 
 The clarification was added in commit d7b4a4ab88bf349b2676663058b2feac97292280 and removed the next day by commit ab0ada522243d1ecd280228fc660c8628115a383 while unrelated tickets were applied. Current R6 text still lists bindable datatypes and describes additional bindings, but does not retain the multiple-type rule.
 
@@ -4337,7 +4747,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-35891">FHIR-35891</a>; FHIR 
 
     <article class="commit" id="c-6c97d61676">
       <h2><a href="#c-6c97d61676">6c97d61676</a> <a href="https://jira.hl7.org/browse/FHIR-22670">FHIR-22670</a>: Remove stale string binding cross-reference <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/6c97d61676aa10fe2a88eb4a06d2aee44440fabf">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-22670">FHIR-22670</a> resolved that the old terminologies.html#strings section should be removed for R5 and that string/uri extensible-binding behavior should be incorporated into the general extensible-binding table instead.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-22670">FHIR-22670</a> resolved that the old terminologies.html#strings section should be removed for R5 and that string/uri extensible-binding behavior should be incorporated into the general extensible-binding table instead.
 
 The section is now commented out, but the datatype notes still linked to #strings. Remove that stale cross-reference so readers are not sent to a non-rendered anchor.
 
@@ -4356,7 +4766,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-22670">FHIR-22670</a>; r6htm
 
     <article class="commit" id="c-00c7281a1a">
       <h2><a href="#c-00c7281a1a">00c7281a1a</a> <a href="https://jira.hl7.org/browse/FHIR-24698">FHIR-24698</a>/<a href="https://jira.hl7.org/browse/FHIR-32129">FHIR-32129</a>: Clarify terminology service parameter support <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/00c7281a1a97550c90cfaf662259f0fe759cda12">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-24698">FHIR-24698</a> added the normative minimum terminology-service operation support table, but the table heading says &quot;required input parameters&quot; even though several listed parameters are optional in the OperationDefinitions. The intended requirement is that terminology services support these input parameters, not that clients supply every parameter in each request.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-24698">FHIR-24698</a> added the normative minimum terminology-service operation support table, but the table heading says &quot;required input parameters&quot; even though several listed parameters are optional in the OperationDefinitions. The intended requirement is that terminology services support these input parameters, not that clients supply every parameter in each request.
 
 <a href="https://jira.hl7.org/browse/FHIR-32129">FHIR-32129</a> renamed ConceptMap &#x27;s source system input from system to sourceSystem, with system retained only as an optional legacy alias that servers MAY accept.
 
@@ -4377,7 +4787,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-24698">FHIR-24698</a>; <a hr
 
     <article class="commit" id="c-7313cbd7d2">
       <h2><a href="#c-7313cbd7d2">7313cbd7d2</a> <a href="https://jira.hl7.org/browse/FHIR-31735">FHIR-31735</a>: Remove stale XML Tools references <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/7313cbd7d2dd2dad0a0d655ef81d30b8e477f910">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-31735">FHIR-31735</a> moved tool-specific validator and reference implementation listings out of the core specification and into Confluence-backed tool pages. During that work, the XML Tools download was intentionally removed, but validation.html still told readers to get iso_svrl_for_xslt2.xsl from downloads.html#refimpl.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-31735">FHIR-31735</a> moved tool-specific validator and reference implementation listings out of the core specification and into Confluence-backed tool pages. During that work, the XML Tools download was intentionally removed, but validation.html still told readers to get iso_svrl_for_xslt2.xsl from downloads.html#refimpl.
 
 Update the Schematron guidance to point to the published combined Schematron file, fhir-invariants.sch, and to describe use of an ISO Schematron processor instead of the removed XML Tools download. Also clean up the two sibling stale downloads.html#refimpl links in documents.html and resource-formats.html so the source no longer points readers at the removed anchor.
 
@@ -4416,7 +4826,7 @@ Evidence: r6htmlpages/todo/abstractions/validation.json finding validation-E-001
 
     <article class="commit" id="c-fbd16f9d99">
       <h2><a href="#c-fbd16f9d99">fbd16f9d99</a> <a href="https://jira.hl7.org/browse/FHIR-42924">FHIR-42924</a>: Fix R6 to R5 xver package label <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/fbd16f9d99fd99a5e0a363cc8c5a4bdea60fd6d5">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-42924">FHIR-42924</a> updated the cross-version extension package matrix for R6 and explicitly called for the R6 additions to say R6 correctly. The R6 Extensions row currently links the R5 Package cell to https://hl7.org/fhir/uv/xver-r5.r6/ but displays hl7.fhir.uv.xver-r6.r6.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-42924">FHIR-42924</a> updated the cross-version extension package matrix for R6 and explicitly called for the R6 additions to say R6 correctly. The R6 Extensions row currently links the R5 Package cell to https://hl7.org/fhir/uv/xver-r5.r6/ but displays hl7.fhir.uv.xver-r6.r6.
 
 Change the visible package id to hl7.fhir.uv.xver-r5.r6 so the table label matches the target and the row/column meaning.
 
@@ -4432,7 +4842,7 @@ Evidence: r6htmlpages/todo/abstractions/versions.json finding versions-E-001, r6
 
     <article class="commit" id="c-ae336265d8">
       <h2><a href="#c-ae336265d8">ae336265d8</a> <a href="https://jira.hl7.org/browse/FHIR-46220">FHIR-46220</a>: Reapply workflow option renumbering <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/ae336265d8b3498d01685f4578cabfe969a4ef41">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Reconcile workflow-management.html with the R6 workflow communications list and the approved <a href="https://jira.hl7.org/browse/FHIR-46220">FHIR-46220</a> removal of old Workflow Option I. The obsolete sub-Task Option I section had been retained after later workflow-page merges, leaving duplicate optioni anchors, no optionj target, and shifted optionk/optionl targets.
+      <details open><summary>Commit message body</summary><pre>Reconcile workflow-management.html with the R6 workflow communications list and the approved <a href="https://jira.hl7.org/browse/FHIR-46220">FHIR-46220</a> removal of old Workflow Option I. The obsolete sub-Task Option I section had been retained after later workflow-page merges, leaving duplicate optioni anchors, no optionj target, and shifted optionk/optionl targets.
 
 Remove the obsolete sub-Task Option I section and renumber the remaining Workflow Management sections so Option I is Messaging Task, Option J is Service request referencing Task, and Option K is Combining workflow approaches.
 
@@ -4506,7 +4916,7 @@ Evidence: r6htmlpages/todo/abstractions/workflow-management.json finding workflo
 
     <article class="commit" id="c-7e09cafcaa">
       <h2><a href="#c-7e09cafcaa">7e09cafcaa</a> <a href="https://jira.hl7.org/browse/FHIR-46220">FHIR-46220</a>: Remove obsolete sub-Task workflow example <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/7e09cafcaae04a50aeaf382c17e00406dbaa3d04">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Remove the examples-tab scenario for the old workflow Option I: POST of Task to a fulfiller followed by a sub-Task on the placer&#x27;s system. <a href="https://jira.hl7.org/browse/FHIR-46220">FHIR-46220</a> approved dropping that workflow option because it no longer made sense after proper subscription and notification support.
+      <details open><summary>Commit message body</summary><pre>Remove the examples-tab scenario for the old workflow Option I: POST of Task to a fulfiller followed by a sub-Task on the placer&#x27;s system. <a href="https://jira.hl7.org/browse/FHIR-46220">FHIR-46220</a> approved dropping that workflow option because it no longer made sense after proper subscription and notification support.
 
 Leaving the scenario on the examples tab after restoring the management-page renumbering exposed obsolete guidance as an active workflow example. The page now retains only examples for patterns that remain linked from workflow-management.html.
 
@@ -4527,7 +4937,7 @@ Evidence: Jira <a href="https://jira.hl7.org/browse/FHIR-46220">FHIR-46220</a>, 
 
     <article class="commit" id="c-b04d78e6f3">
       <h2><a href="#c-b04d78e6f3">b04d78e6f3</a> <a href="https://jira.hl7.org/browse/FHIR-28105">FHIR-28105</a>: Move SpecimenDefinition rationale out of open issues <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/b04d78e6f35f8025dc128e6ca52383187acb8d4c">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Move the SpecimenDefinition explanation from the Workflow page Open Issues list to normal explanatory text near the workflow resource list notes.
+      <details open><summary>Commit message body</summary><pre>Move the SpecimenDefinition explanation from the Workflow page Open Issues list to normal explanatory text near the workflow resource list notes.
 
 <a href="https://jira.hl7.org/browse/FHIR-28105">FHIR-28105</a> requested adding a note or footnote that SpecimenDefinition defines a thing rather than an action and therefore is not part of the Definitions group. Keeping that sentence under Open Issues made the resolved rationale look like an unresolved workflow issue.
 

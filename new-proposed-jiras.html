@@ -12,6 +12,12 @@ nav { position:sticky; top:16px; align-self:start; background:white; border:1px 
 nav ul { list-style:none; padding:0; margin:0; }
 nav li { margin:0 0 10px; font-size:13px; }
 nav a { color:#174ea6; text-decoration:none; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.nav-group { border:1px solid #e0e4ea; border-radius:7px; margin:0 0 12px; padding:10px; background:#fbfcfe; }
+.nav-group h3 { margin:0; font-size:13px; line-height:1.25; }
+.nav-group h3 a { font-family:system-ui, -apple-system, Segoe UI, sans-serif; }
+.nav-group h3 span { float:right; color:#5f6368; font-weight:600; }
+.nav-path { margin:3px 0 8px; color:#6b7280; font-size:11px; overflow-wrap:anywhere; }
+.nav-group li:last-child { margin-bottom:0; }
 .commit { background:white; border:1px solid #d7dbe2; border-radius:9px; margin:0 0 24px; overflow:hidden; }
 .commit > h2 { margin:0; padding:14px 18px; background:#fff; border-bottom:1px solid #e8eaed; font-size:18px; }
 .commit h2 a { color:#174ea6; text-decoration:none; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
@@ -59,106 +65,543 @@ pre { white-space:pre-wrap; margin:0; font-family: ui-monospace, SFMono-Regular,
 <body>
 <header><h1>FHIR Pages Review: New Proposed Jira Issues</h1><p>Commit-first synthetic semantic diffs. No rendered-output attribution required.</p></header>
 <main>
-<nav><h2>Commits</h2><ul><li><a href="#c-0bf2ce814d">0bf2ce814d</a> Proposed Jira: Clarify Administration research encounter guidance</li>
-<li><a href="#c-1726e40df7">1726e40df7</a> Proposed Jira: Fix duplicate async conformance anchor</li>
-<li><a href="#c-c049ed776a">c049ed776a</a> Proposed Jira: Fix ballot intro moved-artifact list defects</li>
-<li><a href="#c-17cbdd00a9">17cbdd00a9</a> Proposed Jira: Clean up CDA intro page metadata and editor notes</li>
-<li><a href="#c-7429530128">7429530128</a> Proposed Jira: Fix grammar in healthcare change appendix</li>
-<li><a href="#c-c97e3ac070">c97e3ac070</a> Proposed Jira: Update stale DSS artifact search mappings</li>
-<li><a href="#c-f797b1a006">f797b1a006</a> Proposed Jira: Fix artifact distribution prose typos</li>
-<li><a href="#c-04a50715af">04a50715af</a> Proposed Jira: Fix EventDefinition module link</li>
-<li><a href="#c-ce51d4b776">ce51d4b776</a> Proposed Jira: Clean up quality reporting markup defects</li>
-<li><a href="#c-eda4203ce5">eda4203ce5</a> Proposed Jira: Fix ActivityDefinition dosage element name</li>
-<li><a href="#c-2fdb5249b5">2fdb5249b5</a> Proposed Jira: Fix referral timing typo</li>
-<li><a href="#c-47df8c973f">47df8c973f</a> Proposed Jira: Remove ClinicalAssessment from clinical module index</li>
-<li><a href="#c-887ccf5c85">887ccf5c85</a> Proposed Jira: Fix comparison chat stream grammar</li>
-<li><a href="#c-9d5370dd8f">9d5370dd8f</a> Proposed Jira: Fix CapabilityStatement grammar</li>
-<li><a href="#c-fa9754de70">fa9754de70</a> Proposed Jira: Clean up conformance wording defects</li>
-<li><a href="#c-7ebc323d0a">7ebc323d0a</a> Proposed Jira: Separate former FMG member names</li>
-<li><a href="#c-033d181208">033d181208</a> Proposed Jira: Fix datatype JSON example primitives</li>
-<li><a href="#c-8a0f49e6dc">8a0f49e6dc</a> Proposed Jira: Fix HumanName qualifier examples</li>
-<li><a href="#c-1835ea5018">1835ea5018</a> Proposed Jira: Clean up datatype prose defects</li>
-<li><a href="#c-e8f8049246">e8f8049246</a> Proposed Jira: Clarify required extension cardinality</li>
-<li><a href="#c-5b9f6fbf74">5b9f6fbf74</a> Proposed Jira: Clean up extension context prose</li>
-<li><a href="#c-91fa3f7ecc">91fa3f7ecc</a> Proposed Jira: Fix Diagnostics module resource index</li>
-<li><a href="#c-2dc4811d5f">2dc4811d5f</a> Proposed Jira: Remove duplicate Diagnostics related section</li>
-<li><a href="#c-8e343d558d">8e343d558d</a> Proposed Jira: Fix dosage rendered instruction path</li>
-<li><a href="#c-ca9fbcf1df">ca9fbcf1df</a> Proposed Jira: Fix expansions package typo</li>
-<li><a href="#c-bcf06656f8">bcf06656f8</a> Proposed Jira: Update EHR-FM conformance resource names</li>
-<li><a href="#c-b04d621fa1">b04d621fa1</a> Proposed Jira: Fix ISO 11179 principal typo</li>
-<li><a href="#c-c8bc83a531">c8bc83a531</a> Proposed Jira: Clean up ElementDefinition prose defects</li>
-<li><a href="#c-831d3ef616">831d3ef616</a> Proposed Jira: Fix Exchange services spacing</li>
-<li><a href="#c-fb0b41e257">fb0b41e257</a> Proposed Jira: Clean up extensibility prose defects</li>
-<li><a href="#c-e167ca0422">e167ca0422</a> Proposed Jira: Clean up Foundation roadmap placeholders</li>
-<li><a href="#c-776e918900">776e918900</a> Proposed Jira: Align Foundation subscription roadmap status</li>
-<li><a href="#c-f8f0fd8553">f8f0fd8553</a> Proposed Jira: Fix Genomics page title</li>
-<li><a href="#c-8b891c2f89">8b891c2f89</a> Proposed Jira: Fix GraphQL Practitioner reference examples</li>
-<li><a href="#c-d884338146">d884338146</a> Proposed Jira: Fix glossary typos</li>
-<li><a href="#c-b380973cb3">b380973cb3</a> Proposed Jira: Fix R4B history milestone date</li>
-<li><a href="#c-ba950bfd79">ba950bfd79</a> Proposed Jira: Add R6 to HTTP fhirVersion table</li>
+<nav><h2>Commits by Spec Page</h2>
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/administration-module.html">Administration Module</a> <span>1</span></h3>
+              <div class="nav-path">source/administration-module.html</div>
+              <ul><li><a href="#c-0bf2ce814d">0bf2ce814d</a> Proposed Jira: Clarify Administration research encounter guidance</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/async.html">Async</a> <span>1</span></h3>
+              <div class="nav-path">source/async.html</div>
+              <ul><li><a href="#c-1726e40df7">1726e40df7</a> Proposed Jira: Fix duplicate async conformance anchor</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/ballot-intro.html">Ballot Intro</a> <span>1</span></h3>
+              <div class="nav-path">source/ballot-intro.html</div>
+              <ul><li><a href="#c-c049ed776a">c049ed776a</a> Proposed Jira: Fix ballot intro moved-artifact list defects</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/cda-intro.html">CDA Intro</a> <span>1</span></h3>
+              <div class="nav-path">source/cda-intro.html</div>
+              <ul><li><a href="#c-17cbdd00a9">17cbdd00a9</a> Proposed Jira: Clean up CDA intro page metadata and editor notes</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/change.html">Change</a> <span>1</span></h3>
+              <div class="nav-path">source/change.html</div>
+              <ul><li><a href="#c-7429530128">7429530128</a> Proposed Jira: Fix grammar in healthcare change appendix</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/clinicalreasoning-knowledge-artifact-distribution.html">Clinical Reasoning Knowledge Artifact Distribution</a> <span>2</span></h3>
+              <div class="nav-path">source/clinicalreasoning-knowledge-artifact-distribution.html</div>
+              <ul><li><a href="#c-c97e3ac070">c97e3ac070</a> Proposed Jira: Update stale DSS artifact search mappings</li>
+<li><a href="#c-f797b1a006">f797b1a006</a> Proposed Jira: Fix artifact distribution prose typos</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/clinicalreasoning-module.html">Clinical Reasoning Module</a> <span>1</span></h3>
+              <div class="nav-path">source/clinicalreasoning-module.html</div>
+              <ul><li><a href="#c-04a50715af">04a50715af</a> Proposed Jira: Fix EventDefinition module link</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/clinicalreasoning-quality-reporting.html">Clinical Reasoning Quality Reporting</a> <span>1</span></h3>
+              <div class="nav-path">source/clinicalreasoning-quality-reporting.html</div>
+              <ul><li><a href="#c-ce51d4b776">ce51d4b776</a> Proposed Jira: Clean up quality reporting markup defects</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/clinicalreasoning-topics-definitional-resources.html">Clinical Reasoning Topics Definitional Resources</a> <span>2</span></h3>
+              <div class="nav-path">source/clinicalreasoning-topics-definitional-resources.html</div>
+              <ul><li><a href="#c-eda4203ce5">eda4203ce5</a> Proposed Jira: Fix ActivityDefinition dosage element name</li>
+<li><a href="#c-2fdb5249b5">2fdb5249b5</a> Proposed Jira: Fix referral timing typo</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/clinicalsummary-module.html">Clinical Summary Module</a> <span>1</span></h3>
+              <div class="nav-path">source/clinicalsummary-module.html</div>
+              <ul><li><a href="#c-47df8c973f">47df8c973f</a> Proposed Jira: Remove ClinicalAssessment from clinical module index</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/comparison.html">Comparison</a> <span>1</span></h3>
+              <div class="nav-path">source/comparison.html</div>
+              <ul><li><a href="#c-887ccf5c85">887ccf5c85</a> Proposed Jira: Fix comparison chat stream grammar</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/conformance-module.html">Conformance Module</a> <span>1</span></h3>
+              <div class="nav-path">source/conformance-module.html</div>
+              <ul><li><a href="#c-9d5370dd8f">9d5370dd8f</a> Proposed Jira: Fix CapabilityStatement grammar</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/conformance-rules.html">Conformance Rules + 1 more</a> <span>1</span></h3>
+              <div class="nav-path">source/conformance-rules.html</div>
+              <ul><li><a href="#c-fa9754de70">fa9754de70</a> Proposed Jira: Clean up conformance wording defects</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/credits.html">Credits</a> <span>1</span></h3>
+              <div class="nav-path">source/credits.html</div>
+              <ul><li><a href="#c-7ebc323d0a">7ebc323d0a</a> Proposed Jira: Separate former FMG member names</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/datatypes-examples.html">Data Types Examples</a> <span>2</span></h3>
+              <div class="nav-path">source/datatypes-examples.html</div>
+              <ul><li><a href="#c-033d181208">033d181208</a> Proposed Jira: Fix datatype JSON example primitives</li>
+<li><a href="#c-8a0f49e6dc">8a0f49e6dc</a> Proposed Jira: Fix HumanName qualifier examples</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/datatypes.html">Data Types</a> <span>1</span></h3>
+              <div class="nav-path">source/datatypes.html</div>
+              <ul><li><a href="#c-1835ea5018">1835ea5018</a> Proposed Jira: Clean up datatype prose defects</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/defining-extensions.html">Defining Extensions</a> <span>2</span></h3>
+              <div class="nav-path">source/defining-extensions.html</div>
+              <ul><li><a href="#c-e8f8049246">e8f8049246</a> Proposed Jira: Clarify required extension cardinality</li>
+<li><a href="#c-5b9f6fbf74">5b9f6fbf74</a> Proposed Jira: Clean up extension context prose</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/diagnostics-module.html">Diagnostics Module</a> <span>2</span></h3>
+              <div class="nav-path">source/diagnostics-module.html</div>
+              <ul><li><a href="#c-91fa3f7ecc">91fa3f7ecc</a> Proposed Jira: Fix Diagnostics module resource index</li>
+<li><a href="#c-2dc4811d5f">2dc4811d5f</a> Proposed Jira: Remove duplicate Diagnostics related section</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/dosage-examples.html">Dosage Examples</a> <span>1</span></h3>
+              <div class="nav-path">source/dosage-examples.html</div>
+              <ul><li><a href="#c-8e343d558d">8e343d558d</a> Proposed Jira: Fix dosage rendered instruction path</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/downloads.html">Downloads</a> <span>1</span></h3>
+              <div class="nav-path">source/downloads.html</div>
+              <ul><li><a href="#c-ca9fbcf1df">ca9fbcf1df</a> Proposed Jira: Fix expansions package typo</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/ehr-fm.html">Ehr Fm</a> <span>1</span></h3>
+              <div class="nav-path">source/ehr-fm.html</div>
+              <ul><li><a href="#c-bcf06656f8">bcf06656f8</a> Proposed Jira: Update EHR-FM conformance resource names</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/elementdefinition-mappings.html">Elementdefinition Mappings</a> <span>1</span></h3>
+              <div class="nav-path">source/elementdefinition-mappings.html</div>
+              <ul><li><a href="#c-b04d621fa1">b04d621fa1</a> Proposed Jira: Fix ISO 11179 principal typo</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/elementdefinition.html">Elementdefinition</a> <span>1</span></h3>
+              <div class="nav-path">source/elementdefinition.html</div>
+              <ul><li><a href="#c-c8bc83a531">c8bc83a531</a> Proposed Jira: Clean up ElementDefinition prose defects</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/exchange-module.html">Exchange Module</a> <span>1</span></h3>
+              <div class="nav-path">source/exchange-module.html</div>
+              <ul><li><a href="#c-831d3ef616">831d3ef616</a> Proposed Jira: Fix Exchange services spacing</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/extensibility.html">Extensibility</a> <span>1</span></h3>
+              <div class="nav-path">source/extensibility.html</div>
+              <ul><li><a href="#c-fb0b41e257">fb0b41e257</a> Proposed Jira: Clean up extensibility prose defects</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/foundation-module.html">Foundation Module</a> <span>2</span></h3>
+              <div class="nav-path">source/foundation-module.html</div>
+              <ul><li><a href="#c-e167ca0422">e167ca0422</a> Proposed Jira: Clean up Foundation roadmap placeholders</li>
+<li><a href="#c-776e918900">776e918900</a> Proposed Jira: Align Foundation subscription roadmap status</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/genomics.html">Genomics</a> <span>1</span></h3>
+              <div class="nav-path">source/genomics.html</div>
+              <ul><li><a href="#c-f8f0fd8553">f8f0fd8553</a> Proposed Jira: Fix Genomics page title</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/graphql.html">Graphql</a> <span>1</span></h3>
+              <div class="nav-path">source/graphql.html</div>
+              <ul><li><a href="#c-8b891c2f89">8b891c2f89</a> Proposed Jira: Fix GraphQL Practitioner reference examples</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/help.html">Help</a> <span>1</span></h3>
+              <div class="nav-path">source/help.html</div>
+              <ul><li><a href="#c-d884338146">d884338146</a> Proposed Jira: Fix glossary typos</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/history.html">History</a> <span>1</span></h3>
+              <div class="nav-path">source/history.html</div>
+              <ul><li><a href="#c-b380973cb3">b380973cb3</a> Proposed Jira: Fix R4B history milestone date</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/http.html">HTTP</a> <span>3</span></h3>
+              <div class="nav-path">source/http.html</div>
+              <ul><li><a href="#c-ba950bfd79">ba950bfd79</a> Proposed Jira: Add R6 to HTTP fhirVersion table</li>
 <li><a href="#c-a3de51c7b9">a3de51c7b9</a> Proposed Jira: Clean up HTTP page rendering defects</li>
-<li><a href="#c-08489c4e34">08489c4e34</a> Proposed Jira: Fix conditional interaction fallback names</li>
-<li><a href="#c-b4329f7450">b4329f7450</a> Proposed Jira: Remove stray JSON example brace</li>
-<li><a href="#c-f045275a36">f045275a36</a> Proposed Jira: Clean up license page wording defects</li>
-<li><a href="#c-6e09f44a66">6e09f44a66</a> Proposed Jira: Align current-list references with removal</li>
-<li><a href="#c-2ae81afb3c">2ae81afb3c</a> Proposed Jira: Fix logical model base type links</li>
+<li><a href="#c-08489c4e34">08489c4e34</a> Proposed Jira: Fix conditional interaction fallback names</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/json.html">JSON</a> <span>1</span></h3>
+              <div class="nav-path">source/json.html</div>
+              <ul><li><a href="#c-b4329f7450">b4329f7450</a> Proposed Jira: Remove stray JSON example brace</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/license.html">License</a> <span>1</span></h3>
+              <div class="nav-path">source/license.html</div>
+              <ul><li><a href="#c-f045275a36">f045275a36</a> Proposed Jira: Clean up license page wording defects</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/http.html">HTTP + 4 more</a> <span>1</span></h3>
+              <div class="nav-path">source/http.html</div>
+              <ul><li><a href="#c-6e09f44a66">6e09f44a66</a> Proposed Jira: Align current-list references with removal</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/logical.html">Logical</a> <span>3</span></h3>
+              <div class="nav-path">source/logical.html</div>
+              <ul><li><a href="#c-2ae81afb3c">2ae81afb3c</a> Proposed Jira: Fix logical model base type links</li>
 <li><a href="#c-9db54dd8ee">9db54dd8ee</a> Proposed Jira: Clean up logical models prose defects</li>
-<li><a href="#c-d1f8111d0a">d1f8111d0a</a> Proposed Jira: Clarify logical model instance boundary</li>
-<li><a href="#c-afd9f04328">afd9f04328</a> Proposed Jira: Document legacy map declaration compatibility</li>
-<li><a href="#c-1b0ad3a39b">1b0ad3a39b</a> Proposed Jira: Clean up mapping language markup defects</li>
-<li><a href="#c-d16f3521b4">d16f3521b4</a> Proposed Jira: Clarify tutorial inline resource example</li>
-<li><a href="#c-7cb37d209d">7cb37d209d</a> Proposed Jira: Clarify R4-to-R5 map example status</li>
-<li><a href="#c-f282916dfb">f282916dfb</a> Proposed Jira: Remove dead FormularyItem incubator links</li>
-<li><a href="#c-7d25ef4a4e">7d25ef4a4e</a> Proposed Jira: Clean up metadatatypes prose typos</li>
-<li><a href="#c-d1d9ba744e">d1d9ba744e</a> Proposed Jira: Fix Foundation module startup link</li>
-<li><a href="#c-acb30fc9e1">acb30fc9e1</a> Proposed Jira: Align NDJSON newline separator wording</li>
-<li><a href="#c-ef93324deb">ef93324deb</a> Proposed Jira: Correct ValueSet expand request parameters</li>
-<li><a href="#c-0e4984722d">0e4984722d</a> Proposed Jira: Remove dead Linkage overview link</li>
-<li><a href="#c-790a2ba135">790a2ba135</a> Proposed Jira: Correct architects overview title metadata</li>
-<li><a href="#c-19abdd7982">19abdd7982</a> Proposed Jira: Normalize developer REST example ids</li>
-<li><a href="#c-7062eaae3f">7062eaae3f</a> Proposed Jira: Fix developer search response media type</li>
-<li><a href="#c-d74fc0f22d">d74fc0f22d</a> Proposed Jira: Retarget overview resource definitions link</li>
-<li><a href="#c-22abc4235a">22abc4235a</a> Proposed Jira: Fix patterns cardinality typo</li>
-<li><a href="#c-59eddb5d4d">59eddb5d4d</a> Proposed Jira: Correct HDL cholesterol profile code</li>
-<li><a href="#c-034a8dd382">034a8dd382</a> Proposed Jira: Correct RDF extension example</li>
-<li><a href="#c-3678ccdfb1">3678ccdfb1</a> Proposed Jira: Normalize RDF LOINC IRI stem</li>
-<li><a href="#c-7a15ceb891">7a15ceb891</a> Proposed Jira: Fix canonical references prose defects</li>
-<li><a href="#c-aff0d9a560">aff0d9a560</a> Proposed Jira: Clean up references prose</li>
-<li><a href="#c-4ac0aa314b">4ac0aa314b</a> Proposed Jira: Clean up resourceguide commented text</li>
-<li><a href="#c-87ff1e681b">87ff1e681b</a> Proposed Jira: Fix safety checklist anchors and typos</li>
-<li><a href="#c-84d15312bd">84d15312bd</a> Proposed Jira: Fix search page internal links</li>
-<li><a href="#c-8fc2bd7931">8fc2bd7931</a> Proposed Jira: Clarify _filter related examples</li>
+<li><a href="#c-d1f8111d0a">d1f8111d0a</a> Proposed Jira: Clarify logical model instance boundary</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/mapping-language.html">Mapping Language</a> <span>2</span></h3>
+              <div class="nav-path">source/mapping-language.html</div>
+              <ul><li><a href="#c-afd9f04328">afd9f04328</a> Proposed Jira: Document legacy map declaration compatibility</li>
+<li><a href="#c-1b0ad3a39b">1b0ad3a39b</a> Proposed Jira: Clean up mapping language markup defects</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/mapping-tutorial.html">Mapping Tutorial</a> <span>2</span></h3>
+              <div class="nav-path">source/mapping-tutorial.html</div>
+              <ul><li><a href="#c-d16f3521b4">d16f3521b4</a> Proposed Jira: Clarify tutorial inline resource example</li>
+<li><a href="#c-7cb37d209d">7cb37d209d</a> Proposed Jira: Clarify R4-to-R5 map example status</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/ballot-intro.html">Ballot Intro + 3 more</a> <span>1</span></h3>
+              <div class="nav-path">source/ballot-intro.html</div>
+              <ul><li><a href="#c-f282916dfb">f282916dfb</a> Proposed Jira: Remove dead FormularyItem incubator links</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/metadatatypes.html">Metadata Types</a> <span>1</span></h3>
+              <div class="nav-path">source/metadatatypes.html</div>
+              <ul><li><a href="#c-7d25ef4a4e">7d25ef4a4e</a> Proposed Jira: Clean up metadatatypes prose typos</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/modules.html">Modules</a> <span>1</span></h3>
+              <div class="nav-path">source/modules.html</div>
+              <ul><li><a href="#c-d1d9ba744e">d1d9ba744e</a> Proposed Jira: Fix Foundation module startup link</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/nd-json.html">Nd JSON</a> <span>1</span></h3>
+              <div class="nav-path">source/nd-json.html</div>
+              <ul><li><a href="#c-acb30fc9e1">acb30fc9e1</a> Proposed Jira: Align NDJSON newline separator wording</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/op-example-request.html">Op Example Request</a> <span>1</span></h3>
+              <div class="nav-path">source/op-example-request.html</div>
+              <ul><li><a href="#c-ef93324deb">ef93324deb</a> Proposed Jira: Correct ValueSet expand request parameters</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/overview-arch.html">Overview Arch</a> <span>2</span></h3>
+              <div class="nav-path">source/overview-arch.html</div>
+              <ul><li><a href="#c-0e4984722d">0e4984722d</a> Proposed Jira: Remove dead Linkage overview link</li>
+<li><a href="#c-790a2ba135">790a2ba135</a> Proposed Jira: Correct architects overview title metadata</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/overview-dev.html">Overview Dev</a> <span>2</span></h3>
+              <div class="nav-path">source/overview-dev.html</div>
+              <ul><li><a href="#c-19abdd7982">19abdd7982</a> Proposed Jira: Normalize developer REST example ids</li>
+<li><a href="#c-7062eaae3f">7062eaae3f</a> Proposed Jira: Fix developer search response media type</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/overview.html">Overview</a> <span>1</span></h3>
+              <div class="nav-path">source/overview.html</div>
+              <ul><li><a href="#c-d74fc0f22d">d74fc0f22d</a> Proposed Jira: Retarget overview resource definitions link</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/patterns.html">Patterns</a> <span>1</span></h3>
+              <div class="nav-path">source/patterns.html</div>
+              <ul><li><a href="#c-22abc4235a">22abc4235a</a> Proposed Jira: Fix patterns cardinality typo</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/profiling-examples.html">Profiling Examples</a> <span>1</span></h3>
+              <div class="nav-path">source/profiling-examples.html</div>
+              <ul><li><a href="#c-59eddb5d4d">59eddb5d4d</a> Proposed Jira: Correct HDL cholesterol profile code</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/rdf.html">Rdf</a> <span>2</span></h3>
+              <div class="nav-path">source/rdf.html</div>
+              <ul><li><a href="#c-034a8dd382">034a8dd382</a> Proposed Jira: Correct RDF extension example</li>
+<li><a href="#c-3678ccdfb1">3678ccdfb1</a> Proposed Jira: Normalize RDF LOINC IRI stem</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/references.html">References</a> <span>2</span></h3>
+              <div class="nav-path">source/references.html</div>
+              <ul><li><a href="#c-7a15ceb891">7a15ceb891</a> Proposed Jira: Fix canonical references prose defects</li>
+<li><a href="#c-aff0d9a560">aff0d9a560</a> Proposed Jira: Clean up references prose</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/resourceguide.html">Resource Guide</a> <span>1</span></h3>
+              <div class="nav-path">source/resourceguide.html</div>
+              <ul><li><a href="#c-4ac0aa314b">4ac0aa314b</a> Proposed Jira: Clean up resourceguide commented text</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/safety.html">Safety</a> <span>1</span></h3>
+              <div class="nav-path">source/safety.html</div>
+              <ul><li><a href="#c-87ff1e681b">87ff1e681b</a> Proposed Jira: Fix safety checklist anchors and typos</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/search.html">Search</a> <span>1</span></h3>
+              <div class="nav-path">source/search.html</div>
+              <ul><li><a href="#c-84d15312bd">84d15312bd</a> Proposed Jira: Fix search page internal links</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/search_filter.html">Search Filter</a> <span>4</span></h3>
+              <div class="nav-path">source/search_filter.html</div>
+              <ul><li><a href="#c-8fc2bd7931">8fc2bd7931</a> Proposed Jira: Clarify _filter related examples</li>
 <li><a href="#c-bf3311351d">bf3311351d</a> Proposed Jira: Fix _filter grammar production case</li>
 <li><a href="#c-2bea88f1a9">2bea88f1a9</a> Proposed Jira: Complete _filter operator matrix</li>
-<li><a href="#c-3ba2205b71">3ba2205b71</a> Proposed Jira: Normalize _filter co operator casing</li>
-<li><a href="#c-46fafdbcc7">46fafdbcc7</a> Proposed Jira: Label Permission as additional resource</li>
-<li><a href="#c-0e22dd0544">0e22dd0544</a> Proposed Jira: Fix _revinclude typo in security module</li>
-<li><a href="#c-38e0dcad1a">38e0dcad1a</a> Proposed Jira: Clarify NOREUSE handling caveat</li>
-<li><a href="#c-b2cec732ec">b2cec732ec</a> Proposed Jira: Fix Cascaded Authorization report links</li>
-<li><a href="#c-36e446460d">36e446460d</a> Proposed Jira: Reframe services MAY as informative prose</li>
-<li><a href="#c-9ef234544f">9ef234544f</a> Proposed Jira: Fix services page wording defects</li>
-<li><a href="#c-b763383b6b">b763383b6b</a> Proposed Jira: Correct Bundle.meta signature canonicalization reference</li>
+<li><a href="#c-3ba2205b71">3ba2205b71</a> Proposed Jira: Normalize _filter co operator casing</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/secpriv-module.html">Secpriv Module</a> <span>2</span></h3>
+              <div class="nav-path">source/secpriv-module.html</div>
+              <ul><li><a href="#c-46fafdbcc7">46fafdbcc7</a> Proposed Jira: Label Permission as additional resource</li>
+<li><a href="#c-0e22dd0544">0e22dd0544</a> Proposed Jira: Fix _revinclude typo in security module</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/security-labels.html">Security Labels</a> <span>1</span></h3>
+              <div class="nav-path">source/security-labels.html</div>
+              <ul><li><a href="#c-38e0dcad1a">38e0dcad1a</a> Proposed Jira: Clarify NOREUSE handling caveat</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/security.html">Security</a> <span>1</span></h3>
+              <div class="nav-path">source/security.html</div>
+              <ul><li><a href="#c-b2cec732ec">b2cec732ec</a> Proposed Jira: Fix Cascaded Authorization report links</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/services.html">Services</a> <span>2</span></h3>
+              <div class="nav-path">source/services.html</div>
+              <ul><li><a href="#c-36e446460d">36e446460d</a> Proposed Jira: Reframe services MAY as informative prose</li>
+<li><a href="#c-9ef234544f">9ef234544f</a> Proposed Jira: Fix services page wording defects</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/signatures.html">Signatures</a> <span>3</span></h3>
+              <div class="nav-path">source/signatures.html</div>
+              <ul><li><a href="#c-b763383b6b">b763383b6b</a> Proposed Jira: Correct Bundle.meta signature canonicalization reference</li>
 <li><a href="#c-b5e8ad43c8">b5e8ad43c8</a> Proposed Jira: Fix XML Digital Signature sigFormat</li>
-<li><a href="#c-a6c92f4808">a6c92f4808</a> Proposed Jira: Fix signatures page editorial defects</li>
-<li><a href="#c-157a941f74">157a941f74</a> Proposed Jira: Refresh SNOMED CT usage guidance links</li>
-<li><a href="#c-80e807daf4">80e807daf4</a> Proposed Jira: Disambiguate storage Technology Choices anchor</li>
-<li><a href="#c-9cf298aca4">9cf298aca4</a> Proposed Jira: Fix storage page title</li>
-<li><a href="#c-33d1208d98">33d1208d98</a> Proposed Jira: Remove summary page placeholder link</li>
-<li><a href="#c-3289b96eed">3289b96eed</a> Proposed Jira: Remove stale Code Systems tab scaffolding</li>
-<li><a href="#c-9cc049fbd5">9cc049fbd5</a> Proposed Jira: Clean up terminology binding prose defects</li>
-<li><a href="#c-5dde73d36b">5dde73d36b</a> Proposed Jira: Link terminology incubator operations</li>
-<li><a href="#c-53962ac261">53962ac261</a> Proposed Jira: Fix terminology service examples</li>
-<li><a href="#c-faa3a68c86">faa3a68c86</a> Proposed Jira: Make updates page normative</li>
-<li><a href="#c-49c6ffe6fe">49c6ffe6fe</a> Proposed Jira: Add R6 to version-specific profile table</li>
-<li><a href="#c-3540b6da5a">3540b6da5a</a> Proposed Jira: Fix workflow Option G example wording</li>
-<li><a href="#c-f129ed388f">f129ed388f</a> Proposed Jira: Fix workflow roadmap typo</li>
-<li><a href="#c-4c39d37aaf">4c39d37aaf</a> Proposed Jira: Remove dead ClinicalAssessment workflow link</li>
-<li><a href="#c-34991fae77">34991fae77</a> Proposed Jira: Fix workflow resource table class</li>
-<li><a href="#c-5935d52617">5935d52617</a> Proposed Jira: Fix additional-resource XML example</li></ul></nav>
+<li><a href="#c-a6c92f4808">a6c92f4808</a> Proposed Jira: Fix signatures page editorial defects</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/snomedct-usage.html">Snomedct Usage</a> <span>1</span></h3>
+              <div class="nav-path">source/snomedct-usage.html</div>
+              <ul><li><a href="#c-157a941f74">157a941f74</a> Proposed Jira: Refresh SNOMED CT usage guidance links</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/storage.html">Storage</a> <span>2</span></h3>
+              <div class="nav-path">source/storage.html</div>
+              <ul><li><a href="#c-80e807daf4">80e807daf4</a> Proposed Jira: Disambiguate storage Technology Choices anchor</li>
+<li><a href="#c-9cf298aca4">9cf298aca4</a> Proposed Jira: Fix storage page title</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/summary.html">Summary</a> <span>1</span></h3>
+              <div class="nav-path">source/summary.html</div>
+              <ul><li><a href="#c-33d1208d98">33d1208d98</a> Proposed Jira: Remove summary page placeholder link</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/terminologies-systems.html">Terminologies Systems</a> <span>1</span></h3>
+              <div class="nav-path">source/terminologies-systems.html</div>
+              <ul><li><a href="#c-3289b96eed">3289b96eed</a> Proposed Jira: Remove stale Code Systems tab scaffolding</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/terminologies.html">Terminologies</a> <span>1</span></h3>
+              <div class="nav-path">source/terminologies.html</div>
+              <ul><li><a href="#c-9cc049fbd5">9cc049fbd5</a> Proposed Jira: Clean up terminology binding prose defects</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/terminology-module.html">Terminology Module</a> <span>1</span></h3>
+              <div class="nav-path">source/terminology-module.html</div>
+              <ul><li><a href="#c-5dde73d36b">5dde73d36b</a> Proposed Jira: Link terminology incubator operations</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/terminology-service.html">Terminology Service</a> <span>1</span></h3>
+              <div class="nav-path">source/terminology-service.html</div>
+              <ul><li><a href="#c-53962ac261">53962ac261</a> Proposed Jira: Fix terminology service examples</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/updates.html">Updates</a> <span>1</span></h3>
+              <div class="nav-path">source/updates.html</div>
+              <ul><li><a href="#c-faa3a68c86">faa3a68c86</a> Proposed Jira: Make updates page normative</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/versioning.html">Versioning</a> <span>1</span></h3>
+              <div class="nav-path">source/versioning.html</div>
+              <ul><li><a href="#c-49c6ffe6fe">49c6ffe6fe</a> Proposed Jira: Add R6 to version-specific profile table</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/workflow-examples.html">Workflow Examples</a> <span>1</span></h3>
+              <div class="nav-path">source/workflow-examples.html</div>
+              <ul><li><a href="#c-3540b6da5a">3540b6da5a</a> Proposed Jira: Fix workflow Option G example wording</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/workflow-module.html">Workflow Module</a> <span>1</span></h3>
+              <div class="nav-path">source/workflow-module.html</div>
+              <ul><li><a href="#c-f129ed388f">f129ed388f</a> Proposed Jira: Fix workflow roadmap typo</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/workflow.html">Workflow</a> <span>2</span></h3>
+              <div class="nav-path">source/workflow.html</div>
+              <ul><li><a href="#c-4c39d37aaf">4c39d37aaf</a> Proposed Jira: Remove dead ClinicalAssessment workflow link</li>
+<li><a href="#c-34991fae77">34991fae77</a> Proposed Jira: Fix workflow resource table class</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/xml.html">XML</a> <span>1</span></h3>
+              <div class="nav-path">source/xml.html</div>
+              <ul><li><a href="#c-5935d52617">5935d52617</a> Proposed Jira: Fix additional-resource XML example</li></ul>
+            </section>
+            </nav>
 <div>
     <article class="commit" id="c-0bf2ce814d">
       <h2><a href="#c-0bf2ce814d">0bf2ce814d</a> Proposed Jira: Clarify Administration research encounter guidance <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/0bf2ce814df07c96ea1df469fcf2acfe9a170aa7">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Body:\nThe Administration module&#x27;s Research Studies implementation note currently reads like draft text. It says the episode and study properties are through standard extensions, recommends creating &#x27;2 encounters&#x27; for mixed research and non-research content, then trails into an incomplete sentence about deriving information from obs/diagnosticreport/immunization.\n\nThis is reader-facing implementation guidance about research associations, encounter modeling, and downstream EpisodeOfCare/Account relationships. The current wording leaves unclear whether separate Encounters are required, recommended, or only one possible strategy.\n\nProposed change:\nRewrite the note to name the standard workflow-episodeOfCare and workflow-researchStudy extensions, preserve the recommendation to create separate Encounter resources for mixed research/non-research content, and clarify the alternative derivation pattern using related Observation, DiagnosticReport, or Immunization resources.\n\nEvidence:\n- todo/actions/administration-module.md: administration-module-E-001\n- source/administration-module.html lines 245-250 before this change\n- Introducing commit c048e735e0c4c9d01b4e4e7548393dbbd45de4e2 had no explicit Jira key\n- No Jira/Zulip/Confluence hits were found in the prior investigation for the exact draft phrases &#x27;mix of research and non research content&#x27; or &#x27;creating 2 encounters&#x27; research</pre></details>
+      <details open><summary>Commit message body</summary><pre>The Administration module&#x27;s Research Studies implementation note currently reads like draft text. It says the episode and study properties are through standard extensions, recommends creating &#x27;2 encounters&#x27; for mixed research and non-research content, then trails into an incomplete sentence about deriving information from obs/diagnosticreport/immunization.
+
+This is reader-facing implementation guidance about research associations, encounter modeling, and downstream EpisodeOfCare/Account relationships. The current wording leaves unclear whether separate Encounters are required, recommended, or only one possible strategy.
+
+Proposed change:
+Rewrite the note to name the standard workflow-episodeOfCare and workflow-researchStudy extensions, preserve the recommendation to create separate Encounter resources for mixed research/non-research content, and clarify the alternative derivation pattern using related Observation, DiagnosticReport, or Immunization resources.
+
+Evidence:
+- todo/actions/administration-module.md: administration-module-E-001
+- source/administration-module.html lines 245-250 before this change
+- Introducing commit c048e735e0c4c9d01b4e4e7548393dbbd45de4e2 had no explicit Jira key
+- No Jira/Zulip/Confluence hits were found in the prior investigation for the exact draft phrases &#x27;mix of research and non research content&#x27; or &#x27;creating 2 encounters&#x27; research</pre></details>
       
             <section class="file">
               <h3>source/administration-module.html <a class="pagelink" href="https://build.fhir.org/administration-module.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 7 attribute change(s), 2 source markup change(s)</span></h3>
@@ -186,7 +629,16 @@ pre { white-space:pre-wrap; margin:0; font-family: ui-monospace, SFMono-Regular,
 
     <article class="commit" id="c-1726e40df7">
       <h2><a href="#c-1726e40df7">1726e40df7</a> Proposed Jira: Fix duplicate async conformance anchor <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/1726e40df79eb7920ef8ff6ec72339d6889469e9">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Body:\nThe Asynchronous Request Patterns page gives both the Patterns section and the Conformance section the same HTML id, patterns. This makes the generated anchors ambiguous and prevents links from targeting the Conformance section independently.\n\nProposed change:\nChange the Conformance heading id from patterns to conformance. No inbound source references to async.html#patterns were found, so no link updates are needed.\n\nEvidence:\n- r6htmlpages/todo/abstractions/async.json: async-E-001\n- r6htmlpages/todo/actions/async.md\n- source/async.html had duplicate &lt;h3 id=&quot;patterns&quot;&gt; headings for Patterns and Conformance\n- rg found no inbound source references to async.html#patterns</pre></details>
+      <details open><summary>Commit message body</summary><pre>The Asynchronous Request Patterns page gives both the Patterns section and the Conformance section the same HTML id, patterns. This makes the generated anchors ambiguous and prevents links from targeting the Conformance section independently.
+
+Proposed change:
+Change the Conformance heading id from patterns to conformance. No inbound source references to async.html#patterns were found, so no link updates are needed.
+
+Evidence:
+- r6htmlpages/todo/abstractions/async.json: async-E-001
+- r6htmlpages/todo/actions/async.md
+- source/async.html had duplicate &lt;h3 id=&quot;patterns&quot;&gt; headings for Patterns and Conformance
+- rg found no inbound source references to async.html#patterns</pre></details>
       
             <section class="file">
               <h3>source/async.html <a class="pagelink" href="https://build.fhir.org/async.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 attribute change(s)</span></h3>
@@ -198,7 +650,20 @@ pre { white-space:pre-wrap; margin:0; font-family: ui-monospace, SFMono-Regular,
 
     <article class="commit" id="c-c049ed776a">
       <h2><a href="#c-c049ed776a">c049ed776a</a> Proposed Jira: Fix ballot intro moved-artifact list defects <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/c049ed776a4023faddd4614b32f785df5ffffb4d">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Body:\nThe R6 ballot-intro moved-artifact list contains visible defects that can mislead ballot reviewers:\n\n- a stray rendered &#x27;4&#x27; appears immediately after the moved-resource sublist;\n- the CapabilityStatement. operation is labeled &#x27;DocumentReCapabilityStatementference.&#x27;;\n- the ChargeItemDefinition. operation is labeled &#x27;ChargeDefinition.&#x27; and points at an API Incubator URL that does not resolve, while the admin-incubator operation URL is live.\n\nThis commit fixes those directly evidenced defects. It does not attempt to complete the full moved-artifact inventory; that broader part of the finding is logged in ROBOTREE_SKIPPED.md because the evidence indicates the static list should be reconciled against an authoritative maintained incubator/additional-resource inventory, and no such inventory is available in this source tree.\n\nEvidence:\n- r6htmlpages/todo/abstractions/ballot-intro.json: ballot-intro-H-001\n- r6htmlpages/todo/actions/ballot-intro.md\n- r6htmlpages/todo/research/ballot-intro.md\n- source/ballot-intro.html lines 69-113 before this change\n- live link check: CapabilityStatement. target returned 200; admin-incubator ChargeItemDefinition. target returned 200</pre></details>
+      <details open><summary>Commit message body</summary><pre>The R6 ballot-intro moved-artifact list contains visible defects that can mislead ballot reviewers:
+
+- a stray rendered &#x27;4&#x27; appears immediately after the moved-resource sublist;
+- the CapabilityStatement. operation is labeled &#x27;DocumentReCapabilityStatementference.&#x27;;
+- the ChargeItemDefinition. operation is labeled &#x27;ChargeDefinition.&#x27; and points at an API Incubator URL that does not resolve, while the admin-incubator operation URL is live.
+
+This commit fixes those directly evidenced defects. It does not attempt to complete the full moved-artifact inventory; that broader part of the finding is logged in ROBOTREE_SKIPPED.md because the evidence indicates the static list should be reconciled against an authoritative maintained incubator/additional-resource inventory, and no such inventory is available in this source tree.
+
+Evidence:
+- r6htmlpages/todo/abstractions/ballot-intro.json: ballot-intro-H-001
+- r6htmlpages/todo/actions/ballot-intro.md
+- r6htmlpages/todo/research/ballot-intro.md
+- source/ballot-intro.html lines 69-113 before this change
+- live link check: CapabilityStatement. target returned 200; admin-incubator ChargeItemDefinition. target returned 200</pre></details>
       
             <section class="file">
               <h3>source/ballot-intro.html <a class="pagelink" href="https://build.fhir.org/ballot-intro.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s), 1 attribute change(s)</span></h3>
@@ -212,7 +677,18 @@ pre { white-space:pre-wrap; margin:0; font-family: ui-monospace, SFMono-Regular,
 
     <article class="commit" id="c-17cbdd00a9">
       <h2><a href="#c-17cbdd00a9">17cbdd00a9</a> Proposed Jira: Clean up CDA intro page metadata and editor notes <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/17cbdd00a9bd4fe66677a38f583e11ee08500fd7">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Body:\nThe CDA intro page is still present in the R6/core source, but its page metadata and body contain unfinished editorial artifacts:\n\n- the page title macro says &#x27;Resource Index&#x27; even though the rendered page is &#x27;Clinical Document Architecture (CDA) on FHIR&#x27;;\n- two body-visible &#x27;[EDITORS: ...]&#x27; notes remain in the published text.\n\nThis commit updates the title macro to match the page heading and removes the reader-facing editor notes. It does not resolve whether cda-intro.html should remain in core; that retention/removal question is logged locally as a skipped evidence-gap item pending an SD/FMG decision.\n\nEvidence:\n- r6htmlpages/todo/abstractions/cda-intro.json: cda-intro-E-001\n- r6htmlpages/todo/actions/cda-intro.md\n- r6htmlpages/todo/research/cda-intro.md\n- source/cda-intro.html line 3 and body-visible editor notes before this change</pre></details>
+      <details open><summary>Commit message body</summary><pre>The CDA intro page is still present in the R6/core source, but its page metadata and body contain unfinished editorial artifacts:
+
+- the page title macro says &#x27;Resource Index&#x27; even though the rendered page is &#x27;Clinical Document Architecture (CDA) on FHIR&#x27;;
+- two body-visible &#x27;[EDITORS: ...]&#x27; notes remain in the published text.
+
+This commit updates the title macro to match the page heading and removes the reader-facing editor notes. It does not resolve whether cda-intro.html should remain in core; that retention/removal question is logged locally as a skipped evidence-gap item pending an SD/FMG decision.
+
+Evidence:
+- r6htmlpages/todo/abstractions/cda-intro.json: cda-intro-E-001
+- r6htmlpages/todo/actions/cda-intro.md
+- r6htmlpages/todo/research/cda-intro.md
+- source/cda-intro.html line 3 and body-visible editor notes before this change</pre></details>
       
             <section class="file">
               <h3>source/cda-intro.html <a class="pagelink" href="https://build.fhir.org/cda-intro.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">3 text region(s), 1 source markup change(s)</span></h3>
@@ -227,7 +703,7 @@ pre { white-space:pre-wrap; margin:0; font-family: ui-monospace, SFMono-Regular,
 
     <article class="commit" id="c-7429530128">
       <h2><a href="#c-7429530128">7429530128</a> Proposed Jira: Fix grammar in healthcare change appendix <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/74295301286bb7ae11c2ff6d373fbe3190ea81a3">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix grammar in healthcare change appendix
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix grammar in healthcare change appendix
 
 Proposed Jira Body:
 
@@ -247,7 +723,7 @@ Evidence: r6htmlpages/todo/abstractions/change.json finding change-E-001, r6html
 
     <article class="commit" id="c-c97e3ac070">
       <h2><a href="#c-c97e3ac070">c97e3ac070</a> Proposed Jira: Update stale DSS artifact search mappings <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/c97e3ac070ce94e1ec9d61f85e9dba85301ec1ee">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Update stale DSS artifact search mappings
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Update stale DSS artifact search mappings
 
 Proposed Jira Body:
 
@@ -269,7 +745,7 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-knowledge-artifact-dis
 
     <article class="commit" id="c-f797b1a006">
       <h2><a href="#c-f797b1a006">f797b1a006</a> Proposed Jira: Fix artifact distribution prose typos <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/f797b1a006dfc98c608642f0fc20c6d59e707467">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix artifact distribution prose typos
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix artifact distribution prose typos
 
 Proposed Jira Body:
 
@@ -290,7 +766,7 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-knowledge-artifact-dis
 
     <article class="commit" id="c-04a50715af">
       <h2><a href="#c-04a50715af">04a50715af</a> Proposed Jira: Fix EventDefinition module link <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/04a50715afd0f7f68fc4fded78526d2c24541117">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix EventDefinition module link
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix EventDefinition module link
 
 Proposed Jira Body:
 
@@ -310,7 +786,7 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-module.json finding cl
 
     <article class="commit" id="c-ce51d4b776">
       <h2><a href="#c-ce51d4b776">ce51d4b776</a> Proposed Jira: Clean up quality reporting markup defects <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/ce51d4b77677c5ca1cc862472562155106c05457">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up Clinical Reasoning quality reporting markup defects
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up Clinical Reasoning quality reporting markup defects
 
 Proposed Jira Body:
 
@@ -361,7 +837,15 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-quality-reporting.json
 
     <article class="commit" id="c-eda4203ce5">
       <h2><a href="#c-eda4203ce5">eda4203ce5</a> Proposed Jira: Fix ActivityDefinition dosage element name <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/eda4203ce50cba5feaa238a3ebd4ade775a1a807">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix ActivityDefinition dosage element name in definitional resources topic\n\nProposed Jira Body:\n\nThe Clinical Reasoning definitional resources topic describes medication ActivityDefinitions as having elements such as product, quantity, and dosageInstruction. In the current R6 ActivityDefinition structure, the element is ActivityDefinition.dosage; dosageInstruction is the corresponding MedicationRequest element populated when an ActivityDefinition is applied.\n\nUpdate the medication paragraph to refer to product, quantity, and dosage so the narrative uses the actual ActivityDefinition element names before discussing target MedicationRequest elements such as dispenseRequest. This is a reader-facing correctness fix only.\n\nEvidence: r6htmlpages/todo/abstractions/clinicalreasoning-topics-definitional-resources.json finding clinicalreasoning-topics-definitional-resources-H-002, r6htmlpages/todo/actions/clinicalreasoning-topics-definitional-resources.md, r6htmlpages/todo/research/clinicalreasoning-topics-definitional-resources.md, and source/activitydefinition/structuredefinition-ActivityDefinition.xml.</pre></details>
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix ActivityDefinition dosage element name in definitional resources topic
+
+Proposed Jira Body:
+
+The Clinical Reasoning definitional resources topic describes medication ActivityDefinitions as having elements such as product, quantity, and dosageInstruction. In the current R6 ActivityDefinition structure, the element is ActivityDefinition.dosage; dosageInstruction is the corresponding MedicationRequest element populated when an ActivityDefinition is applied.
+
+Update the medication paragraph to refer to product, quantity, and dosage so the narrative uses the actual ActivityDefinition element names before discussing target MedicationRequest elements such as dispenseRequest. This is a reader-facing correctness fix only.
+
+Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-topics-definitional-resources.json finding clinicalreasoning-topics-definitional-resources-H-002, r6htmlpages/todo/actions/clinicalreasoning-topics-definitional-resources.md, r6htmlpages/todo/research/clinicalreasoning-topics-definitional-resources.md, and source/activitydefinition/structuredefinition-ActivityDefinition.xml.</pre></details>
       
             <section class="file">
               <h3>source/clinicalreasoning-topics-definitional-resources.html <a class="pagelink" href="https://build.fhir.org/clinicalreasoning-topics-definitional-resources.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
@@ -373,7 +857,15 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-quality-reporting.json
 
     <article class="commit" id="c-2fdb5249b5">
       <h2><a href="#c-2fdb5249b5">2fdb5249b5</a> Proposed Jira: Fix referral timing typo <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/2fdb5249b5bf04206bdb13a3d072f383b0e4e01b">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix referral timing typo in definitional resources topic\n\nProposed Jira Body:\n\nThe Clinical Reasoning definitional resources topic has a typo in the referral ActivityDefinition explanatory bullets: &#x27;That is should occur Now()&#x27;. The surrounding text is explaining that the generated request should occur immediately.\n\nChange the bullet to &#x27;That it should occur Now()&#x27; so the example explanation reads correctly. This is an editorial correction only.\n\nEvidence: r6htmlpages/todo/abstractions/clinicalreasoning-topics-definitional-resources.json finding clinicalreasoning-topics-definitional-resources-E-001, r6htmlpages/todo/actions/clinicalreasoning-topics-definitional-resources.md, r6htmlpages/todo/research/clinicalreasoning-topics-definitional-resources.md, and source/clinicalreasoning-topics-definitional-resources.html.</pre></details>
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix referral timing typo in definitional resources topic
+
+Proposed Jira Body:
+
+The Clinical Reasoning definitional resources topic has a typo in the referral ActivityDefinition explanatory bullets: &#x27;That is should occur Now()&#x27;. The surrounding text is explaining that the generated request should occur immediately.
+
+Change the bullet to &#x27;That it should occur Now()&#x27; so the example explanation reads correctly. This is an editorial correction only.
+
+Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-topics-definitional-resources.json finding clinicalreasoning-topics-definitional-resources-E-001, r6htmlpages/todo/actions/clinicalreasoning-topics-definitional-resources.md, r6htmlpages/todo/research/clinicalreasoning-topics-definitional-resources.md, and source/clinicalreasoning-topics-definitional-resources.html.</pre></details>
       
             <section class="file">
               <h3>source/clinicalreasoning-topics-definitional-resources.html <a class="pagelink" href="https://build.fhir.org/clinicalreasoning-topics-definitional-resources.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
@@ -385,7 +877,15 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-quality-reporting.json
 
     <article class="commit" id="c-47df8c973f">
       <h2><a href="#c-47df8c973f">47df8c973f</a> Proposed Jira: Remove ClinicalAssessment from clinical module index <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/47df8c973fd4633875272ada256ddac5bb9a1994">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Remove ClinicalAssessment from the Clinical Module index\n\nProposed Jira Body:\n\nThe Clinical Module page says it covers a list of resources and includes ClinicalAssessment as an ordinary list entry. Patient Care subsequently agreed to remove ClinicalAssessment from R6 core and move it to the Additional Resources track. The current source only changed the link to the PC incubator URL, leaving the surrounding resource-list wording unqualified. That target is also currently returning 404.\n\nRemove ClinicalAssessment from this core Clinical Module index so readers do not infer that ClinicalAssessment remains part of the R6 core Clinical Module resource set. Any future re-linking should use explicit Additional Resources / PC incubator / work-in-progress wording once a stable published target exists.\n\nEvidence: r6htmlpages/todo/abstractions/clinicalsummary-module.json finding clinicalsummary-module-H-001, r6htmlpages/todo/actions/clinicalsummary-module.md, r6htmlpages/todo/research/clinicalsummary-module.md, Patient Care September 2025 WGM minutes page 358875423, Patient Care 2025-11-20 minutes page 404096912, Zulip #Patient Care WG topic &#x27;Status of ClinicalAssessment resource (ClinicalImpression)&#x27;, source/clinicalsummary-module.html, and a live check of https://build.fhir.org/ig/HL7/pc-incubator/StructureDefinition-ClinicalAssessment.html returning 404.</pre></details>
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Remove ClinicalAssessment from the Clinical Module index
+
+Proposed Jira Body:
+
+The Clinical Module page says it covers a list of resources and includes ClinicalAssessment as an ordinary list entry. Patient Care subsequently agreed to remove ClinicalAssessment from R6 core and move it to the Additional Resources track. The current source only changed the link to the PC incubator URL, leaving the surrounding resource-list wording unqualified. That target is also currently returning 404.
+
+Remove ClinicalAssessment from this core Clinical Module index so readers do not infer that ClinicalAssessment remains part of the R6 core Clinical Module resource set. Any future re-linking should use explicit Additional Resources / PC incubator / work-in-progress wording once a stable published target exists.
+
+Evidence: r6htmlpages/todo/abstractions/clinicalsummary-module.json finding clinicalsummary-module-H-001, r6htmlpages/todo/actions/clinicalsummary-module.md, r6htmlpages/todo/research/clinicalsummary-module.md, Patient Care September 2025 WGM minutes page 358875423, Patient Care 2025-11-20 minutes page 404096912, Zulip #Patient Care WG topic &#x27;Status of ClinicalAssessment resource (ClinicalImpression)&#x27;, source/clinicalsummary-module.html, and a live check of https://build.fhir.org/ig/HL7/pc-incubator/StructureDefinition-ClinicalAssessment.html returning 404.</pre></details>
       
             <section class="file">
               <h3>source/clinicalsummary-module.html <a class="pagelink" href="https://build.fhir.org/clinicalsummary-module.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s), 4 attribute change(s)</span></h3>
@@ -402,7 +902,7 @@ Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-quality-reporting.json
 
     <article class="commit" id="c-887ccf5c85">
       <h2><a href="#c-887ccf5c85">887ccf5c85</a> Proposed Jira: Fix comparison chat stream grammar <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/887ccf5c85ab936a5092ad96fb03228236e42e52">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix grammar in comparison appendix chat.fhir.org guidance
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix grammar in comparison appendix chat.fhir.org guidance
 
 Proposed Jira Body:
 
@@ -422,7 +922,7 @@ Evidence: r6htmlpages/todo/abstractions/comparison.json finding comparison-E-001
 
     <article class="commit" id="c-9d5370dd8f">
       <h2><a href="#c-9d5370dd8f">9d5370dd8f</a> Proposed Jira: Fix CapabilityStatement grammar <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/9d5370dd8f0061263c17d7d33698d96dfee46cbf">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix CapabilityStatement grammar in conformance module
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix CapabilityStatement grammar in conformance module
 
 Proposed Jira Body:
 
@@ -445,7 +945,7 @@ Evidence: r6htmlpages/todo/abstractions/conformance-module.json finding conforma
 
     <article class="commit" id="c-fa9754de70">
       <h2><a href="#c-fa9754de70">fa9754de70</a> Proposed Jira: Clean up conformance wording defects <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/fa9754de70fcc0f06aa5b9ff1c66bfa0b7b147b2">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up wording defects in conformance rules and obligations
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up wording defects in conformance rules and obligations
 
 Proposed Jira Body:
 
@@ -473,7 +973,7 @@ Evidence: r6htmlpages/todo/abstractions/conformance-rules.json finding conforman
 
     <article class="commit" id="c-7ebc323d0a">
       <h2><a href="#c-7ebc323d0a">7ebc323d0a</a> Proposed Jira: Separate former FMG member names <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/7ebc323d0a7cdcbc986dac9bc8dccb0fa8bd7afa">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Add missing separator in former FMG member credits
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Add missing separator in former FMG member credits
 
 Proposed Jira Body:
 
@@ -493,7 +993,7 @@ Evidence: r6htmlpages/todo/abstractions/credits.json finding credits-E-001, r6ht
 
     <article class="commit" id="c-033d181208">
       <h2><a href="#c-033d181208">033d181208</a> Proposed Jira: Fix datatype JSON example primitives <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/033d181208fe56590a01b22a78e883527ac4a404">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Correct JSON primitive values in datatype examples
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Correct JSON primitive values in datatype examples
 
 Proposed Jira Body:
 
@@ -733,7 +1233,7 @@ Evidence: r6htmlpages/todo/abstractions/datatypes-examples.json finding datatype
 
     <article class="commit" id="c-8a0f49e6dc">
       <h2><a href="#c-8a0f49e6dc">8a0f49e6dc</a> Proposed Jira: Fix HumanName qualifier examples <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/8a0f49e6dc88849f74389290ac20c84266af777c">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix HumanName qualifier examples
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix HumanName qualifier examples
 
 Proposed Jira Body:
 
@@ -890,7 +1390,7 @@ Evidence: r6htmlpages/todo/abstractions/datatypes-examples.json finding datatype
 
     <article class="commit" id="c-1835ea5018">
       <h2><a href="#c-1835ea5018">1835ea5018</a> Proposed Jira: Clean up datatype prose defects <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/1835ea50180d4126f305c5738177426df026dea0">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up datatype prose defects
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up datatype prose defects
 
 Proposed Jira Body:
 
@@ -916,7 +1416,7 @@ Evidence: r6htmlpages/todo/abstractions/datatypes.json finding datatypes-E-002, 
 
     <article class="commit" id="c-e8f8049246">
       <h2><a href="#c-e8f8049246">e8f8049246</a> Proposed Jira: Clarify required extension cardinality <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/e8f80492464810b2df5ec9e49c9201d35a91dc27">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clarify required extension cardinality
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clarify required extension cardinality
 
 Proposed Jira Body:
 
@@ -936,7 +1436,7 @@ Evidence: r6htmlpages/todo/abstractions/defining-extensions.json finding definin
 
     <article class="commit" id="c-5b9f6fbf74">
       <h2><a href="#c-5b9f6fbf74">5b9f6fbf74</a> Proposed Jira: Clean up extension context prose <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/5b9f6fbf74707874a994b02f04437642aead0b7b">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up extension context prose
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up extension context prose
 
 Proposed Jira Body:
 
@@ -958,7 +1458,7 @@ Evidence: r6htmlpages/todo/abstractions/defining-extensions.json finding definin
 
     <article class="commit" id="c-91fa3f7ecc">
       <h2><a href="#c-91fa3f7ecc">91fa3f7ecc</a> Proposed Jira: Fix Diagnostics module resource index <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/91fa3f7ecc1210dab9d3facdeabf756e7bb18aa5">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix Diagnostics module resource index
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix Diagnostics module resource index
 
 Proposed Jira Body:
 
@@ -991,7 +1491,7 @@ Evidence: r6htmlpages/todo/abstractions/diagnostics-module.json finding diagnost
 
     <article class="commit" id="c-2dc4811d5f">
       <h2><a href="#c-2dc4811d5f">2dc4811d5f</a> Proposed Jira: Remove duplicate Diagnostics related section <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/2dc4811d5f69ed459bfca71e4f13a4bade5d7c26">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Remove duplicate Diagnostics related-resources section
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Remove duplicate Diagnostics related-resources section
 
 Proposed Jira Body:
 
@@ -1019,7 +1519,7 @@ Evidence: r6htmlpages/todo/abstractions/diagnostics-module.json finding diagnost
 
     <article class="commit" id="c-8e343d558d">
       <h2><a href="#c-8e343d558d">8e343d558d</a> Proposed Jira: Fix dosage rendered instruction path <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/8e343d558d435e1b2e3e921967e0508ea7225328">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix stale rendered instruction path in dosage examples
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix stale rendered instruction path in dosage examples
 
 Proposed Jira Body:
 
@@ -1039,7 +1539,7 @@ Evidence: r6htmlpages/todo/abstractions/dosage-examples.json finding dosage-exam
 
     <article class="commit" id="c-ca9fbcf1df">
       <h2><a href="#c-ca9fbcf1df">ca9fbcf1df</a> Proposed Jira: Fix expansions package typo <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/ca9fbcf1dfe6f19e1bc748a29f3a22da57b22760">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix typo in expansions package description
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix typo in expansions package description
 
 Proposed Jira Body:
 
@@ -1060,7 +1560,7 @@ Evidence: r6htmlpages/todo/abstractions/downloads.json finding downloads-E-001, 
 
     <article class="commit" id="c-bcf06656f8">
       <h2><a href="#c-bcf06656f8">bcf06656f8</a> Proposed Jira: Update EHR-FM conformance resource names <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/bcf06656f8cc3d3babbce8b495ee61decd7d8a3f">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Update obsolete conformance resource names in EHR-FM map
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Update obsolete conformance resource names in EHR-FM map
 
 Proposed Jira Body:
 
@@ -1082,7 +1582,7 @@ Evidence: r6htmlpages/todo/abstractions/ehr-fm.json finding ehr-fm-H-001, r6html
 
     <article class="commit" id="c-b04d621fa1">
       <h2><a href="#c-b04d621fa1">b04d621fa1</a> Proposed Jira: Fix ISO 11179 principal typo <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/b04d621fa1b62ca1c5f8f584eab9a38f0e57b1a1">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix ISO 11179 &quot;principal differences&quot; typo
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix ISO 11179 &quot;principal differences&quot; typo
 
 Proposed Jira Body:
 
@@ -1102,7 +1602,7 @@ Evidence: r6htmlpages/todo/abstractions/elementdefinition-mappings.json finding 
 
     <article class="commit" id="c-c8bc83a531">
       <h2><a href="#c-c8bc83a531">c8bc83a531</a> Proposed Jira: Clean up ElementDefinition prose defects <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/c8bc83a531ab29340e97c0aa116b122258a41166">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up ElementDefinition prose defects
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up ElementDefinition prose defects
 
 Proposed Jira Body:
 
@@ -1124,7 +1624,7 @@ Evidence: r6htmlpages/todo/abstractions/elementdefinition.json finding elementde
 
     <article class="commit" id="c-831d3ef616">
       <h2><a href="#c-831d3ef616">831d3ef616</a> Proposed Jira: Fix Exchange services spacing <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/831d3ef616e379d41134f6b600b6ce48f225db74">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix spacing before Services/SOA parenthetical
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix spacing before Services/SOA parenthetical
 
 Proposed Jira Body:
 
@@ -1144,7 +1644,7 @@ Evidence: r6htmlpages/todo/abstractions/exchange-module.json finding exchange-mo
 
     <article class="commit" id="c-fb0b41e257">
       <h2><a href="#c-fb0b41e257">fb0b41e257</a> Proposed Jira: Clean up extensibility prose defects <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/fb0b41e257135a267ba0dd60fc1423315dab83b7">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up extensibility prose defects
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up extensibility prose defects
 
 Proposed Jira Body:
 
@@ -1167,7 +1667,7 @@ Evidence: r6htmlpages/todo/abstractions/extensibility.json finding extensibility
 
     <article class="commit" id="c-e167ca0422">
       <h2><a href="#c-e167ca0422">e167ca0422</a> Proposed Jira: Clean up Foundation roadmap placeholders <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/e167ca0422cf1d3777e5f428dc2e9b7bd7370cb7">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up Foundation Module roadmap typo and empty list placeholders
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up Foundation Module roadmap typo and empty list placeholders
 
 Proposed Jira Body:
 
@@ -1190,7 +1690,7 @@ Evidence: r6htmlpages/todo/abstractions/foundation-module.json finding foundatio
 
     <article class="commit" id="c-776e918900">
       <h2><a href="#c-776e918900">776e918900</a> Proposed Jira: Align Foundation subscription roadmap status <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/776e9189002ddb25e5ec0f6e71edab4150001a8f">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Align Foundation Module subscription roadmap with R6 normative status
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Align Foundation Module subscription roadmap with R6 normative status
 
 Proposed Jira Body:
 
@@ -1211,7 +1711,7 @@ Evidence: r6htmlpages/todo/abstractions/foundation-module.json finding foundatio
 
     <article class="commit" id="c-f8f0fd8553">
       <h2><a href="#c-f8f0fd8553">f8f0fd8553</a> Proposed Jira: Fix Genomics page title <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/f8f0fd8553400b7a3862888d50c5f8ee89dd5fbc">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix stale settitle on Genomics page
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix stale settitle on Genomics page
 
 Proposed Jira Body:
 
@@ -1232,7 +1732,7 @@ Evidence: r6htmlpages/todo/abstractions/genomics.json finding genomics-E-001, r6
 
     <article class="commit" id="c-8b891c2f89">
       <h2><a href="#c-8b891c2f89">8b891c2f89</a> Proposed Jira: Fix GraphQL Practitioner reference examples <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/8b891c2f89e26659bd8b292b50bac9a059bf1eb9">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix invalid Practitioner fields in GraphQL reference examples
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix invalid Practitioner fields in GraphQL reference examples
 
 Proposed Jira Body:
 
@@ -1269,7 +1769,7 @@ Evidence: r6htmlpages/todo/abstractions/graphql.json finding graphql-E-002, r6ht
 
     <article class="commit" id="c-d884338146">
       <h2><a href="#c-d884338146">d884338146</a> Proposed Jira: Fix glossary typos <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/d884338146d11f835c0ee1fbe6c9d36c783156a7">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix visible typos in imported FHIR Glossary
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix visible typos in imported FHIR Glossary
 
 Proposed Jira Body:
 
@@ -1291,7 +1791,7 @@ Evidence: r6htmlpages/todo/abstractions/help.json finding help-E-002, r6htmlpage
 
     <article class="commit" id="c-b380973cb3">
       <h2><a href="#c-b380973cb3">b380973cb3</a> Proposed Jira: Fix R4B history milestone date <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/b380973cb32a54878c802a710bed5c50491cab36">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix R4B date in history milestone table
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix R4B date in history milestone table
 
 Proposed Jira Body:
 
@@ -1311,7 +1811,7 @@ Evidence: r6htmlpages/todo/abstractions/history.json finding history-E-001, r6ht
 
     <article class="commit" id="c-ba950bfd79">
       <h2><a href="#c-ba950bfd79">ba950bfd79</a> Proposed Jira: Add R6 to HTTP fhirVersion table <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/ba950bfd795098120fcd09a74c4c14df5b94fe9c">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Add R6 to the HTTP fhirVersion MIME parameter table
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Add R6 to the HTTP fhirVersion MIME parameter table
 
 Proposed Jira Body:
 
@@ -1335,7 +1835,7 @@ Evidence: r6htmlpages/todo/abstractions/http.json finding http-H-001, r6htmlpage
 
     <article class="commit" id="c-a3de51c7b9">
       <h2><a href="#c-a3de51c7b9">a3de51c7b9</a> Proposed Jira: Clean up HTTP page rendering defects <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/a3de51c7b961990f1dbbd1f55516a4130adacbca">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix visible markup and text defects on the HTTP page
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix visible markup and text defects on the HTTP page
 
 Proposed Jira Body:
 
@@ -1357,7 +1857,7 @@ Evidence: r6htmlpages/todo/abstractions/http.json finding http-E-001, r6htmlpage
 
     <article class="commit" id="c-08489c4e34">
       <h2><a href="#c-08489c4e34">08489c4e34</a> Proposed Jira: Fix conditional interaction fallback names <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/08489c4e34355fc2d93a809d87c950b07005e5af">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix copied fallback wording for conditional delete and create
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix copied fallback wording for conditional delete and create
 
 Proposed Jira Body:
 
@@ -1380,7 +1880,7 @@ Evidence: r6htmlpages/todo/abstractions/http.json finding http-E-002, r6htmlpage
 
     <article class="commit" id="c-b4329f7450">
       <h2><a href="#c-b4329f7450">b4329f7450</a> Proposed Jira: Remove stray JSON example brace <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/b4329f74501410b95dabfd3523c0425dff45afcc">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Remove unmatched closing brace from primitive JSON example
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Remove unmatched closing brace from primitive JSON example
 
 Proposed Jira Body:
 
@@ -1408,7 +1908,7 @@ Evidence: r6htmlpages/todo/abstractions/json.json finding json-E-001, r6htmlpage
 
     <article class="commit" id="c-f045275a36">
       <h2><a href="#c-f045275a36">f045275a36</a> Proposed Jira: Clean up license page wording defects <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/f045275a36d2897215d66f8f059f02235c8a0511">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up license page wording defects
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up license page wording defects
 
 Proposed Jira Body:
 
@@ -1431,7 +1931,7 @@ Evidence: r6htmlpages/todo/abstractions/license.json finding license-E-001, r6ht
 
     <article class="commit" id="c-6e09f44a66">
       <h2><a href="#c-6e09f44a66">6e09f44a66</a> Proposed Jira: Align current-list references with removal <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/6e09f44a66f5ceb98a1515cf49ef72db4e614591">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Align current-list references with removed current-resource-list definitions
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Align current-list references with removed current-resource-list definitions
 
 Proposed Jira Body:
 
@@ -1513,7 +2013,7 @@ Evidence: r6htmlpages/todo/abstractions/lifecycle.json finding lifecycle-H-001, 
 
     <article class="commit" id="c-2ae81afb3c">
       <h2><a href="#c-2ae81afb3c">2ae81afb3c</a> Proposed Jira: Fix logical model base type links <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/2ae81afb3c04fd93282620ecc6f73c98bc1d5790">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix reversed Base and Element links on logical models page
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix reversed Base and Element links on logical models page
 
 Proposed Jira Body:
 
@@ -1534,7 +2034,7 @@ Evidence: r6htmlpages/todo/abstractions/logical.json finding logical-E-001, r6ht
 
     <article class="commit" id="c-9db54dd8ee">
       <h2><a href="#c-9db54dd8ee">9db54dd8ee</a> Proposed Jira: Clean up logical models prose defects <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/9db54dd8ee86635ca2ee530b76f1d47ce4f850d2">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up logical models page prose defects
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up logical models page prose defects
 
 Proposed Jira Body:
 
@@ -1559,7 +2059,7 @@ Evidence: r6htmlpages/todo/abstractions/logical.json finding logical-E-002, r6ht
 
     <article class="commit" id="c-d1f8111d0a">
       <h2><a href="#c-d1f8111d0a">d1f8111d0a</a> Proposed Jira: Clarify logical model instance boundary <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/d1f8111d0a0f55b1406a3a2c7efc066a9f2bd3f7">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clarify logical model instances are not regular FHIR REST resources
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clarify logical model instances are not regular FHIR REST resources
 
 Proposed Jira Body:
 
@@ -1595,7 +2095,7 @@ Evidence: r6htmlpages/todo/abstractions/logical.json finding logical-H-001, r6ht
 
     <article class="commit" id="c-afd9f04328">
       <h2><a href="#c-afd9f04328">afd9f04328</a> Proposed Jira: Document legacy map declaration compatibility <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/afd9f0432860addd479602d06315b7784f865d00">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Document legacy map declaration compatibility in Mapping Language
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Document legacy map declaration compatibility in Mapping Language
 
 Proposed Jira Body:
 
@@ -1624,7 +2124,7 @@ Evidence: r6htmlpages/todo/abstractions/mapping-language.json finding mapping-la
 
     <article class="commit" id="c-1b0ad3a39b">
       <h2><a href="#c-1b0ad3a39b">1b0ad3a39b</a> Proposed Jira: Clean up mapping language markup defects <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/1b0ad3a39b5ade7a970feb1e4ee359bb7b408932">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up Mapping Language markup and typo defects
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up Mapping Language markup and typo defects
 
 Proposed Jira Body:
 
@@ -1650,7 +2150,7 @@ Evidence: r6htmlpages/todo/abstractions/mapping-language.json finding mapping-la
 
     <article class="commit" id="c-d16f3521b4">
       <h2><a href="#c-d16f3521b4">d16f3521b4</a> Proposed Jira: Clarify tutorial inline resource example <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/d16f3521b4f1b56392490ba963253b5eb4794cb3">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clarify Mapping Tutorial Step 14 inline resource example
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clarify Mapping Tutorial Step 14 inline resource example
 
 Proposed Jira Body:
 
@@ -1687,7 +2187,7 @@ Evidence: r6htmlpages/todo/abstractions/mapping-tutorial.json finding mapping-tu
 
     <article class="commit" id="c-7cb37d209d">
       <h2><a href="#c-7cb37d209d">7cb37d209d</a> Proposed Jira: Clarify R4-to-R5 map example status <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/7cb37d209db885e581ba998d6d2d5e3f40c6afd3">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clarify Mapping Tutorial R4/R4B-to-R5 example status in R6
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clarify Mapping Tutorial R4/R4B-to-R5 example status in R6
 
 Proposed Jira Body:
 
@@ -1707,7 +2207,7 @@ Evidence: r6htmlpages/todo/abstractions/mapping-tutorial.json finding mapping-tu
 
     <article class="commit" id="c-f282916dfb">
       <h2><a href="#c-f282916dfb">f282916dfb</a> Proposed Jira: Remove dead FormularyItem incubator links <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/f282916dfb75e1b749d6734f320b763b894f5d95">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Remove dead FormularyItem phx-incubator links until a valid target exists
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Remove dead FormularyItem phx-incubator links until a valid target exists
 
 Proposed Jira Body:
 
@@ -1755,7 +2255,7 @@ Evidence: r6htmlpages/todo/abstractions/medications-module.json finding medicati
 
     <article class="commit" id="c-7d25ef4a4e">
       <h2><a href="#c-7d25ef4a4e">7d25ef4a4e</a> Proposed Jira: Clean up metadatatypes prose typos <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/7d25ef4a4e594614537f88cc63686a16381f433c">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up visible typos on the MetaDatatypes page
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up visible typos on the MetaDatatypes page
 
 Proposed Jira Body:
 
@@ -1778,7 +2278,7 @@ Evidence: r6htmlpages/todo/abstractions/metadatatypes.json finding metadatatypes
 
     <article class="commit" id="c-d1d9ba744e">
       <h2><a href="#c-d1d9ba744e">d1d9ba744e</a> Proposed Jira: Fix Foundation module startup link <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/d1d9ba744ecb6743ae471857f413c5299bb3a357">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix broken Foundation module anchor on Getting Started page
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix broken Foundation module anchor on Getting Started page
 
 Proposed Jira Body:
 
@@ -1798,7 +2298,7 @@ Evidence: r6htmlpages/todo/abstractions/modules.json finding modules-E-001, r6ht
 
     <article class="commit" id="c-acb30fc9e1">
       <h2><a href="#c-acb30fc9e1">acb30fc9e1</a> Proposed Jira: Align NDJSON newline separator wording <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/acb30fc9e1583ec3152ac9d08d3add4be7bf5bf9">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Align NDJSON newline separator wording
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Align NDJSON newline separator wording
 
 Proposed Jira Body:
 
@@ -1820,7 +2320,7 @@ Evidence: r6htmlpages/todo/abstractions/nd-json.json finding nd-json-H-002, r6ht
 
     <article class="commit" id="c-ef93324deb">
       <h2><a href="#c-ef93324deb">ef93324deb</a> Proposed Jira: Correct ValueSet expand request parameters <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/ef93324deb1e337c1b49f1707c278831fd53def6">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Correct ValueSet expand request parameters in operation request example
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Correct ValueSet expand request parameters in operation request example
 
 Proposed Jira Body:
 
@@ -1855,7 +2355,7 @@ Evidence: r6htmlpages/todo/abstractions/op-example-request.json finding op-examp
 
     <article class="commit" id="c-0e4984722d">
       <h2><a href="#c-0e4984722d">0e4984722d</a> Proposed Jira: Remove dead Linkage overview link <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/0e4984722d1e9798a1357c28b27f30757ed1716e">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Remove dead Linkage link from architects overview
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Remove dead Linkage link from architects overview
 
 Proposed Jira Body:
 
@@ -1875,7 +2375,7 @@ Evidence: r6htmlpages/todo/abstractions/overview-arch.json finding overview-arch
 
     <article class="commit" id="c-790a2ba135">
       <h2><a href="#c-790a2ba135">790a2ba135</a> Proposed Jira: Correct architects overview title metadata <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/790a2ba135899a96ddfe24eaa9f838d717f46a5a">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Correct architects overview source title metadata
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Correct architects overview source title metadata
 
 Proposed Jira Body:
 
@@ -1896,7 +2396,7 @@ Evidence: r6htmlpages/todo/abstractions/overview-arch.json finding overview-arch
 
     <article class="commit" id="c-19abdd7982">
       <h2><a href="#c-19abdd7982">19abdd7982</a> Proposed Jira: Normalize developer REST example ids <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/19abdd79827387fd53b3609f0e98ae5e9d789501">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Normalize REST example ids and base paths in developer overview
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Normalize REST example ids and base paths in developer overview
 
 Proposed Jira Body:
 
@@ -1942,7 +2442,7 @@ Evidence: r6htmlpages/todo/abstractions/overview-dev.json finding overview-dev-E
 
     <article class="commit" id="c-7062eaae3f">
       <h2><a href="#c-7062eaae3f">7062eaae3f</a> Proposed Jira: Fix developer search response media type <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/7062eaae3fd8b53faf46fe1ede6cee5108530301">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix developer overview search response media type
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix developer overview search response media type
 
 Proposed Jira Body:
 
@@ -1970,7 +2470,7 @@ Evidence: r6htmlpages/todo/abstractions/overview-dev.json finding overview-dev-E
 
     <article class="commit" id="c-d74fc0f22d">
       <h2><a href="#c-d74fc0f22d">d74fc0f22d</a> Proposed Jira: Retarget overview resource definitions link <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/d74fc0f22debf64cf86caf1552f8b19339098ced">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Retarget overview Resource Definitions link
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Retarget overview Resource Definitions link
 
 Proposed Jira Body:
 
@@ -1990,7 +2490,7 @@ Evidence: r6htmlpages/todo/abstractions/overview.json finding overview-E-001, r6
 
     <article class="commit" id="c-22abc4235a">
       <h2><a href="#c-22abc4235a">22abc4235a</a> Proposed Jira: Fix patterns cardinality typo <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/22abc4235aab60efe377f1f50edba22be9f86b88">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix interface-pattern cardinality typo
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix interface-pattern cardinality typo
 
 Proposed Jira Body:
 
@@ -2010,7 +2510,7 @@ Evidence: r6htmlpages/todo/abstractions/patterns.json finding patterns-E-001, r6
 
     <article class="commit" id="c-59eddb5d4d">
       <h2><a href="#c-59eddb5d4d">59eddb5d4d</a> Proposed Jira: Correct HDL cholesterol profile code <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/59eddb5d4d221430a386b2e5b45d1100e3920fb9">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Correct HDL cholesterol profile code
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Correct HDL cholesterol profile code
 
 Proposed Jira Body:
 
@@ -2045,7 +2545,7 @@ Evidence: r6htmlpages/todo/abstractions/profiling-examples.json finding profilin
 
     <article class="commit" id="c-034a8dd382">
       <h2><a href="#c-034a8dd382">034a8dd382</a> Proposed Jira: Correct RDF extension example <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/034a8dd3824ee4c7c457262f9e3f323273fb4c34">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Correct RDF extension example
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Correct RDF extension example
 
 Proposed Jira Body:
 
@@ -2095,7 +2595,7 @@ Evidence: r6htmlpages/todo/abstractions/rdf.json finding rdf-E-001, r6htmlpages/
 
     <article class="commit" id="c-3678ccdfb1">
       <h2><a href="#c-3678ccdfb1">3678ccdfb1</a> Proposed Jira: Normalize RDF LOINC IRI stem <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/3678ccdfb188cc0972ef9072c0b1e8153aacc10c">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Normalize RDF LOINC IRI stem
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Normalize RDF LOINC IRI stem
 
 Proposed Jira Body:
 
@@ -2118,7 +2618,7 @@ Evidence: r6htmlpages/todo/abstractions/rdf.json finding rdf-H-002, r6htmlpages/
 
     <article class="commit" id="c-7a15ceb891">
       <h2><a href="#c-7a15ceb891">7a15ceb891</a> Proposed Jira: Fix canonical references prose defects <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/7a15ceb891782cef86663c0e2387778f58558934">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix canonical references prose defects
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix canonical references prose defects
 
 Proposed Jira Body:
 
@@ -2178,7 +2678,7 @@ Evidence: r6htmlpages/todo/abstractions/references.json finding references-E-001
 
     <article class="commit" id="c-aff0d9a560">
       <h2><a href="#c-aff0d9a560">aff0d9a560</a> Proposed Jira: Clean up references prose <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/aff0d9a5605a9b731ae77e8842f32ab4b2917064">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up references prose
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up references prose
 
 Proposed Jira Body:
 
@@ -2199,7 +2699,7 @@ Evidence: r6htmlpages/todo/abstractions/references.json finding references-E-002
 
     <article class="commit" id="c-4ac0aa314b">
       <h2><a href="#c-4ac0aa314b">4ac0aa314b</a> Proposed Jira: Clean up resourceguide commented text <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/4ac0aa314ba44478a74370d374516f85dacc62e4">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up resourceguide commented text
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up resourceguide commented text
 
 Proposed Jira Body:
 
@@ -2222,7 +2722,17 @@ Evidence: r6htmlpages/todo/abstractions/resourceguide.json finding resourceguide
 
     <article class="commit" id="c-87ff1e681b">
       <h2><a href="#c-87ff1e681b">87ff1e681b</a> Proposed Jira: Fix safety checklist anchors and typos <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/87ff1e681bb48b8583589d73913758f505c62e8f">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix safety checklist anchors and narrative text\n\nProposed Jira Body:\n\nThe safety checklist has several reader-facing and formal-reference defects in the current R6 source. Some section and item anchors are duplicated or point at the wrong checklist code, including the Date / Timezone and Deletion sections, the SUBSETTED item, narrative checklist items, check-validation, decimal, and several decision-support items. These defects make local links and formal checklist references misleading.\n\nThe narrative checklist text also contains typographical errors introduced with the <a href="https://jira.hl7.org/browse/FHIR-34041">FHIR-34041</a> narrative safety additions: &#x27;safe failback&#x27;, &#x27;do not recognized&#x27;, an extra closing parenthesis, and a stale &#x27;With regard to <a href="https://github.com/HL7/fhir/issues/38">#38</a>&#x27; reference even though the relevant current item is the showing-narratives checklist item.\n\nUpdate anchors so they match the intended section or checklist item codes, replace the stale numeric narrative reference with a link to the current checklist item, and correct the visible typos. This is an editorial/navigation fix only; it does not change checklist scope.\n\nEvidence: r6htmlpages/todo/abstractions/safety.json finding safety-E-001, <a href="https://jira.hl7.org/browse/FHIR-34041">FHIR-34041</a> narrative safety resolution, <a href="https://jira.hl7.org/browse/FHIR-22649">FHIR-22649</a> decimal safety item, <a href="https://jira.hl7.org/browse/FHIR-24867">FHIR-24867</a> decision-support safety item, and current source/safety.html anchor/title mismatches.</pre></details>
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix safety checklist anchors and narrative text
+
+Proposed Jira Body:
+
+The safety checklist has several reader-facing and formal-reference defects in the current R6 source. Some section and item anchors are duplicated or point at the wrong checklist code, including the Date / Timezone and Deletion sections, the SUBSETTED item, narrative checklist items, check-validation, decimal, and several decision-support items. These defects make local links and formal checklist references misleading.
+
+The narrative checklist text also contains typographical errors introduced with the <a href="https://jira.hl7.org/browse/FHIR-34041">FHIR-34041</a> narrative safety additions: &#x27;safe failback&#x27;, &#x27;do not recognized&#x27;, an extra closing parenthesis, and a stale &#x27;With regard to <a href="https://github.com/HL7/fhir/issues/38">#38</a>&#x27; reference even though the relevant current item is the showing-narratives checklist item.
+
+Update anchors so they match the intended section or checklist item codes, replace the stale numeric narrative reference with a link to the current checklist item, and correct the visible typos. This is an editorial/navigation fix only; it does not change checklist scope.
+
+Evidence: r6htmlpages/todo/abstractions/safety.json finding safety-E-001, <a href="https://jira.hl7.org/browse/FHIR-34041">FHIR-34041</a> narrative safety resolution, <a href="https://jira.hl7.org/browse/FHIR-22649">FHIR-22649</a> decimal safety item, <a href="https://jira.hl7.org/browse/FHIR-24867">FHIR-24867</a> decision-support safety item, and current source/safety.html anchor/title mismatches.</pre></details>
       
             <section class="file">
               <h3>source/safety.html <a class="pagelink" href="https://build.fhir.org/safety.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">3 text region(s), 12 attribute change(s)</span></h3>
@@ -2249,7 +2759,15 @@ Evidence: r6htmlpages/todo/abstractions/resourceguide.json finding resourceguide
 
     <article class="commit" id="c-84d15312bd">
       <h2><a href="#c-84d15312bd">84d15312bd</a> Proposed Jira: Fix search page internal links <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/84d15312bd07b9c2770756d8be66f30f55aaf807">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix broken internal links on the Search page\n\nProposed Jira Body:\n\nSeveral internal links in the current R6 Search page target anchors that do not exist in source-derived output. The contents link for Paging and Other Resources points to #paging while the section anchor is #Paging. A later cross-reference points to #types while the Searching Multiple Resource Types section uses #type. The _summary value table links to #summary-true, #summary-text, #summary-data, #summary-count, and #summary-false without defining corresponding anchors.\n\nAlign the paging and multi-type links with their section anchors and add anchors for the _summary value rows so local navigation works consistently. This is a reader-facing navigation fix only.\n\nEvidence: r6htmlpages/todo/abstractions/search.json finding search-E-001 and current source/search.html anchors and hrefs.</pre></details>
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix broken internal links on the Search page
+
+Proposed Jira Body:
+
+Several internal links in the current R6 Search page target anchors that do not exist in source-derived output. The contents link for Paging and Other Resources points to #paging while the section anchor is #Paging. A later cross-reference points to #types while the Searching Multiple Resource Types section uses #type. The _summary value table links to #summary-true, #summary-text, #summary-data, #summary-count, and #summary-false without defining corresponding anchors.
+
+Align the paging and multi-type links with their section anchors and add anchors for the _summary value rows so local navigation works consistently. This is a reader-facing navigation fix only.
+
+Evidence: r6htmlpages/todo/abstractions/search.json finding search-E-001 and current source/search.html anchors and hrefs.</pre></details>
       
             <section class="file">
               <h3>source/search.html <a class="pagelink" href="https://build.fhir.org/search.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">17 attribute change(s)</span></h3>
@@ -2277,7 +2795,15 @@ Evidence: r6htmlpages/todo/abstractions/resourceguide.json finding resourceguide
 
     <article class="commit" id="c-8fc2bd7931">
       <h2><a href="#c-8fc2bd7931">8fc2bd7931</a> Proposed Jira: Clarify _filter related examples <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/8fc2bd7931866ea8805cca90d3a4c495e010c047">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clarify non-standard related examples on the _filter page\n\nProposed Jira Body:\n\n<a href="https://jira.hl7.org/browse/FHIR-38031">FHIR-38031</a> removed the superseded Additional Parameters section from the _filter page. That section previously defined examples such as Observation related/type/target parameters. The current page still contains two examples using Observation: related[...] and one says the parameter is defined for this mechanism &#x27;see below&#x27;, but there is no longer a later definition and related is not a standard R6 Observation search parameter.\n\nKeep the examples as demonstrations of the nested filter syntax, but remove the stale cross-reference and state that they assume a server-defined search parameter named related. Also correct the visible Observation/v typo to Observation/4 to match the example target.\n\nEvidence: r6htmlpages/todo/abstractions/search_filter.json finding search_filter-H-001, <a href="https://jira.hl7.org/browse/FHIR-38031">FHIR-38031</a> snapshot, FHIR Infrastructure Minutes CC 2022-08-29 Confluence page 108307268, and current source/search_filter.html examples.</pre></details>
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clarify non-standard related examples on the _filter page
+
+Proposed Jira Body:
+
+<a href="https://jira.hl7.org/browse/FHIR-38031">FHIR-38031</a> removed the superseded Additional Parameters section from the _filter page. That section previously defined examples such as Observation related/type/target parameters. The current page still contains two examples using Observation: related[...] and one says the parameter is defined for this mechanism &#x27;see below&#x27;, but there is no longer a later definition and related is not a standard R6 Observation search parameter.
+
+Keep the examples as demonstrations of the nested filter syntax, but remove the stale cross-reference and state that they assume a server-defined search parameter named related. Also correct the visible Observation/v typo to Observation/4 to match the example target.
+
+Evidence: r6htmlpages/todo/abstractions/search_filter.json finding search_filter-H-001, <a href="https://jira.hl7.org/browse/FHIR-38031">FHIR-38031</a> snapshot, FHIR Infrastructure Minutes CC 2022-08-29 Confluence page 108307268, and current source/search_filter.html examples.</pre></details>
       
             <section class="file">
               <h3>source/search_filter.html <a class="pagelink" href="https://build.fhir.org/search_filter.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
@@ -2290,7 +2816,15 @@ Evidence: r6htmlpages/todo/abstractions/resourceguide.json finding resourceguide
 
     <article class="commit" id="c-bf3311351d">
       <h2><a href="#c-bf3311351d">bf3311351d</a> Proposed Jira: Fix _filter grammar production case <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/bf3311351d264d525e682d3dc518e03e84e24831">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix DateChar/dateChar mismatch in _filter grammar\n\nProposed Jira Body:\n\nThe formal grammar on the _filter page references numberOrDate = DIGIT (DateChar)*, but the production defined immediately below is dateChar with a lowercase d. The mismatch is visually confusing on a Normative page and can be interpreted as an undefined production by grammar tooling that treats rule names as case-sensitive.\n\nChange the reference to dateChar so it matches the defined production.\n\nEvidence: r6htmlpages/todo/abstractions/search_filter.json finding search_filter-H-002 and current source/search_filter.html grammar.</pre></details>
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix DateChar/dateChar mismatch in _filter grammar
+
+Proposed Jira Body:
+
+The formal grammar on the _filter page references numberOrDate = DIGIT (DateChar)*, but the production defined immediately below is dateChar with a lowercase d. The mismatch is visually confusing on a Normative page and can be interpreted as an undefined production by grammar tooling that treats rule names as case-sensitive.
+
+Change the reference to dateChar so it matches the defined production.
+
+Evidence: r6htmlpages/todo/abstractions/search_filter.json finding search_filter-H-002 and current source/search_filter.html grammar.</pre></details>
       
             <section class="file">
               <h3>source/search_filter.html <a class="pagelink" href="https://build.fhir.org/search_filter.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
@@ -2309,7 +2843,15 @@ Evidence: r6htmlpages/todo/abstractions/resourceguide.json finding resourceguide
 
     <article class="commit" id="c-2bea88f1a9">
       <h2><a href="#c-2bea88f1a9">2bea88f1a9</a> Proposed Jira: Complete _filter operator matrix <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/2bea88f1a9ea51d6d8d16c473916668c8b4d6cfe">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Add missing ap and ni rows to _filter operator matrix\n\nProposed Jira Body:\n\nThe _filter operators summary table lists ap (approximately equal) and ni (not in value set), but the type-by-parameter matrix omits both operators. On a Normative page, this leaves implementers without the matrix-level guidance given for the other operators.\n\nAdd an ap row for number, date, and quantity comparisons using the server&#x27;s definition of approximately, and add an ni row for token value-set exclusion.\n\nEvidence: r6htmlpages/todo/abstractions/search_filter.json finding search_filter-H-003, current source/search_filter.html operator summary and type-by-parameter matrix, and related Search Prefixes/value-set operator guidance in source/search.html.</pre></details>
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Add missing ap and ni rows to _filter operator matrix
+
+Proposed Jira Body:
+
+The _filter operators summary table lists ap (approximately equal) and ni (not in value set), but the type-by-parameter matrix omits both operators. On a Normative page, this leaves implementers without the matrix-level guidance given for the other operators.
+
+Add an ap row for number, date, and quantity comparisons using the server&#x27;s definition of approximately, and add an ni row for token value-set exclusion.
+
+Evidence: r6htmlpages/todo/abstractions/search_filter.json finding search_filter-H-003, current source/search_filter.html operator summary and type-by-parameter matrix, and related Search Prefixes/value-set operator guidance in source/search.html.</pre></details>
       
             <section class="file">
               <h3>source/search_filter.html <a class="pagelink" href="https://build.fhir.org/search_filter.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s)</span></h3>
@@ -2322,7 +2864,15 @@ Evidence: r6htmlpages/todo/abstractions/resourceguide.json finding resourceguide
 
     <article class="commit" id="c-3ba2205b71">
       <h2><a href="#c-3ba2205b71">3ba2205b71</a> Proposed Jira: Normalize _filter co operator casing <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/3ba2205b71983a6007d0f868f66692086d8c171e">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Normalize co operator casing in _filter matrix\n\nProposed Jira Body:\n\nThe _filter operators summary table uses the lowercase operator code co, but the type-by-parameter matrix spells the same operator as Co. Operator codes elsewhere on the page are lowercase.\n\nChange Co to co in the matrix so readers can scan and compare the tables consistently.\n\nEvidence: r6htmlpages/todo/abstractions/search_filter.json finding search_filter-E-001 and current source/search_filter.html operator tables.</pre></details>
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Normalize co operator casing in _filter matrix
+
+Proposed Jira Body:
+
+The _filter operators summary table uses the lowercase operator code co, but the type-by-parameter matrix spells the same operator as Co. Operator codes elsewhere on the page are lowercase.
+
+Change Co to co in the matrix so readers can scan and compare the tables consistently.
+
+Evidence: r6htmlpages/todo/abstractions/search_filter.json finding search_filter-E-001 and current source/search_filter.html operator tables.</pre></details>
       
             <section class="file">
               <h3>source/search_filter.html <a class="pagelink" href="https://build.fhir.org/search_filter.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
@@ -2334,7 +2884,15 @@ Evidence: r6htmlpages/todo/abstractions/resourceguide.json finding resourceguide
 
     <article class="commit" id="c-46fafdbcc7">
       <h2><a href="#c-46fafdbcc7">46fafdbcc7</a> Proposed Jira: Label Permission as additional resource <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/46fafdbcc7fa67d1f8fb46408003cfe2284cd88b">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Label Permission as an Additional Resource in the Security module\n\nProposed Jira Body:\n\nAfter Permission was moved out of the core source tree and linked to the data-access-policies IG, the Security and Privacy module still listed Permission in the Resources column without indicating that it is now an Additional Resource. The developmental roadmap also continued to say future releases would develop a Permission resource, which can read as though Permission is still an undeveloped core resource rather than an externally hosted Additional Resource.\n\nLabel the Permission link in the module index as an Additional Resource and update the roadmap to say Permission will continue to be developed as an Additional Resource, while preserving the existing link to the data-access-policies IG.\n\nEvidence: r6htmlpages/todo/abstractions/secpriv-module.json finding secpriv-module-H-001, source commit 0e2a8a7f839d5e1a43787523daccf07d958362f3, Zulip #fmg topic &#x27;Assessment of Resources for removal from R6&#x27;, and Zulip #Security and Privacy topic &#x27;Permission as additional resource&#x27;.</pre></details>
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Label Permission as an Additional Resource in the Security module
+
+Proposed Jira Body:
+
+After Permission was moved out of the core source tree and linked to the data-access-policies IG, the Security and Privacy module still listed Permission in the Resources column without indicating that it is now an Additional Resource. The developmental roadmap also continued to say future releases would develop a Permission resource, which can read as though Permission is still an undeveloped core resource rather than an externally hosted Additional Resource.
+
+Label the Permission link in the module index as an Additional Resource and update the roadmap to say Permission will continue to be developed as an Additional Resource, while preserving the existing link to the data-access-policies IG.
+
+Evidence: r6htmlpages/todo/abstractions/secpriv-module.json finding secpriv-module-H-001, source commit 0e2a8a7f839d5e1a43787523daccf07d958362f3, Zulip #fmg topic &#x27;Assessment of Resources for removal from R6&#x27;, and Zulip #Security and Privacy topic &#x27;Permission as additional resource&#x27;.</pre></details>
       
             <section class="file">
               <h3>source/secpriv-module.html <a class="pagelink" href="https://build.fhir.org/secpriv-module.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">3 text region(s), 2 attribute change(s)</span></h3>
@@ -2350,7 +2908,15 @@ Evidence: r6htmlpages/todo/abstractions/resourceguide.json finding resourceguide
 
     <article class="commit" id="c-0e22dd0544">
       <h2><a href="#c-0e22dd0544">0e22dd0544</a> Proposed Jira: Fix _revinclude typo in security module <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/0e22dd05442e55e029ea442b8e2975b0ae15eee5">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix _revinclude typo in Security module query-parameter guidance\n\nProposed Jira Body:\n\nThe Security and Privacy module query-parameter consideration example refers to using _include or _revinc to reach resources beyond those authorized. The FHIR search parameter name is _revinclude, and the same page spells it correctly in nearby AuditEvent/Provenance guidance.\n\nChange _revinc to _revinclude so readers are not shown a non-existent search parameter name in authorization guidance.\n\nEvidence: r6htmlpages/todo/abstractions/secpriv-module.json finding secpriv-module-E-001 and current source/secpriv-module.html.</pre></details>
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix _revinclude typo in Security module query-parameter guidance
+
+Proposed Jira Body:
+
+The Security and Privacy module query-parameter consideration example refers to using _include or _revinc to reach resources beyond those authorized. The FHIR search parameter name is _revinclude, and the same page spells it correctly in nearby AuditEvent/Provenance guidance.
+
+Change _revinc to _revinclude so readers are not shown a non-existent search parameter name in authorization guidance.
+
+Evidence: r6htmlpages/todo/abstractions/secpriv-module.json finding secpriv-module-E-001 and current source/secpriv-module.html.</pre></details>
       
             <section class="file">
               <h3>source/secpriv-module.html <a class="pagelink" href="https://build.fhir.org/secpriv-module.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
@@ -2362,7 +2928,15 @@ Evidence: r6htmlpages/todo/abstractions/resourceguide.json finding resourceguide
 
     <article class="commit" id="c-38e0dcad1a">
       <h2><a href="#c-38e0dcad1a">38e0dcad1a</a> Proposed Jira: Clarify NOREUSE handling caveat <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/38e0dcad1aee1106c6943db84a9ba8990d47d41d">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clarify NOREUSE handling caveat on security-labels page\n\nProposed Jira Body:\n\nThe Security Labels page currently says an application receiving a resource labeled NOREUSE &#x27;might only use it for the immediate purpose of use.&#x27; This wording appears to have come from a modal-word cleanup of the older &#x27;may only use it&#x27; sentence, but it now reads as uncertainty rather than a restriction.\n\nReword the sentence to say the application is permitted to use the resource only for the immediate purpose of use, preserving the intended NOREUSE handling caveat without RFC modal ambiguity.\n\nEvidence: r6htmlpages/todo/abstractions/security-labels.json finding security-labels-H-002, R4 security-labels wording, current source/security-labels.html NOREUSE row, and commit 87b00c9c0de977f8559e0f99694e8664e03a06cd.</pre></details>
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clarify NOREUSE handling caveat on security-labels page
+
+Proposed Jira Body:
+
+The Security Labels page currently says an application receiving a resource labeled NOREUSE &#x27;might only use it for the immediate purpose of use.&#x27; This wording appears to have come from a modal-word cleanup of the older &#x27;may only use it&#x27; sentence, but it now reads as uncertainty rather than a restriction.
+
+Reword the sentence to say the application is permitted to use the resource only for the immediate purpose of use, preserving the intended NOREUSE handling caveat without RFC modal ambiguity.
+
+Evidence: r6htmlpages/todo/abstractions/security-labels.json finding security-labels-H-002, R4 security-labels wording, current source/security-labels.html NOREUSE row, and commit 87b00c9c0de977f8559e0f99694e8664e03a06cd.</pre></details>
       
             <section class="file">
               <h3>source/security-labels.html <a class="pagelink" href="https://build.fhir.org/security-labels.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
@@ -2374,7 +2948,7 @@ Evidence: r6htmlpages/todo/abstractions/resourceguide.json finding resourceguide
 
     <article class="commit" id="c-b2cec732ec">
       <h2><a href="#c-b2cec732ec">b2cec732ec</a> Proposed Jira: Fix Cascaded Authorization report links <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/b2cec732ecc10a56934dd756b3fb4a4922d2b106">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix Cascaded Authorization report links on the security page
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix Cascaded Authorization report links on the security page
 
 Proposed Jira Body:
 
@@ -2395,7 +2969,7 @@ Evidence: r6htmlpages/todo/abstractions/security.json finding security-E-002, r6
 
     <article class="commit" id="c-36e446460d">
       <h2><a href="#c-36e446460d">36e446460d</a> Proposed Jira: Reframe services MAY as informative prose <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/36e446460d97d01602635e46b0e45bb8b195a0af">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Reframe remaining conformance keyword on the Informative services page
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Reframe remaining conformance keyword on the Informative services page
 
 Proposed Jira Body:
 
@@ -2415,7 +2989,7 @@ Evidence: r6htmlpages/todo/abstractions/services.json finding services-H-001, r6
 
     <article class="commit" id="c-9ef234544f">
       <h2><a href="#c-9ef234544f">9ef234544f</a> Proposed Jira: Fix services page wording defects <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/9ef234544f5e1b85c4ffae59aca9b8eec5939d57">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix wording defects on the services page
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix wording defects on the services page
 
 Proposed Jira Body:
 
@@ -2437,7 +3011,7 @@ Evidence: r6htmlpages/todo/abstractions/services.json finding services-E-001, r6
 
     <article class="commit" id="c-b763383b6b">
       <h2><a href="#c-b763383b6b">b763383b6b</a> Proposed Jira: Correct Bundle.meta signature canonicalization reference <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/b763383b6bec17f597f63e2c4a378bd7feacadd5">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Correct Bundle.meta reference in document signature canonicalization
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Correct Bundle.meta reference in document signature canonicalization
 
 Proposed Jira Body:
 
@@ -2457,7 +3031,7 @@ Evidence: r6htmlpages/todo/abstractions/signatures.json finding signatures-H-002
 
     <article class="commit" id="c-b5e8ad43c8">
       <h2><a href="#c-b5e8ad43c8">b5e8ad43c8</a> Proposed Jira: Fix XML Digital Signature sigFormat <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/b5e8ad43c8eec13772e85b9576d1a5a1fd7d75b7">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Align XML Digital Signature sigFormat MIME type
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Align XML Digital Signature sigFormat MIME type
 
 Proposed Jira Body:
 
@@ -2477,7 +3051,7 @@ Evidence: r6htmlpages/todo/abstractions/signatures.json finding signatures-H-004
 
     <article class="commit" id="c-a6c92f4808">
       <h2><a href="#c-a6c92f4808">a6c92f4808</a> Proposed Jira: Fix signatures page editorial defects <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/a6c92f4808692ef0f7f892d9b9e8c5e349687c5d">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix editorial defects on the signatures page
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix editorial defects on the signatures page
 
 Proposed Jira Body:
 
@@ -2504,7 +3078,7 @@ Evidence: r6htmlpages/todo/actions/signatures.md overlooked/newly noticed defect
 
     <article class="commit" id="c-157a941f74">
       <h2><a href="#c-157a941f74">157a941f74</a> Proposed Jira: Refresh SNOMED CT usage guidance links <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/157a941f744083c1ffc3bd3adf3e2ea588d5ae92">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Add current THO SNOMED CT guidance link
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Add current THO SNOMED CT guidance link
 
 Proposed Jira Body:
 
@@ -2530,7 +3104,7 @@ Evidence: r6htmlpages/todo/abstractions/snomedct-usage.json finding snomedct-usa
 
     <article class="commit" id="c-80e807daf4">
       <h2><a href="#c-80e807daf4">80e807daf4</a> Proposed Jira: Disambiguate storage Technology Choices anchor <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/80e807daf4f53b87398324ba23cc763f9ad944e4">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Disambiguate duplicate storage page choice anchors
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Disambiguate duplicate storage page choice anchors
 
 Proposed Jira Body:
 
@@ -2550,7 +3124,7 @@ Evidence: r6htmlpages/todo/abstractions/storage.json finding storage-E-001, r6ht
 
     <article class="commit" id="c-9cf298aca4">
       <h2><a href="#c-9cf298aca4">9cf298aca4</a> Proposed Jira: Fix storage page title <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/9cf298aca4a76ada4b11867e0d03b09c63b64dc2">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix storage page title macro
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix storage page title macro
 
 Proposed Jira Body:
 
@@ -2571,7 +3145,7 @@ Evidence: r6htmlpages/todo/abstractions/storage.json finding storage-E-002, r6ht
 
     <article class="commit" id="c-33d1208d98">
       <h2><a href="#c-33d1208d98">33d1208d98</a> Proposed Jira: Remove summary page placeholder link <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/33d1208d98c3142483c39fb65ac6482476093e48">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Remove placeholder list link from summary page
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Remove placeholder list link from summary page
 
 Proposed Jira Body:
 
@@ -2591,7 +3165,7 @@ Evidence: r6htmlpages/todo/abstractions/summary.json finding summary-E-001, r6ht
 
     <article class="commit" id="c-3289b96eed">
       <h2><a href="#c-3289b96eed">3289b96eed</a> Proposed Jira: Remove stale Code Systems tab scaffolding <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/3289b96eedd766edd8dc3f1eb6bb8a48faa75450">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Remove stale Code Systems tab scaffolding
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Remove stale Code Systems tab scaffolding
 
 Proposed Jira Body:
 
@@ -2614,7 +3188,7 @@ Evidence: r6htmlpages/todo/abstractions/terminologies-systems.json finding termi
 
     <article class="commit" id="c-9cc049fbd5">
       <h2><a href="#c-9cc049fbd5">9cc049fbd5</a> Proposed Jira: Clean up terminology binding prose defects <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/9cc049fbd5181e08bf490c907cee19d07963b380">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up terminology binding prose defects
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Clean up terminology binding prose defects
 
 Proposed Jira Body:
 
@@ -2650,7 +3224,7 @@ Evidence: r6htmlpages/todo/abstractions/terminologies.json finding terminologies
 
     <article class="commit" id="c-5dde73d36b">
       <h2><a href="#c-5dde73d36b">5dde73d36b</a> Proposed Jira: Link terminology incubator operations <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/5dde73d36bae3221bc0de7438dec2b865cf27527">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Link terminology incubator operations from core module page
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Link terminology incubator operations from core module page
 
 Proposed Jira Body:
 
@@ -2679,7 +3253,7 @@ Evidence: r6htmlpages/todo/abstractions/terminology-module.json finding terminol
 
     <article class="commit" id="c-53962ac261">
       <h2><a href="#c-53962ac261">53962ac261</a> Proposed Jira: Fix terminology service examples <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/53962ac2619db2099eb8d5d24548d584ea716920">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix invalid terminology service JSON and request examples
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix invalid terminology service JSON and request examples
 
 Proposed Jira Body:
 
@@ -2888,7 +3462,7 @@ Evidence: r6htmlpages/todo/abstractions/terminology-service.json finding termino
 
     <article class="commit" id="c-faa3a68c86">
       <h2><a href="#c-faa3a68c86">faa3a68c86</a> Proposed Jira: Make updates page normative <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/faa3a68c8668f9646de72246b5404cd9448100d1">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Make updates page normative
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Make updates page normative
 
 Proposed Jira Body:
 
@@ -2911,7 +3485,7 @@ Evidence: r6htmlpages/todo/abstractions/updates.json finding updates-H-001, r6ht
 
     <article class="commit" id="c-49c6ffe6fe">
       <h2><a href="#c-49c6ffe6fe">49c6ffe6fe</a> Proposed Jira: Add R6 to version-specific profile table <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/49c6ffe6fe1bd5ca05d0d9daf52117769fbc0945">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Add R6 to the version-specific profile table
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Add R6 to the version-specific profile table
 
 Proposed Jira Body:
 
@@ -2935,7 +3509,7 @@ Evidence: r6htmlpages/todo/abstractions/versioning.json finding versioning-H-001
 
     <article class="commit" id="c-3540b6da5a">
       <h2><a href="#c-3540b6da5a">3540b6da5a</a> Proposed Jira: Fix workflow Option G example wording <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/3540b6da5a04c4420eb9a2e1d5995a20a7cfaa08">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix grammar in Workflow Option G prescription example
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix grammar in Workflow Option G prescription example
 
 Proposed Jira Body:
 
@@ -2955,7 +3529,7 @@ Evidence: r6htmlpages/todo/abstractions/workflow-examples.json finding workflow-
 
     <article class="commit" id="c-f129ed388f">
       <h2><a href="#c-f129ed388f">f129ed388f</a> Proposed Jira: Fix workflow roadmap typo <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/f129ed388fb7d2b03f323842abc2b93b0f4f4b2b">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix typo in Workflow roadmap interoperability sentence
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix typo in Workflow roadmap interoperability sentence
 
 Proposed Jira Body:
 
@@ -2975,7 +3549,7 @@ Evidence: r6htmlpages/todo/abstractions/workflow-module.json finding workflow-mo
 
     <article class="commit" id="c-4c39d37aaf">
       <h2><a href="#c-4c39d37aaf">4c39d37aaf</a> Proposed Jira: Remove dead ClinicalAssessment workflow link <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/4c39d37aafec24ee1905b1d01a55627b79878bae">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Remove dead ClinicalAssessment link from Workflow resource list
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Remove dead ClinicalAssessment link from Workflow resource list
 
 Proposed Jira Body:
 
@@ -2995,7 +3569,7 @@ Evidence: r6htmlpages/todo/abstractions/workflow.json finding workflow-E-001, r6
 
     <article class="commit" id="c-34991fae77">
       <h2><a href="#c-34991fae77">34991fae77</a> Proposed Jira: Fix workflow resource table class <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/34991fae770d2da016be71787e47d7196ee4e559">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix Workflow resources table class attribute
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix Workflow resources table class attribute
 
 Proposed Jira Body:
 
@@ -3016,7 +3590,7 @@ Evidence: r6htmlpages/todo/abstractions/workflow.json finding workflow-E-002, r6
 
     <article class="commit" id="c-5935d52617">
       <h2><a href="#c-5935d52617">5935d52617</a> Proposed Jira: Fix additional-resource XML example <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/5935d52617ff4ab373c8160d2496b21d42325906">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix malformed ViewDefinition XML example
+      <details open><summary>Commit message body</summary><pre>Proposed Jira Subject: Fix malformed ViewDefinition XML example
 
 Proposed Jira Body:
 

@@ -12,6 +12,12 @@ nav { position:sticky; top:16px; align-self:start; background:white; border:1px 
 nav ul { list-style:none; padding:0; margin:0; }
 nav li { margin:0 0 10px; font-size:13px; }
 nav a { color:#174ea6; text-decoration:none; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.nav-group { border:1px solid #e0e4ea; border-radius:7px; margin:0 0 12px; padding:10px; background:#fbfcfe; }
+.nav-group h3 { margin:0; font-size:13px; line-height:1.25; }
+.nav-group h3 a { font-family:system-ui, -apple-system, Segoe UI, sans-serif; }
+.nav-group h3 span { float:right; color:#5f6368; font-weight:600; }
+.nav-path { margin:3px 0 8px; color:#6b7280; font-size:11px; overflow-wrap:anywhere; }
+.nav-group li:last-child { margin-bottom:0; }
 .commit { background:white; border:1px solid #d7dbe2; border-radius:9px; margin:0 0 24px; overflow:hidden; }
 .commit > h2 { margin:0; padding:14px 18px; background:#fff; border-bottom:1px solid #e8eaed; font-size:18px; }
 .commit h2 a { color:#174ea6; text-decoration:none; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
@@ -59,41 +65,223 @@ pre { white-space:pre-wrap; margin:0; font-family: ui-monospace, SFMono-Regular,
 <body>
 <header><h1>FHIR Pages Review: Existing Jira Issues Not Yet Applied</h1><p>Commit-first synthetic semantic diffs. No rendered-output attribution required.</p></header>
 <main>
-<nav><h2>Commits</h2><ul><li><a href="#c-3ffc47ef86">3ffc47ef86</a> FHIR-53852: Fix THO link in ballot intro</li>
-<li><a href="#c-11a8e1531a">11a8e1531a</a> FHIR-55087: Spell out comparison-cda contraction</li>
-<li><a href="#c-800a558940">800a558940</a> FHIR-55090: Remove comparison-v2 incomplete markers</li>
-<li><a href="#c-0e9b08b28a">0e9b08b28a</a> FHIR-55089: Spell out comparison-v2 contraction</li>
-<li><a href="#c-201888bdf4">201888bdf4</a> FHIR-55681: Fix RatioRange mapping heading</li>
-<li><a href="#c-6cce1c5b4b">6cce1c5b4b</a> FHIR-54523: Finish dosage example corrections</li>
-<li><a href="#c-f5b3d99172">f5b3d99172</a> FHIR-51540: Update stale dosage instruction wording</li>
-<li><a href="#c-afcf5c93cc">afcf5c93cc</a> FHIR-54557: Clarify DosageSafety levels</li>
-<li><a href="#c-5b2235f61f">5b2235f61f</a> FHIR-53791: Fix FHIRPath Patch grammar</li>
-<li><a href="#c-f61797e06c">f61797e06c</a> FHIR-50460: Define NE flag in formats legend</li>
-<li><a href="#c-a22c41dfea">a22c41dfea</a> FHIR-55108: Clean up integrated example spelling</li>
-<li><a href="#c-e633c0d706">e633c0d706</a> FHIR-44925: Add FHIR trademark examples</li>
-<li><a href="#c-ffeb0dd846">ffeb0dd846</a> FHIR-53725: Remove broken Linkage link from managing</li>
-<li><a href="#c-0c1a665ae4">0c1a665ae4</a> FHIR-51822: Fix RelatedArtifact heading levels</li>
-<li><a href="#c-d88f884254">d88f884254</a> FHIR-55115: Refresh operation request body-site example</li>
-<li><a href="#c-22813d20c8">22813d20c8</a> FHIR-56007: Clarify zero-output operation responses</li>
-<li><a href="#c-787beb648c">787beb648c</a> FHIR-45277: Fix operations output typo</li>
-<li><a href="#c-b2c0e36b2b">b2c0e36b2b</a> FHIR-55117: Fix architects overview spelling</li>
-<li><a href="#c-b362a511f4">b362a511f4</a> FHIR-55118: Spell out clinical overview contractions</li>
-<li><a href="#c-ed87785b87">ed87785b87</a> FHIR-55125: Spell out pushpull contraction</li>
-<li><a href="#c-ffb4d4fa6f">ffb4d4fa6f</a> FHIR-53909: Clarify alternate-reference search indexing</li>
-<li><a href="#c-de206f35a9">de206f35a9</a> FHIR-54820: Fix Testing Resources link</li>
-<li><a href="#c-5631b3db51">5631b3db51</a> FHIR-53381: Weaken deny-audit recording requirement</li>
-<li><a href="#c-d9792da84f">d9792da84f</a> FHIR-53178: Clarify RDF resolved-link mechanisms</li>
-<li><a href="#c-8bfe67e97e">8bfe67e97e</a> FHIR-53839: Fix FHIR code systems typo</li>
-<li><a href="#c-ef091a61a8">ef091a61a8</a> FHIR-53785: Update terminology module page text</li>
-<li><a href="#c-cc1471c328">cc1471c328</a> FHIR-44051: Update use case release note to R6</li>
-<li><a href="#c-59dc432b20">59dc432b20</a> FHIR-47208/FHIR-47216: Add R6 to defining-version table</li>
-<li><a href="#c-a183f8b894">a183f8b894</a> FHIR-55135: Fix ad-hoc workflow editorial defects</li>
-<li><a href="#c-1e65c8f868">1e65c8f868</a> FHIR-45287: Remove empty workflow Option H example</li>
-<li><a href="#c-da95959364">da95959364</a> FHIR-45287: Clarify workflow examples tab links</li></ul></nav>
+<nav><h2>Commits by Spec Page</h2>
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/ballot-intro.html">Ballot Intro</a> <span>1</span></h3>
+              <div class="nav-path">source/ballot-intro.html</div>
+              <ul><li><a href="#c-3ffc47ef86">3ffc47ef86</a> <a href="https://jira.hl7.org/browse/FHIR-53852">FHIR-53852</a>: Fix THO link in ballot intro</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/comparison-cda.html">Comparison CDA</a> <span>1</span></h3>
+              <div class="nav-path">source/comparison-cda.html</div>
+              <ul><li><a href="#c-11a8e1531a">11a8e1531a</a> <a href="https://jira.hl7.org/browse/FHIR-55087">FHIR-55087</a>: Spell out comparison-cda contraction</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/comparison-v2.html">Comparison V2</a> <span>2</span></h3>
+              <div class="nav-path">source/comparison-v2.html</div>
+              <ul><li><a href="#c-800a558940">800a558940</a> <a href="https://jira.hl7.org/browse/FHIR-55090">FHIR-55090</a>: Remove comparison-v2 incomplete markers</li>
+<li><a href="#c-0e9b08b28a">0e9b08b28a</a> <a href="https://jira.hl7.org/browse/FHIR-55089">FHIR-55089</a>: Spell out comparison-v2 contraction</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/datatypes-mappings.html">Data Types Mappings</a> <span>1</span></h3>
+              <div class="nav-path">source/datatypes-mappings.html</div>
+              <ul><li><a href="#c-201888bdf4">201888bdf4</a> <a href="https://jira.hl7.org/browse/FHIR-55681">FHIR-55681</a>: Fix RatioRange mapping heading</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/dosage-examples.html">Dosage Examples</a> <span>1</span></h3>
+              <div class="nav-path">source/dosage-examples.html</div>
+              <ul><li><a href="#c-6cce1c5b4b">6cce1c5b4b</a> <a href="https://jira.hl7.org/browse/FHIR-54523">FHIR-54523</a>: Finish dosage example corrections</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3>Structuredefinition MedicationDispense <span>1</span></h3>
+              <div class="nav-path">source/medicationdispense/structuredefinition-MedicationDispense.xml</div>
+              <ul><li><a href="#c-f5b3d99172">f5b3d99172</a> <a href="https://jira.hl7.org/browse/FHIR-51540">FHIR-51540</a>: Update stale dosage instruction wording</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/dosage.html">Dosage</a> <span>1</span></h3>
+              <div class="nav-path">source/dosage.html</div>
+              <ul><li><a href="#c-afcf5c93cc">afcf5c93cc</a> <a href="https://jira.hl7.org/browse/FHIR-54557">FHIR-54557</a>: Clarify DosageSafety levels</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/fhirpatch.html">FHIR Patch</a> <span>1</span></h3>
+              <div class="nav-path">source/fhirpatch.html</div>
+              <ul><li><a href="#c-5b2235f61f">5b2235f61f</a> <a href="https://jira.hl7.org/browse/FHIR-53791">FHIR-53791</a>: Fix FHIRPath Patch grammar</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/formats.html">Formats</a> <span>1</span></h3>
+              <div class="nav-path">source/formats.html</div>
+              <ul><li><a href="#c-f61797e06c">f61797e06c</a> <a href="https://jira.hl7.org/browse/FHIR-50460">FHIR-50460</a>: Define NE flag in formats legend</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/integrated-examples.html">Integrated Examples</a> <span>1</span></h3>
+              <div class="nav-path">source/integrated-examples.html</div>
+              <ul><li><a href="#c-a22c41dfea">a22c41dfea</a> <a href="https://jira.hl7.org/browse/FHIR-55108">FHIR-55108</a>: Clean up integrated example spelling</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/license.html">License</a> <span>1</span></h3>
+              <div class="nav-path">source/license.html</div>
+              <ul><li><a href="#c-e633c0d706">e633c0d706</a> <a href="https://jira.hl7.org/browse/FHIR-44925">FHIR-44925</a>: Add FHIR trademark examples</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/managing.html">Managing</a> <span>1</span></h3>
+              <div class="nav-path">source/managing.html</div>
+              <ul><li><a href="#c-ffeb0dd846">ffeb0dd846</a> <a href="https://jira.hl7.org/browse/FHIR-53725">FHIR-53725</a>: Remove broken Linkage link from managing</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/metadatatypes.html">Metadata Types</a> <span>1</span></h3>
+              <div class="nav-path">source/metadatatypes.html</div>
+              <ul><li><a href="#c-0c1a665ae4">0c1a665ae4</a> <a href="https://jira.hl7.org/browse/FHIR-51822">FHIR-51822</a>: Fix RelatedArtifact heading levels</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/op-example-request.html">Op Example Request</a> <span>1</span></h3>
+              <div class="nav-path">source/op-example-request.html</div>
+              <ul><li><a href="#c-d88f884254">d88f884254</a> <a href="https://jira.hl7.org/browse/FHIR-55115">FHIR-55115</a>: Refresh operation request body-site example</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/operations.html">Operations</a> <span>2</span></h3>
+              <div class="nav-path">source/operations.html</div>
+              <ul><li><a href="#c-22813d20c8">22813d20c8</a> <a href="https://jira.hl7.org/browse/FHIR-56007">FHIR-56007</a>: Clarify zero-output operation responses</li>
+<li><a href="#c-787beb648c">787beb648c</a> <a href="https://jira.hl7.org/browse/FHIR-45277">FHIR-45277</a>: Fix operations output typo</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/overview-arch.html">Overview Arch</a> <span>1</span></h3>
+              <div class="nav-path">source/overview-arch.html</div>
+              <ul><li><a href="#c-b2c0e36b2b">b2c0e36b2b</a> <a href="https://jira.hl7.org/browse/FHIR-55117">FHIR-55117</a>: Fix architects overview spelling</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/overview-clinical.html">Overview Clinical</a> <span>1</span></h3>
+              <div class="nav-path">source/overview-clinical.html</div>
+              <ul><li><a href="#c-b362a511f4">b362a511f4</a> <a href="https://jira.hl7.org/browse/FHIR-55118">FHIR-55118</a>: Spell out clinical overview contractions</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/pushpull.html">Pushpull</a> <span>1</span></h3>
+              <div class="nav-path">source/pushpull.html</div>
+              <ul><li><a href="#c-ed87785b87">ed87785b87</a> <a href="https://jira.hl7.org/browse/FHIR-55125">FHIR-55125</a>: Spell out pushpull contraction</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/search.html">Search</a> <span>1</span></h3>
+              <div class="nav-path">source/search.html</div>
+              <ul><li><a href="#c-ffb4d4fa6f">ffb4d4fa6f</a> <a href="https://jira.hl7.org/browse/FHIR-53909">FHIR-53909</a>: Clarify alternate-reference search indexing</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/resourcelist.html">Resource List</a> <span>1</span></h3>
+              <div class="nav-path">source/resourcelist.html</div>
+              <ul><li><a href="#c-de206f35a9">de206f35a9</a> <a href="https://jira.hl7.org/browse/FHIR-54820">FHIR-54820</a>: Fix Testing Resources link</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/security.html">Security</a> <span>1</span></h3>
+              <div class="nav-path">source/security.html</div>
+              <ul><li><a href="#c-5631b3db51">5631b3db51</a> <a href="https://jira.hl7.org/browse/FHIR-53381">FHIR-53381</a>: Weaken deny-audit recording requirement</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/storage.html">Storage</a> <span>1</span></h3>
+              <div class="nav-path">source/storage.html</div>
+              <ul><li><a href="#c-d9792da84f">d9792da84f</a> <a href="https://jira.hl7.org/browse/FHIR-53178">FHIR-53178</a>: Clarify RDF resolved-link mechanisms</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/terminologies-systems.html">Terminologies Systems</a> <span>1</span></h3>
+              <div class="nav-path">source/terminologies-systems.html</div>
+              <ul><li><a href="#c-8bfe67e97e">8bfe67e97e</a> <a href="https://jira.hl7.org/browse/FHIR-53839">FHIR-53839</a>: Fix FHIR code systems typo</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/terminology-module.html">Terminology Module</a> <span>1</span></h3>
+              <div class="nav-path">source/terminology-module.html</div>
+              <ul><li><a href="#c-ef091a61a8">ef091a61a8</a> <a href="https://jira.hl7.org/browse/FHIR-53785">FHIR-53785</a>: Update terminology module page text</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/usecases.html">Usecases</a> <span>1</span></h3>
+              <div class="nav-path">source/usecases.html</div>
+              <ul><li><a href="#c-cc1471c328">cc1471c328</a> <a href="https://jira.hl7.org/browse/FHIR-44051">FHIR-44051</a>: Update use case release note to R6</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/versions.html">Versions</a> <span>1</span></h3>
+              <div class="nav-path">source/versions.html</div>
+              <ul><li><a href="#c-59dc432b20">59dc432b20</a> <a href="https://jira.hl7.org/browse/FHIR-47208">FHIR-47208</a>/<a href="https://jira.hl7.org/browse/FHIR-47216">FHIR-47216</a>: Add R6 to defining-version table</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/workflow-ad-hoc.html">Workflow Ad Hoc</a> <span>1</span></h3>
+              <div class="nav-path">source/workflow-ad-hoc.html</div>
+              <ul><li><a href="#c-a183f8b894">a183f8b894</a> <a href="https://jira.hl7.org/browse/FHIR-55135">FHIR-55135</a>: Fix ad-hoc workflow editorial defects</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/workflow-examples.html">Workflow Examples</a> <span>1</span></h3>
+              <div class="nav-path">source/workflow-examples.html</div>
+              <ul><li><a href="#c-1e65c8f868">1e65c8f868</a> <a href="https://jira.hl7.org/browse/FHIR-45287">FHIR-45287</a>: Remove empty workflow Option H example</li></ul>
+            </section>
+            
+
+            <section class="nav-group">
+              <h3><a href="https://build.fhir.org/workflow-management.html">Workflow Management</a> <span>1</span></h3>
+              <div class="nav-path">source/workflow-management.html</div>
+              <ul><li><a href="#c-da95959364">da95959364</a> <a href="https://jira.hl7.org/browse/FHIR-45287">FHIR-45287</a>: Clarify workflow examples tab links</li></ul>
+            </section>
+            </nav>
 <div>
     <article class="commit" id="c-3ffc47ef86">
       <h2><a href="#c-3ffc47ef86">3ffc47ef86</a> <a href="https://jira.hl7.org/browse/FHIR-53852">FHIR-53852</a>: Fix THO link in ballot intro <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/3ffc47ef863e39e1f0652e8b3db6ceab10b279f4">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Body:\n<a href="https://jira.hl7.org/browse/FHIR-53852">FHIR-53852</a> resolved that the ballot-intro THO link for the MedicationStatement category code system should use https://terminology.hl7.org/ instead of http://terminology.fhr.org/.\n\nThis commit applies that accepted URL correction on the R6 ballot-intro page.\n\nEvidence:\n- r6htmlpages/todo/abstractions/ballot-intro.json: ballot-intro-E-001\n- r6htmlpages/todo/actions/ballot-intro.md\n- <a href="https://jira.hl7.org/browse/FHIR-53852">FHIR-53852</a>\n- source/ballot-intro.html line 129 before this change</pre></details>
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53852">FHIR-53852</a> resolved that the ballot-intro THO link for the MedicationStatement category code system should use https://terminology.hl7.org/ instead of http://terminology.fhr.org/.
+
+This commit applies that accepted URL correction on the R6 ballot-intro page.
+
+Evidence:
+- r6htmlpages/todo/abstractions/ballot-intro.json: ballot-intro-E-001
+- r6htmlpages/todo/actions/ballot-intro.md
+- <a href="https://jira.hl7.org/browse/FHIR-53852">FHIR-53852</a>
+- source/ballot-intro.html line 129 before this change</pre></details>
       
             <section class="file">
               <h3>source/ballot-intro.html <a class="pagelink" href="https://build.fhir.org/ballot-intro.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 attribute change(s)</span></h3>
@@ -105,7 +293,11 @@ pre { white-space:pre-wrap; margin:0; font-family: ui-monospace, SFMono-Regular,
 
     <article class="commit" id="c-11a8e1531a">
       <h2><a href="#c-11a8e1531a">11a8e1531a</a> <a href="https://jira.hl7.org/browse/FHIR-55087">FHIR-55087</a>: Spell out comparison-cda contraction <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/11a8e1531ada42eccdecbf3b907a2c119ef6ca7c">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55087">FHIR-55087</a> flags the contraction &#x27;isn&#x27;t&#x27; on the comparison-cda page and says abbreviations need to be fully spelled out.\n\nChange &#x27;It isn&#x27;t obvious&#x27; to &#x27;It is not obvious&#x27; without changing the CDA/FHIR comparison semantics.\n\nEvidence: r6htmlpages/todo/abstractions/comparison-cda.json finding comparison-cda-E-001, r6htmlpages/todo/actions/comparison-cda.md, r6htmlpages/todo/research/comparison-cda.md, Jira <a href="https://jira.hl7.org/browse/FHIR-55087">FHIR-55087</a>, and source/comparison-cda.html.</pre></details>
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55087">FHIR-55087</a> flags the contraction &#x27;isn&#x27;t&#x27; on the comparison-cda page and says abbreviations need to be fully spelled out.
+
+Change &#x27;It isn&#x27;t obvious&#x27; to &#x27;It is not obvious&#x27; without changing the CDA/FHIR comparison semantics.
+
+Evidence: r6htmlpages/todo/abstractions/comparison-cda.json finding comparison-cda-E-001, r6htmlpages/todo/actions/comparison-cda.md, r6htmlpages/todo/research/comparison-cda.md, Jira <a href="https://jira.hl7.org/browse/FHIR-55087">FHIR-55087</a>, and source/comparison-cda.html.</pre></details>
       
             <section class="file">
               <h3>source/comparison-cda.html <a class="pagelink" href="https://build.fhir.org/comparison-cda.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
@@ -117,7 +309,7 @@ pre { white-space:pre-wrap; margin:0; font-family: ui-monospace, SFMono-Regular,
 
     <article class="commit" id="c-800a558940">
       <h2><a href="#c-800a558940">800a558940</a> <a href="https://jira.hl7.org/browse/FHIR-55090">FHIR-55090</a>: Remove comparison-v2 incomplete markers <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/800a55894045a51672b4e6e8770632bac64fecd3">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55090">FHIR-55090</a> flags incomplete-content markers on comparison-v2, specifically stale future-version wording and an embedded TODO on the extension registry reference.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55090">FHIR-55090</a> flags incomplete-content markers on comparison-v2, specifically stale future-version wording and an embedded TODO on the extension registry reference.
 
 Replace the STU-era compatibility note with current forward/backward compatibility guidance and link the FHIR extension registry instead of leaving a TODO marker. This is a reader-facing documentation cleanup only.
 
@@ -136,7 +328,7 @@ Evidence: r6htmlpages/todo/abstractions/comparison-v2.json finding comparison-v2
 
     <article class="commit" id="c-0e9b08b28a">
       <h2><a href="#c-0e9b08b28a">0e9b08b28a</a> <a href="https://jira.hl7.org/browse/FHIR-55089">FHIR-55089</a>: Spell out comparison-v2 contraction <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/0e9b08b28ae78646433897f4f72cce43acf5ceff">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55089">FHIR-55089</a> flags a spelling/abbreviation issue on comparison-v2 and specifically identifies the contraction &quot;doesn&#x27;t&quot;.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55089">FHIR-55089</a> flags a spelling/abbreviation issue on comparison-v2 and specifically identifies the contraction &quot;doesn&#x27;t&quot;.
 
 Replace the contraction with &quot;does not&quot; while leaving the surrounding HL7 V2 mapping guidance unchanged.
 
@@ -152,7 +344,7 @@ Evidence: r6htmlpages/todo/abstractions/comparison-v2.json finding comparison-v2
 
     <article class="commit" id="c-201888bdf4">
       <h2><a href="#c-201888bdf4">201888bdf4</a> <a href="https://jira.hl7.org/browse/FHIR-55681">FHIR-55681</a>: Fix RatioRange mapping heading <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/201888bdf4875abb1430f8b27703830ba3c8a14b">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55681">FHIR-55681</a> reports that RatioRange datatype sections are visibly labelled as Ratio. The same defect exists on datatypes-mappings.html: the anchors and dtmappings macro are for RatioRange, but the h3 heading says Ratio.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55681">FHIR-55681</a> reports that RatioRange datatype sections are visibly labelled as Ratio. The same defect exists on datatypes-mappings.html: the anchors and dtmappings macro are for RatioRange, but the h3 heading says Ratio.
 
 Update the mappings-page heading to RatioRange so the visible section label matches the anchors, link row, and mapping macro.
 
@@ -169,7 +361,7 @@ Evidence: r6htmlpages/todo/abstractions/datatypes-mappings.json finding datatype
 
     <article class="commit" id="c-6cce1c5b4b">
       <h2><a href="#c-6cce1c5b4b">6cce1c5b4b</a> <a href="https://jira.hl7.org/browse/FHIR-54523">FHIR-54523</a>: Finish dosage example corrections <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/6cce1c5b4bcb3d3e61f5f4bbf845f5701ccdb6e3">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-54523">FHIR-54523</a> corrected mismatches between the dosage example text, YAML-style structure, JSON, and XML for Examples 1-3.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-54523">FHIR-54523</a> corrected mismatches between the dosage example text, YAML-style structure, JSON, and XML for Examples 1-3.
 
 Current source already has the post-ballot JSON/XML and Example 2 fixes, but Example 1&#x27;s YAML-style structure still says doseQuantity 10 mg while the medication and corrected JSON/XML use 2.5 mg. Example 3&#x27;s safety doseLimit also omits the mandatory DosageSafety.doseLimit.scope in YAML, JSON, and XML.
 
@@ -223,7 +415,7 @@ Evidence: r6htmlpages/todo/abstractions/dosage-examples.json finding dosage-exam
 
     <article class="commit" id="c-f5b3d99172">
       <h2><a href="#c-f5b3d99172">f5b3d99172</a> <a href="https://jira.hl7.org/browse/FHIR-51540">FHIR-51540</a>: Update stale dosage instruction wording <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/f5b3d99172608b61cae0cd7cb20a5ea4109dc6e3">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-51540">FHIR-51540</a> changed MedicationRequest, MedicationDispense, and MedicationStatement dosageInstruction from repeating Dosage entries to a single DosageDetails element for R6.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-51540">FHIR-51540</a> changed MedicationRequest, MedicationDispense, and MedicationStatement dosageInstruction from repeating Dosage entries to a single DosageDetails element for R6.
 
 Two related definitions still described complex or tapering regimens as multiple dosageInstruction lines or multiple dosage instructions. Update MedicationRequest.effectiveTiming and MedicationDispense.dosageInstruction to refer to DosageDetails steps/components instead of multiple dosageInstruction instances.
 
@@ -244,7 +436,7 @@ Evidence: r6htmlpages/todo/abstractions/dosage.json finding dosage-H-001, r6html
 
     <article class="commit" id="c-afcf5c93cc">
       <h2><a href="#c-afcf5c93cc">afcf5c93cc</a> <a href="https://jira.hl7.org/browse/FHIR-54557">FHIR-54557</a>: Clarify DosageSafety levels <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/afcf5c93cc9e7989999638adc89652a8a1978e87">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-54557">FHIR-54557</a> asks the DosageDetails section to clarify how safety elements at component, step, and whole-dosage levels relate.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-54557">FHIR-54557</a> asks the DosageDetails section to clarify how safety elements at component, step, and whole-dosage levels relate.
 
 Add the approved guidance that safety applies at the level where it appears, that higher-level safety may aggregate lower-level safety or express non-aggregate limits such as lifetime limits, and that a single-step dosage uses DosageDetails.safety rather than DosageDetails.step.safety.
 
@@ -265,7 +457,7 @@ Evidence: r6htmlpages/todo/abstractions/dosage.json finding dosage-H-003, r6html
 
     <article class="commit" id="c-5b2235f61f">
       <h2><a href="#c-5b2235f61f">5b2235f61f</a> <a href="https://jira.hl7.org/browse/FHIR-53791">FHIR-53791</a>: Fix FHIRPath Patch grammar <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/5b2235f61f3d7cf321e4453eaab42574ce4a6708">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53791">FHIR-53791</a> tracks the grammar defect in the FHIRPath Patch base rules: &quot;Servers SHALL return an error if the outcome of the patch operation is a not a valid resource&quot;.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53791">FHIR-53791</a> tracks the grammar defect in the FHIRPath Patch base rules: &quot;Servers SHALL return an error if the outcome of the patch operation is a not a valid resource&quot;.
 
 Remove the extra article so the normative rule reads &quot;is not a valid resource&quot;.
 
@@ -281,7 +473,7 @@ Evidence: r6htmlpages/todo/abstractions/fhirpatch.json finding fhirpatch-E-001, 
 
     <article class="commit" id="c-f61797e06c">
       <h2><a href="#c-f61797e06c">f61797e06c</a> <a href="https://jira.hl7.org/browse/FHIR-50460">FHIR-50460</a>: Define NE flag in formats legend <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/f61797e06c2dc51a9140b696447d1ae27b771e4b">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-50460">FHIR-50460</a> identifies that formats.html still references the NE flag while the Key to Flags no longer defines it. FHIR-I resolved this as a rendering issue for elements such as Element.id, Resource.id, and Extension.url that cannot have extensions or an id.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-50460">FHIR-50460</a> identifies that formats.html still references the NE flag while the Key to Flags no longer defines it. FHIR-I resolved this as a rendering issue for elements such as Element.id, Resource.id, and Extension.url that cannot have extensions or an id.
 
 Restore an NE entry in the flag legend and align the note to say that id and extensions are excluded where NE appears. The publisher-side display work remains tracked by <a href="https://github.com/HL7/fhir-ig-publisher/issues/1293">HL7/fhir-ig-publisher#1293</a>.
 
@@ -310,7 +502,7 @@ Evidence: r6htmlpages/todo/abstractions/formats.json finding formats-E-001, r6ht
 
     <article class="commit" id="c-a22c41dfea">
       <h2><a href="#c-a22c41dfea">a22c41dfea</a> <a href="https://jira.hl7.org/browse/FHIR-55108">FHIR-55108</a>: Clean up integrated example spelling <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/a22c41dfea1a9ab217d20603e1fbe52879df27ed">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55108">FHIR-55108</a> reports spelling and abbreviation issues on integrated-examples.html and specifically flags &quot;didn&#x27;t&quot;.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55108">FHIR-55108</a> reports spelling and abbreviation issues on integrated-examples.html and specifically flags &quot;didn&#x27;t&quot;.
 
 Spell out &quot;did not&quot; and fix nearby visible typos in table headings and clinical example text: specializm, presciber, Antiobiotic, mediatinum, and Celsius1.
 
@@ -330,7 +522,7 @@ Evidence: r6htmlpages/todo/abstractions/integrated-examples.json finding integra
 
     <article class="commit" id="c-e633c0d706">
       <h2><a href="#c-e633c0d706">e633c0d706</a> <a href="https://jira.hl7.org/browse/FHIR-44925">FHIR-44925</a>: Add FHIR trademark examples <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/e633c0d7060a016007e895bbdad72781032933ce">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-44925">FHIR-44925</a> was resolved persuasive by FHIR-I on 2025-12-15 to add examples explaining trademark-use and non-trademark-use cases on license.html#trademark. The linked Zulip discussion identified concrete examples including &#x27;Introduction to FHIR&#x27;, &#x27;FHIRing on All Cylinders&#x27;, website/product names, hostnames, and descriptive compatibility wording.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-44925">FHIR-44925</a> was resolved persuasive by FHIR-I on 2025-12-15 to add examples explaining trademark-use and non-trademark-use cases on license.html#trademark. The linked Zulip discussion identified concrete examples including &#x27;Introduction to FHIR&#x27;, &#x27;FHIRing on All Cylinders&#x27;, website/product names, hostnames, and descriptive compatibility wording.
 
 Add a compact examples list under the FHIR Trademark section, keeping the examples tied to the existing written-permission, registered-symbol, and non-endorsement guidance.
 
@@ -355,7 +547,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-44925">FHIR-44925</a>, FHIR 
 
     <article class="commit" id="c-ffeb0dd846">
       <h2><a href="#c-ffeb0dd846">ffeb0dd846</a> <a href="https://jira.hl7.org/browse/FHIR-53725">FHIR-53725</a>: Remove broken Linkage link from managing <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/ffeb0dd84662b4c394e323986252f0be7b16f22f">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53725">FHIR-53725</a> reports that the Linkage resource link moved out of core to the PC incubator but currently resolves to a broken build.fhir.org URL. The same PC incubator Linkage target appears in managing.html and still returns HTTP 404 as of 2026-05-21.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53725">FHIR-53725</a> reports that the Linkage resource link moved out of core to the PC incubator but currently resolves to a broken build.fhir.org URL. The same PC incubator Linkage target appears in managing.html and still returns HTTP 404 as of 2026-05-21.
 
 Remove the broken href from the managing resource identity guidance while preserving the Linkage text until a live incubator target exists.
 
@@ -371,7 +563,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-53725">FHIR-53725</a>, <a hr
 
     <article class="commit" id="c-0c1a665ae4">
       <h2><a href="#c-0c1a665ae4">0c1a665ae4</a> <a href="https://jira.hl7.org/browse/FHIR-51822">FHIR-51822</a>: Fix RelatedArtifact heading levels <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/0c1a665ae4095eaa4832f89e4464f8f935404eb1">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-51822">FHIR-51822</a> explicitly reports skipped heading levels in metadatatypes.html where RelatedArtifact subheadings use h4 directly below the RelatedArtifact h2, producing spurious generated section numbering.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-51822">FHIR-51822</a> explicitly reports skipped heading levels in metadatatypes.html where RelatedArtifact subheadings use h4 directly below the RelatedArtifact h2, producing spurious generated section numbering.
 
 Change the RelatedArtifact interpretation and usage-guidance subheadings from h4 to h3 while preserving the existing anchors.
 
@@ -388,7 +580,7 @@ Evidence: r6htmlpages/todo/abstractions/metadatatypes.json finding metadatatypes
 
     <article class="commit" id="c-d88f884254">
       <h2><a href="#c-d88f884254">d88f884254</a> <a href="https://jira.hl7.org/browse/FHIR-55115">FHIR-55115</a>: Refresh operation request body-site example <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/d88f884254c5a877c1ca4b8b47e4effae1e00c0c">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55115">FHIR-55115</a> flags op-example-request.html for rendered incomplete content, specifically the visible todo comment in the embedded ValueSet example. The same example also retained stale body-site terminology text that <a href="https://jira.hl7.org/browse/FHIR-3193">FHIR-3193</a> identified historically: it described Clinical finding codes while referencing an anatomical/body-site hierarchy.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55115">FHIR-55115</a> flags op-example-request.html for rendered incomplete content, specifically the visible todo comment in the embedded ValueSet example. The same example also retained stale body-site terminology text that <a href="https://jira.hl7.org/browse/FHIR-3193">FHIR-3193</a> identified historically: it described Clinical finding codes while referencing an anatomical/body-site hierarchy.
 
 Replace the stale inline ValueSet details with a current minimal body-site example: use ValueSet.url rather than an invalid identifier shortcut, use the current SNOMEDCTBodyStructures name/title shape, use contact.telecom, describe the current 442083009 body-site basis, set active/experimental consistently with the source body-site ValueSet, and remove the rendered todo comments.
 
@@ -446,7 +638,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-55115">FHIR-55115</a>, <a hr
 
     <article class="commit" id="c-22813d20c8">
       <h2><a href="#c-22813d20c8">22813d20c8</a> <a href="https://jira.hl7.org/browse/FHIR-56007">FHIR-56007</a>: Clarify zero-output operation responses <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/22813d20c87003046af4e791249f802fbca974f7">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-56007">FHIR-56007</a> resolved that successful operations with no out parameters have two permitted response shapes: an empty body or an empty Parameters resource. The current operations page only described omitting the body, and the response section did not state the zero-out-parameter case.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-56007">FHIR-56007</a> resolved that successful operations with no out parameters have two permitted response shapes: an empty body or an empty Parameters resource. The current operations page only described omitting the body, and the response section did not state the zero-out-parameter case.
 
 Update both the execution and response sections to state that a successful operation with no out parameters may return either an empty body or an empty Parameters resource. This keeps failure responses separate from the existing OperationOutcome guidance.
 
@@ -463,7 +655,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-56007">FHIR-56007</a>, r6htm
 
     <article class="commit" id="c-787beb648c">
       <h2><a href="#c-787beb648c">787beb648c</a> <a href="https://jira.hl7.org/browse/FHIR-45277">FHIR-45277</a>: Fix operations output typo <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/787beb648c6221a1b0be9262c6ccf69a66b4251a">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-45277">FHIR-45277</a> reports that operations.html says &#x27;ne or more output parameters&#x27; where it should say &#x27;one or more output parameters&#x27;. <a href="https://jira.hl7.org/browse/FHIR-56007">FHIR-56007</a> also notes the same technical correction while discussing zero-output responses.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-45277">FHIR-45277</a> reports that operations.html says &#x27;ne or more output parameters&#x27; where it should say &#x27;one or more output parameters&#x27;. <a href="https://jira.hl7.org/browse/FHIR-56007">FHIR-56007</a> also notes the same technical correction while discussing zero-output responses.
 
 Apply the existing typo correction in the operation completion paragraph.
 
@@ -479,7 +671,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-45277">FHIR-45277</a>, <a hr
 
     <article class="commit" id="c-b2c0e36b2b">
       <h2><a href="#c-b2c0e36b2b">b2c0e36b2b</a> <a href="https://jira.hl7.org/browse/FHIR-55117">FHIR-55117</a>: Fix architects overview spelling <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/b2c0e36b2bfe9c8b7d9a3aa8ad68e26dd09d8b2c">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55117">FHIR-55117</a> reports a spelling issue on overview-arch.html: &#x27;managable&#x27;. A similar typo issue, <a href="https://jira.hl7.org/browse/FHIR-50596">FHIR-50596</a>, was found persuasive elsewhere, and this page still contains the misspelling in the resource organization discussion.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55117">FHIR-55117</a> reports a spelling issue on overview-arch.html: &#x27;managable&#x27;. A similar typo issue, <a href="https://jira.hl7.org/browse/FHIR-50596">FHIR-50596</a>, was found persuasive elsewhere, and this page still contains the misspelling in the resource organization discussion.
 
 Change &#x27;managable&#x27; to &#x27;manageable&#x27;.
 
@@ -495,7 +687,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-55117">FHIR-55117</a>, <a hr
 
     <article class="commit" id="c-b362a511f4">
       <h2><a href="#c-b362a511f4">b362a511f4</a> <a href="https://jira.hl7.org/browse/FHIR-55118">FHIR-55118</a>: Spell out clinical overview contractions <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/b362a511f437b4a3166f82e132d943ebf1884759">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55118">FHIR-55118</a> reports spelling/abbreviation issues on overview-clinical.html, specifically the contractions &#x27;doesn&#x27;t&#x27; and &#x27;they&#x27;re&#x27;. The current page also contains the same style issue in nearby contractions such as &#x27;don&#x27;t&#x27;, &#x27;there&#x27;s&#x27;, &#x27;that&#x27;s&#x27;, &#x27;What&#x27;s&#x27;, and &#x27;Don&#x27;t&#x27;.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55118">FHIR-55118</a> reports spelling/abbreviation issues on overview-clinical.html, specifically the contractions &#x27;doesn&#x27;t&#x27; and &#x27;they&#x27;re&#x27;. The current page also contains the same style issue in nearby contractions such as &#x27;don&#x27;t&#x27;, &#x27;there&#x27;s&#x27;, &#x27;that&#x27;s&#x27;, &#x27;What&#x27;s&#x27;, and &#x27;Don&#x27;t&#x27;.
 
 Replace the contractions on the page with spelled-out forms while preserving the clinical overview content and examples.
 
@@ -522,7 +714,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-55118">FHIR-55118</a>, r6htm
 
     <article class="commit" id="c-ed87785b87">
       <h2><a href="#c-ed87785b87">ed87785b87</a> <a href="https://jira.hl7.org/browse/FHIR-55125">FHIR-55125</a>: Spell out pushpull contraction <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/ed87785b87209f6fbbcf94e0eaace494b42c0561">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55125">FHIR-55125</a> reports an abbreviation/spelling issue on the pushpull page and specifically identifies the contraction &#x27;doesn&#x27;t&#x27;.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55125">FHIR-55125</a> reports an abbreviation/spelling issue on the pushpull page and specifically identifies the contraction &#x27;doesn&#x27;t&#x27;.
 
 Replace &#x27;doesn&#x27;t&#x27; with &#x27;does not&#x27; in the Documents bullet. This is an editorial correction only.
 
@@ -538,7 +730,7 @@ Evidence: r6htmlpages/todo/actions/pushpull.md, r6htmlpages/todo/research/pushpu
 
     <article class="commit" id="c-ffb4d4fa6f">
       <h2><a href="#c-ffb4d4fa6f">ffb4d4fa6f</a> <a href="https://jira.hl7.org/browse/FHIR-53909">FHIR-53909</a>: Clarify alternate-reference search indexing <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/ffb4d4fa6f3bda618ea55c117d07ea630ef67035">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53909">FHIR-53909</a> resolved that the reference search type guidance should explain how searches interact with the alternate-reference extension introduced from the Additional References guidance.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53909">FHIR-53909</a> resolved that the reference search type guidance should explain how searches interact with the alternate-reference extension introduced from the Additional References guidance.
 
 Add a note to the reference search section saying systems SHOULD index and search content found in the alternate-reference extension unless constraints ensure the extension cannot be present.
 
@@ -556,7 +748,7 @@ Evidence: r6htmlpages/todo/abstractions/references.json finding references-H-003
 
     <article class="commit" id="c-de206f35a9">
       <h2><a href="#c-de206f35a9">de206f35a9</a> <a href="https://jira.hl7.org/browse/FHIR-54820">FHIR-54820</a>: Fix Testing Resources link <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/de206f35a9cb86ccaa93463da773c79e75c9a5ca">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-54820">FHIR-54820</a> reports that the Resource Type Index replacement link for Testing Resources points to https://build.fhir.org/ig/hl7/fhir-testing-ig/index.html, which is broken.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-54820">FHIR-54820</a> reports that the Resource Type Index replacement link for Testing Resources points to https://build.fhir.org/ig/hl7/fhir-testing-ig/index.html, which is broken.
 
 Update the testing IG macro to use the working uppercase HL7 path and remove the stray leading &#x27;+ see also&#x27; text from the visible row.
 
@@ -578,7 +770,7 @@ Evidence: r6htmlpages/todo/abstractions/resourcelist.json finding resourcelist-E
 
     <article class="commit" id="c-5631b3db51">
       <h2><a href="#c-5631b3db51">5631b3db51</a> <a href="https://jira.hl7.org/browse/FHIR-53381">FHIR-53381</a>: Weaken deny-audit recording requirement <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/5631b3db51ba8e87dd6c6743c7741c2e96e33709">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53381">FHIR-53381</a> resolved that the security page&#x27;s access-control deny-audit requirement is too strong as a universal FHIR conformance requirement.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53381">FHIR-53381</a> resolved that the security page&#x27;s access-control deny-audit requirement is too strong as a universal FHIR conformance requirement.
 
 Change the Access Control Decision audit sentence from SHALL to SHOULD for denied activities, matching the Jira resolution while retaining the existing SHOULD guidance for permitted decisions and AuditEvent use.
 
@@ -594,7 +786,7 @@ Evidence: r6htmlpages/todo/abstractions/security.json finding security-H-003, r6
 
     <article class="commit" id="c-d9792da84f">
       <h2><a href="#c-d9792da84f">d9792da84f</a> <a href="https://jira.hl7.org/browse/FHIR-53178">FHIR-53178</a>: Clarify RDF resolved-link mechanisms <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/d9792da84f3ff94aec7295e17b6665b98b06dc29">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53178">FHIR-53178</a> updated RDF/Turtle serialization to use fhir:l for references and URI-like values, including canonical values.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53178">FHIR-53178</a> updated RDF/Turtle serialization to use fhir:l for references and URI-like values, including canonical values.
 
 The storage page carried that update as &#x27;references and codings (fhir:Reference and fhir:Canonical)&#x27;, which conflated Coding concept IRIs with canonical URI values and pointed readers at fhir:Canonical as though it were a coding mechanism.
 
@@ -613,7 +805,7 @@ Evidence: r6htmlpages/todo/abstractions/storage.json finding storage-H-001, r6ht
 
     <article class="commit" id="c-8bfe67e97e">
       <h2><a href="#c-8bfe67e97e">8bfe67e97e</a> <a href="https://jira.hl7.org/browse/FHIR-53839">FHIR-53839</a>: Fix FHIR code systems typo <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/8bfe67e97e788557122930071d8752213d165337">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53839">FHIR-53839</a> resolves a technical correction on the Code Systems page. The Internal Code Systems introductory sentence currently says &quot;and a defined by and considered part of FHIR itself&quot;, which is grammatically incorrect.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53839">FHIR-53839</a> resolves a technical correction on the Code Systems page. The Internal Code Systems introductory sentence currently says &quot;and a defined by and considered part of FHIR itself&quot;, which is grammatically incorrect.
 
 Apply the approved wording from the Jira issue: &quot;and are defined by and considered part of FHIR itself.&quot;
 
@@ -629,7 +821,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-53839">FHIR-53839</a>; Jan 2
 
     <article class="commit" id="c-ef091a61a8">
       <h2><a href="#c-ef091a61a8">ef091a61a8</a> <a href="https://jira.hl7.org/browse/FHIR-53785">FHIR-53785</a>: Update terminology module page text <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/ef091a61a81ec3c3975be5aa3c0c63c7afef4608">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53785">FHIR-53785</a> records TI co-chair review requests for the Terminology Module landing page: revise the introduction and diagram lead-in, rename the Operations section, add NamingSystem operations, update common-use-case bullets, and collapse the terminology-resource roadmap list.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53785">FHIR-53785</a> records TI co-chair review requests for the Terminology Module landing page: revise the introduction and diagram lead-in, rename the Operations section, add NamingSystem operations, update common-use-case bullets, and collapse the terminology-resource roadmap list.
 
 Apply those HTML page updates. The NamingSystem operation pages already exist in source as NamingSystem-preferred-id and NamingSystem-translate-id, so adding them to the module index improves discoverability without introducing new operation content.
 
@@ -679,7 +871,7 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-53785">FHIR-53785</a>; FHIR 
 
     <article class="commit" id="c-cc1471c328">
       <h2><a href="#c-cc1471c328">cc1471c328</a> <a href="https://jira.hl7.org/browse/FHIR-44051">FHIR-44051</a>: Update use case release note to R6 <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/cc1471c328ffc224f3474ee54b5e73dea9831c13">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-44051">FHIR-44051</a> resolved that the Personal Health Record note on usecases.html incorrectly referred to expected work in the next release as R5 in the R6 ballot.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-44051">FHIR-44051</a> resolved that the Personal Health Record note on usecases.html incorrectly referred to expected work in the next release as R5 in the R6 ballot.
 
 Apply the accepted correction by changing the stale parenthetical from R5 to R6. This mirrors the unapplied branch commit aab383f7800e2dc08402d1d042d980d08968e14e, which was not an ancestor of the active R6 source branch.
 
@@ -695,7 +887,7 @@ Evidence: r6htmlpages/todo/abstractions/usecases.json finding usecases-E-001, r6
 
     <article class="commit" id="c-59dc432b20">
       <h2><a href="#c-59dc432b20">59dc432b20</a> <a href="https://jira.hl7.org/browse/FHIR-47208">FHIR-47208</a>/<a href="https://jira.hl7.org/browse/FHIR-47216">FHIR-47216</a>: Add R6 to defining-version table <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/59dc432b208d878c7656e2fd69f6b7497c3ebdcf">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-47208">FHIR-47208</a> reports that R6 is missing from the cross-version extension defining-version table on versions.html. <a href="https://jira.hl7.org/browse/FHIR-47216">FHIR-47216</a> resolves the related R5/R6 table issue by saying all tables on the page should have R6 as well as R5.
+      <details open><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-47208">FHIR-47208</a> reports that R6 is missing from the cross-version extension defining-version table on versions.html. <a href="https://jira.hl7.org/browse/FHIR-47216">FHIR-47216</a> resolves the related R5/R6 table issue by saying all tables on the page should have R6 as well as R5.
 
 Update the defining-version table by changing the R5 row from &quot;this version&quot; to prior STU wording and adding an R6 row with version value 6.0. This aligns the table with the R6 page context and the already-updated R6 table treatment in versioning.html and http.html.
 
@@ -713,7 +905,7 @@ Evidence: r6htmlpages/todo/abstractions/versions.json finding versions-H-001, r6
 
     <article class="commit" id="c-a183f8b894">
       <h2><a href="#c-a183f8b894">a183f8b894</a> <a href="https://jira.hl7.org/browse/FHIR-55135">FHIR-55135</a>: Fix ad-hoc workflow editorial defects <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/a183f8b8948e60969ae956783af6935c7bc07e7d">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Correct obvious spelling and grammar defects on the Ad Hoc Workflow page: DiagnosticReport spelling, received and stored wording, unmanageable spelling, fulfiller spelling, confirmation of receipt wording, and singular service response wording.
+      <details open><summary>Commit message body</summary><pre>Correct obvious spelling and grammar defects on the Ad Hoc Workflow page: DiagnosticReport spelling, received and stored wording, unmanageable spelling, fulfiller spelling, confirmation of receipt wording, and singular service response wording.
 
 This is an editorial cleanup covered by <a href="https://jira.hl7.org/browse/FHIR-55135">FHIR-55135</a>, which identifies spelling/abbreviation issues on workflow-ad-hoc.html. The broader incomplete workflow TODO/???/TBD content remains unresolved under <a href="https://jira.hl7.org/browse/FHIR-44031">FHIR-44031</a>/<a href="https://jira.hl7.org/browse/FHIR-55136">FHIR-55136</a> and is intentionally not changed here.
 
@@ -735,7 +927,7 @@ Evidence: r6htmlpages/todo/abstractions/workflow-ad-hoc.json finding workflow-ad
 
     <article class="commit" id="c-1e65c8f868">
       <h2><a href="#c-1e65c8f868">1e65c8f868</a> <a href="https://jira.hl7.org/browse/FHIR-45287">FHIR-45287</a>: Remove empty workflow Option H example <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/1e65c8f86823e2e6e9404b33cca9b5fd0864ad8a">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Remove the empty Option H scenario heading from workflow-examples.html. The examples tab rendered a heading for &#x27;POST of Task to a workflow broker&#x27; with no scenario text beneath it.
+      <details open><summary>Commit message body</summary><pre>Remove the empty Option H scenario heading from workflow-examples.html. The examples tab rendered a heading for &#x27;POST of Task to a workflow broker&#x27; with no scenario text beneath it.
 
 This follows the workflow cleanup intent in <a href="https://jira.hl7.org/browse/FHIR-45287">FHIR-45287</a> and the 2024-04-22 FHIR-I minutes, which moved scenarios to the examples tab while addressing TODO/TBD/empty workflow sections. No Option H scenario content was available in the local source, Jira, or Confluence evidence, so the safe reader-facing fix is to remove the empty heading until content exists.
 
@@ -753,7 +945,7 @@ Evidence: r6htmlpages/todo/abstractions/workflow-examples.json finding workflow-
 
     <article class="commit" id="c-da95959364">
       <h2><a href="#c-da95959364">da95959364</a> <a href="https://jira.hl7.org/browse/FHIR-45287">FHIR-45287</a>: Clarify workflow examples tab links <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/da959593648ed65d95a9f4bd394e094bcb3b1211">GitHub diff</a></h2>
-      <details><summary>Commit message body</summary><pre>Remove the &#x27;including example instances&#x27; phrase from workflow-management.html links to the examples tab. The target workflow-examples.html page provides narrative scenarios for Options F and G, but it does not include linked or embedded FHIR example instances.
+      <details open><summary>Commit message body</summary><pre>Remove the &#x27;including example instances&#x27; phrase from workflow-management.html links to the examples tab. The target workflow-examples.html page provides narrative scenarios for Options F and G, but it does not include linked or embedded FHIR example instances.
 
 This preserves the useful cross-page scenario links while avoiding a reader-facing promise that the target page does not currently satisfy.
 

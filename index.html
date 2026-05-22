@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FHIR Pages Review</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      background: #f6f7f9;
+      color: #202124;
+      line-height: 1.5;
+    }
+    header {
+      background: #203047;
+      color: white;
+      padding: 28px 34px;
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+    }
+    header p {
+      margin: 0;
+      max-width: 900px;
+      color: #d8e0ef;
+    }
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 28px;
+    }
+    section {
+      background: white;
+      border: 1px solid #d7dbe2;
+      border-radius: 9px;
+      margin: 0 0 20px;
+      padding: 20px 22px;
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+    p {
+      margin: 0 0 12px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    a.button {
+      display: inline-block;
+      padding: 8px 11px;
+      border: 1px solid #c8d4ee;
+      border-radius: 6px;
+      background: #f6f9ff;
+      color: #174ea6;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .meta {
+      color: #5f6368;
+      font-size: 14px;
+    }
+    code {
+      background: #f1f3f4;
+      padding: 1px 4px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>FHIR Pages Review</h1>
+    <p>Commit-first semantic review reports for the robotree FHIR page fixes, split into three review queues. Each report shows synthetic source-aware diffs, links tracker references from commit messages, and links every commit to its GitHub diff.</p>
+  </header>
+  <main>
+    <section>
+      <h2>New Proposed Jira Issues</h2>
+      <p>96 commits for fixes that are not tied to an existing Jira issue and include a proposed Jira subject/body in the commit message.</p>
+      <p class="meta">Review branch: <code>robotree-new-proposed-jiras</code></p>
+      <div class="actions">
+        <a class="button" href="new-proposed-jiras.html">Open HTML Review</a>
+        <a class="button" href="https://github.com/jmandel/fhir-pages-review/commits/robotree-new-proposed-jiras">View Commit Branch</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Previously Applied/Published but Incomplete</h2>
+      <p>83 commits for existing Jira issues currently marked Applied or Published where the source still appeared to have incomplete or stale page content.</p>
+      <p class="meta">Review branch: <code>robotree-incomplete-applied-published</code></p>
+      <div class="actions">
+        <a class="button" href="incomplete-applied-published.html">Open HTML Review</a>
+        <a class="button" href="https://github.com/jmandel/fhir-pages-review/commits/robotree-incomplete-applied-published">View Commit Branch</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Existing Jira Issues Not Yet Applied</h2>
+      <p>31 commits for existing Jira issues whose current local Jira status was Submitted, Triaged, or Resolved - change required.</p>
+      <p class="meta">Review branch: <code>robotree-not-yet-applied</code></p>
+      <div class="actions">
+        <a class="button" href="not-yet-applied.html">Open HTML Review</a>
+        <a class="button" href="https://github.com/jmandel/fhir-pages-review/commits/robotree-not-yet-applied">View Commit Branch</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>How to Read These</h2>
+      <p>The reports are synthetic review aids. They do not run the full FHIR publisher; instead they render commit-level diffs from source files with special handling for HTML prose, tables, XML examples, StructureDefinitions, JSON, and INI files.</p>
+      <p>The GitHub review branches are orphan branches with compact touched-file snapshots, so the commits are reachable and diffable without pushing the full FHIR repository history into this repo.</p>
+    </section>
+  </main>
+</body>
+</html>

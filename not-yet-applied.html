@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FHIR Pages Review: Existing Jira Issues Not Yet Applied</title>
+<style>
+body { margin:0; font-family: system-ui, -apple-system, Segoe UI, sans-serif; background:#f6f7f9; color:#202124; }
+header { background:#203047; color:white; padding:22px 30px; }
+header h1 { margin:0 0 6px; font-size:24px; }
+main { display:grid; grid-template-columns:320px minmax(0,1fr); gap:24px; padding:24px 30px; }
+nav { position:sticky; top:16px; align-self:start; background:white; border:1px solid #d7dbe2; border-radius:8px; padding:14px; max-height:calc(100vh - 48px); overflow:auto; }
+nav ul { list-style:none; padding:0; margin:0; }
+nav li { margin:0 0 10px; font-size:13px; }
+nav a { color:#174ea6; text-decoration:none; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.commit { background:white; border:1px solid #d7dbe2; border-radius:9px; margin:0 0 24px; overflow:hidden; }
+.commit > h2 { margin:0; padding:14px 18px; background:#fff; border-bottom:1px solid #e8eaed; font-size:18px; }
+.commit h2 a { color:#174ea6; text-decoration:none; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.commitlink { float:right; font-size:13px; font-weight:600; color:#174ea6; text-decoration:none; font-family:system-ui, -apple-system, Segoe UI, sans-serif !important; }
+details { padding:10px 18px; border-bottom:1px solid #e8eaed; }
+details pre { white-space:pre-wrap; }
+.file { padding:14px 18px 18px; border-top:1px solid #eef0f3; }
+.file h3 { margin:0 0 12px; font-size:15px; }
+.kind, .summary { font-weight:400; color:#5f6368; margin-left:8px; font-size:12px; }
+.pagelink { font-weight:400; font-size:12px; margin-left:8px; color:#174ea6; text-decoration:none; }
+.change-context { display:flex; flex-wrap:wrap; gap:7px 12px; align-items:center; margin:0 0 8px; padding:8px 10px; background:#f8fafc; border:1px solid #e1e5eb; border-radius:6px; font-size:12px; color:#3c4043; }
+.change-context a { color:#174ea6; text-decoration:none; }
+.unified-diff { border:1px solid #d7dbe2; border-radius:8px; overflow:hidden; margin:0 0 14px; background:#fff; }
+.unified-diff.code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12px; }
+.diff-line { display:grid; grid-template-columns:28px minmax(0,1fr); line-height:1.45; }
+.diff-prefix { padding:3px 6px; color:#5f6368; text-align:center; border-right:1px solid #e3e6ea; user-select:none; }
+.diff-content { padding:3px 8px; white-space:pre-wrap; overflow-wrap:anywhere; }
+.diff-line.ctx .diff-content { color:#303134; }
+.diff-line.old { background:#fff7f6; }
+.diff-line.new { background:#f5fff7; }
+.diff-line.mod { background:#fff; }
+.diff-line.old .diff-prefix { color:#a50e0e; background:#fce8e6; }
+.diff-line.new .diff-prefix { color:#0d652d; background:#e6f4ea; }
+.diff-skip { padding:2px 10px 2px 38px; color:#6b7280; background:#f6f7f9; border-top:1px solid #edf0f3; border-bottom:1px solid #edf0f3; }
+.del { background:#fce8e6; color:#a50e0e; text-decoration:line-through; }
+.ins { background:#e6f4ea; color:#0d652d; }
+.chg-old { background:#fce8e6; color:#a50e0e; }
+.chg-new { background:#e6f4ea; color:#0d652d; }
+.inline-skip { color:#6b7280; background:#f1f3f4; border-radius:3px; padding:0 4px; margin:0 2px; }
+.empty { color:#5f6368; font-style:italic; }
+.pathhint { color:#6b7280; font-size:12px; }
+.attr-section { color:#3c4043; font-size:12px; }
+.attr-section a { color:#174ea6; text-decoration:none; }
+table.semantic { border-collapse:collapse; width:100%; font-size:13px; }
+table.semantic th, table.semantic td { border:1px solid #d7dbe2; padding:7px 8px; vertical-align:top; }
+table.semantic th { background:#f1f3f4; text-align:left; }
+code { background:#f1f3f4; padding:1px 3px; border-radius:3px; }
+pre { white-space:pre-wrap; margin:0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12px; }
+@media (max-width:1000px) {
+  main { display:block; }
+  nav { position:static; margin-bottom:20px; max-height:none; }
+}
+</style>
+</head>
+<body>
+<header><h1>FHIR Pages Review: Existing Jira Issues Not Yet Applied</h1><p>Commit-first synthetic semantic diffs. No rendered-output attribution required.</p></header>
+<main>
+<nav><h2>Commits</h2><ul><li><a href="#c-3ffc47ef86">3ffc47ef86</a> FHIR-53852: Fix THO link in ballot intro</li>
+<li><a href="#c-11a8e1531a">11a8e1531a</a> FHIR-55087: Spell out comparison-cda contraction</li>
+<li><a href="#c-800a558940">800a558940</a> FHIR-55090: Remove comparison-v2 incomplete markers</li>
+<li><a href="#c-0e9b08b28a">0e9b08b28a</a> FHIR-55089: Spell out comparison-v2 contraction</li>
+<li><a href="#c-201888bdf4">201888bdf4</a> FHIR-55681: Fix RatioRange mapping heading</li>
+<li><a href="#c-6cce1c5b4b">6cce1c5b4b</a> FHIR-54523: Finish dosage example corrections</li>
+<li><a href="#c-f5b3d99172">f5b3d99172</a> FHIR-51540: Update stale dosage instruction wording</li>
+<li><a href="#c-afcf5c93cc">afcf5c93cc</a> FHIR-54557: Clarify DosageSafety levels</li>
+<li><a href="#c-5b2235f61f">5b2235f61f</a> FHIR-53791: Fix FHIRPath Patch grammar</li>
+<li><a href="#c-f61797e06c">f61797e06c</a> FHIR-50460: Define NE flag in formats legend</li>
+<li><a href="#c-a22c41dfea">a22c41dfea</a> FHIR-55108: Clean up integrated example spelling</li>
+<li><a href="#c-e633c0d706">e633c0d706</a> FHIR-44925: Add FHIR trademark examples</li>
+<li><a href="#c-ffeb0dd846">ffeb0dd846</a> FHIR-53725: Remove broken Linkage link from managing</li>
+<li><a href="#c-0c1a665ae4">0c1a665ae4</a> FHIR-51822: Fix RelatedArtifact heading levels</li>
+<li><a href="#c-d88f884254">d88f884254</a> FHIR-55115: Refresh operation request body-site example</li>
+<li><a href="#c-22813d20c8">22813d20c8</a> FHIR-56007: Clarify zero-output operation responses</li>
+<li><a href="#c-787beb648c">787beb648c</a> FHIR-45277: Fix operations output typo</li>
+<li><a href="#c-b2c0e36b2b">b2c0e36b2b</a> FHIR-55117: Fix architects overview spelling</li>
+<li><a href="#c-b362a511f4">b362a511f4</a> FHIR-55118: Spell out clinical overview contractions</li>
+<li><a href="#c-ed87785b87">ed87785b87</a> FHIR-55125: Spell out pushpull contraction</li>
+<li><a href="#c-ffb4d4fa6f">ffb4d4fa6f</a> FHIR-53909: Clarify alternate-reference search indexing</li>
+<li><a href="#c-de206f35a9">de206f35a9</a> FHIR-54820: Fix Testing Resources link</li>
+<li><a href="#c-5631b3db51">5631b3db51</a> FHIR-53381: Weaken deny-audit recording requirement</li>
+<li><a href="#c-d9792da84f">d9792da84f</a> FHIR-53178: Clarify RDF resolved-link mechanisms</li>
+<li><a href="#c-8bfe67e97e">8bfe67e97e</a> FHIR-53839: Fix FHIR code systems typo</li>
+<li><a href="#c-ef091a61a8">ef091a61a8</a> FHIR-53785: Update terminology module page text</li>
+<li><a href="#c-cc1471c328">cc1471c328</a> FHIR-44051: Update use case release note to R6</li>
+<li><a href="#c-59dc432b20">59dc432b20</a> FHIR-47208/FHIR-47216: Add R6 to defining-version table</li>
+<li><a href="#c-a183f8b894">a183f8b894</a> FHIR-55135: Fix ad-hoc workflow editorial defects</li>
+<li><a href="#c-1e65c8f868">1e65c8f868</a> FHIR-45287: Remove empty workflow Option H example</li>
+<li><a href="#c-da95959364">da95959364</a> FHIR-45287: Clarify workflow examples tab links</li></ul></nav>
+<div>
+    <article class="commit" id="c-3ffc47ef86">
+      <h2><a href="#c-3ffc47ef86">3ffc47ef86</a> <a href="https://jira.hl7.org/browse/FHIR-53852">FHIR-53852</a>: Fix THO link in ballot intro <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/3ffc47ef863e39e1f0652e8b3db6ceab10b279f4">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre>Body:\n<a href="https://jira.hl7.org/browse/FHIR-53852">FHIR-53852</a> resolved that the ballot-intro THO link for the MedicationStatement category code system should use https://terminology.hl7.org/ instead of http://terminology.fhr.org/.\n\nThis commit applies that accepted URL correction on the R6 ballot-intro page.\n\nEvidence:\n- r6htmlpages/todo/abstractions/ballot-intro.json: ballot-intro-E-001\n- r6htmlpages/todo/actions/ballot-intro.md\n- <a href="https://jira.hl7.org/browse/FHIR-53852">FHIR-53852</a>\n- source/ballot-intro.html line 129 before this change</pre></details>
+      
+            <section class="file">
+              <h3>source/ballot-intro.html <a class="pagelink" href="https://build.fhir.org/ballot-intro.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/ballot-intro.html#details">Details of Changes in this version</a></span><br>a @href "terminology.hl7.org"<br><span class="pathhint">body[1]/ul[5]/li[4]/a[2]</span></td><td><span class="del">http</span><span class="ins">https</span>://terminology.<span class="del">fhr</span><span class="ins">hl7</span>.org<span class="ins">/</span></td></tr></tbody></table>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-11a8e1531a">
+      <h2><a href="#c-11a8e1531a">11a8e1531a</a> <a href="https://jira.hl7.org/browse/FHIR-55087">FHIR-55087</a>: Spell out comparison-cda contraction <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/11a8e1531ada42eccdecbf3b907a2c119ef6ca7c">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55087">FHIR-55087</a> flags the contraction &#x27;isn&#x27;t&#x27; on the comparison-cda page and says abbreviations need to be fully spelled out.\n\nChange &#x27;It isn&#x27;t obvious&#x27; to &#x27;It is not obvious&#x27; without changing the CDA/FHIR comparison semantics.\n\nEvidence: r6htmlpages/todo/abstractions/comparison-cda.json finding comparison-cda-E-001, r6htmlpages/todo/actions/comparison-cda.md, r6htmlpages/todo/research/comparison-cda.md, Jira <a href="https://jira.hl7.org/browse/FHIR-55087">FHIR-55087</a>, and source/comparison-cda.html.</pre></details>
+      
+            <section class="file">
+              <h3>source/comparison-cda.html <a class="pagelink" href="https://build.fhir.org/comparison-cda.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/comparison-cda.html#cda">CDA Similarities and Differences</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span> to express any particular piece of clinical information. It <span class="del">isn&#x27;t</span><span class="ins">is not</span> obvious how to represent things like allergies or surgery or<span class="inline-skip">...</span></span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-800a558940">
+      <h2><a href="#c-800a558940">800a558940</a> <a href="https://jira.hl7.org/browse/FHIR-55090">FHIR-55090</a>: Remove comparison-v2 incomplete markers <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/800a55894045a51672b4e6e8770632bac64fecd3">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55090">FHIR-55090</a> flags incomplete-content markers on comparison-v2, specifically stale future-version wording and an embedded TODO on the extension registry reference.
+
+Replace the STU-era compatibility note with current forward/backward compatibility guidance and link the FHIR extension registry instead of leaving a TODO marker. This is a reader-facing documentation cleanup only.
+
+Evidence: r6htmlpages/todo/abstractions/comparison-v2.json finding comparison-v2-E-001, r6htmlpages/todo/actions/comparison-v2.md, r6htmlpages/todo/research/comparison-v2.md, and source/versions.html#f-compat.</pre></details>
+      
+            <section class="file">
+              <h3>source/comparison-v2.html <a class="pagelink" href="https://build.fhir.org/comparison-v2.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 2 attribute change(s), 1 source markup change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/comparison-v2.html#HL7 V2">HL7 V2 Interoperability Considerations</a></span><br>a @href "" -> "FHIR extension registry"<br><span class="pathhint">body[1]/p[12]/a[2]</span></td><td><span class="ins">[%extensions-location%]extension-registry.html</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/comparison-v2.html#HL7 V2">HL7 V2 Similarities and Differences</a></span><br>a @href "" -> "Forward and backward compatible rules"<br><span class="pathhint">body[1]/p[7]/a[1]</span></td><td><span class="ins">versions.html#f-compat</span></td></tr></tbody></table>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/comparison-v2.html#HL7 V2">HL7 V2 Similarities and Differences</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span>Applications are expected to ignore unexpected content or repetitions. FHIR<span class="del"> promises similar</span><span class="ins">&#x27;s</span> compatibility <span class="del">rules</span><span class="ins">guidance similarly keeps resource names and existing element names, paths, and meanings stable across compatible releases</span>. <span class="del">The</span><span class="ins">When</span> <span class="del">path</span><span class="ins">processing</span> <span class="del">to</span><span class="ins">content from a system using</span> an <span class="del">element</span><span class="ins">unknown</span> <span class="del">within</span><span class="ins">normative</span> <span class="del">a</span><span class="ins">version,</span> <span class="del">FHIR</span><span class="ins">applications</span> <span class="del">instance</span><span class="ins">should</span> <span class="del">will</span><span class="ins">ignore</span> <span class="del">remain</span><span class="ins">unexpected</span> <span class="del">unchanged in future versions. Specific rules on handling &quot;new&quot;</span><span class="ins">non-modifier</span> elements <span class="del">(ignoring,</span><span class="ins">and</span> <span class="del">checking</span><span class="ins">other</span> <span class="del">for</span><span class="ins">unrecognized</span> <span class="del">&quot;must</span><span class="ins">content</span> <span class="del">understand&quot;</span><span class="ins">where</span> <span class="del">indicators,</span><span class="ins">safe;</span> <span class="del">etc.)</span><span class="ins">see</span> <span class="del">will</span><span class="ins">Forward</span> <span class="del">be</span><span class="ins">and</span> <span class="del">developed</span><span class="ins">backward</span> <span class="del">during</span><span class="ins">compatible</span> <span class="del">the STU period</span><span class="ins">rules</span>.</span></div></div>
+<h4>Source-only markup changes</h4><table class="semantic"><thead><tr><th>Source markup</th><th>Diff</th></tr></thead><tbody><tr><td>macro extensions-location #1</td><td><span class="ins">extensions-location</span></td></tr></tbody></table>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-0e9b08b28a">
+      <h2><a href="#c-0e9b08b28a">0e9b08b28a</a> <a href="https://jira.hl7.org/browse/FHIR-55089">FHIR-55089</a>: Spell out comparison-v2 contraction <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/0e9b08b28ae78646433897f4f72cce43acf5ceff">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55089">FHIR-55089</a> flags a spelling/abbreviation issue on comparison-v2 and specifically identifies the contraction &quot;doesn&#x27;t&quot;.
+
+Replace the contraction with &quot;does not&quot; while leaving the surrounding HL7 V2 mapping guidance unchanged.
+
+Evidence: r6htmlpages/todo/abstractions/comparison-v2.json finding comparison-v2-E-002, r6htmlpages/todo/actions/comparison-v2.md, r6htmlpages/todo/research/comparison-v2.md, and source/comparison-v2.html.</pre></details>
+      
+            <section class="file">
+              <h3>source/comparison-v2.html <a class="pagelink" href="https://build.fhir.org/comparison-v2.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/comparison-v2.html#HL7 V2">HL7 V2 Interoperability Considerations</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span>, an XCN containing just a name (|^Smith^John|) <span class="del">doesn&#x27;t</span><span class="ins">does not</span> contain enough information to discern the physician from any other<span class="inline-skip">...</span></span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-201888bdf4">
+      <h2><a href="#c-201888bdf4">201888bdf4</a> <a href="https://jira.hl7.org/browse/FHIR-55681">FHIR-55681</a>: Fix RatioRange mapping heading <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/201888bdf4875abb1430f8b27703830ba3c8a14b">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55681">FHIR-55681</a> reports that RatioRange datatype sections are visibly labelled as Ratio. The same defect exists on datatypes-mappings.html: the anchors and dtmappings macro are for RatioRange, but the h3 heading says Ratio.
+
+Update the mappings-page heading to RatioRange so the visible section label matches the anchors, link row, and mapping macro.
+
+Evidence: r6htmlpages/todo/abstractions/datatypes-mappings.json finding datatypes-mappings-E-002, r6htmlpages/todo/actions/datatypes-mappings.md, r6htmlpages/todo/research/datatypes-mappings.md, <a href="https://jira.hl7.org/browse/FHIR-55681">FHIR-55681</a>, and source/datatypes-mappings.html RatioRange section.</pre></details>
+      
+            <section class="file">
+              <h3>source/datatypes-mappings.html <a class="pagelink" href="https://build.fhir.org/datatypes-mappings.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 1 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/datatypes-mappings.html#ratiorange">RatioRange</a></span><br>h3 @style "" -> "RatioRange"<br><span class="pathhint">body[1]/h3[10]</span></td><td><span class="ins">margin-bottom: 1px</span></td></tr></tbody></table>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/datatypes-mappings.html#ratiorange">RatioRange</a></span></div><h4>Change 1: h3 text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="del">Ratio</span><span class="ins">RatioRange</span></span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-6cce1c5b4b">
+      <h2><a href="#c-6cce1c5b4b">6cce1c5b4b</a> <a href="https://jira.hl7.org/browse/FHIR-54523">FHIR-54523</a>: Finish dosage example corrections <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/6cce1c5b4bcb3d3e61f5f4bbf845f5701ccdb6e3">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-54523">FHIR-54523</a> corrected mismatches between the dosage example text, YAML-style structure, JSON, and XML for Examples 1-3.
+
+Current source already has the post-ballot JSON/XML and Example 2 fixes, but Example 1&#x27;s YAML-style structure still says doseQuantity 10 mg while the medication and corrected JSON/XML use 2.5 mg. Example 3&#x27;s safety doseLimit also omits the mandatory DosageSafety.doseLimit.scope in YAML, JSON, and XML.
+
+Update Example 1&#x27;s YAML dose to 2.5 mg and add scope=period to the Example 3 safety limit across the displayed formats.
+
+Evidence: r6htmlpages/todo/abstractions/dosage-examples.json finding dosage-examples-H-002, r6htmlpages/todo/actions/dosage-examples.md, r6htmlpages/todo/research/dosage-examples.md, Jira <a href="https://jira.hl7.org/browse/FHIR-54523">FHIR-54523</a>, source/dosage-examples.html Examples 1 and 3, source/datatypes/dosagesafety.xml showing DosageSafety.doseLimit.scope is 1..1, and commit 074fad2f3edd694c8c41bc7e8280691b040063c8.</pre></details>
+      
+            <section class="file">
+              <h3>source/dosage-examples.html <a class="pagelink" href="https://build.fhir.org/dosage-examples.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">4 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/dosage-examples.html">Example 1 : Nice simple case - a single dosage</a></span></div><h4>Change 1: preformatted text</h4><div class="unified-diff code"><div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">MedicationRequest</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">  medication </span></div>
+<div class="diff-skip">...</div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">            periodUnit: d</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">        doseAndRate</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">          doseQuantity: <span class="chg-old">10</span> mg</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">          doseQuantity: <span class="chg-new">2.5</span> mg</span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/dosage-examples.html#ui-id-17">Example 3 : Tapered dose, with some interlaced dosages</a></span></div><h4>Change 2: preformatted text</h4><div class="unified-diff code"><div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">MedicationRequest</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">  medication </span></div>
+<div class="diff-skip">...</div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">      doseLimit</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">        valueInteger: 2</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">        Period: 6 months</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">        scope: period</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">        period: 6 months</span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/dosage-examples.html#ui-id-17">Example 3 : Tapered dose, with some interlaced dosages</a></span></div><h4>Change 3: JSON example</h4><div class="unified-diff code"><div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">{</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">  &quot;resourceType&quot;: &quot;MedicationRequest&quot;,</span></div>
+<div class="diff-skip">...</div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">        {</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">          &quot;valueInteger&quot;: 2,</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">          &quot;scope&quot;: &quot;period&quot;,</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">          &quot;period&quot;: {</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">            &quot;value&quot;: 6,</span></div>
+<div class="diff-skip">...</div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">  }</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">}</span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/dosage-examples.html#ui-id-17">Example 3 : Tapered dose, with some interlaced dosages</a></span></div><h4>Change 4: XML example</h4><div class="unified-diff code"><div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">&lt;MedicationRequest xmlns=&quot;http://hl7.org/fhir&quot;&gt;</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">  &lt;medication&gt;</span></div>
+<div class="diff-skip">...</div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">      &lt;doseLimit&gt;</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">        &lt;valueInteger value=&quot;2&quot;/&gt;</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">        &lt;scope value=&quot;period&quot;/&gt;</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">        &lt;period&gt;</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">          &lt;value value=&quot;6&quot;/&gt;</span></div>
+<div class="diff-skip">...</div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">  &lt;/dosageInstruction&gt;</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">&lt;/MedicationRequest&gt;</span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-f5b3d99172">
+      <h2><a href="#c-f5b3d99172">f5b3d99172</a> <a href="https://jira.hl7.org/browse/FHIR-51540">FHIR-51540</a>: Update stale dosage instruction wording <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/f5b3d99172608b61cae0cd7cb20a5ea4109dc6e3">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-51540">FHIR-51540</a> changed MedicationRequest, MedicationDispense, and MedicationStatement dosageInstruction from repeating Dosage entries to a single DosageDetails element for R6.
+
+Two related definitions still described complex or tapering regimens as multiple dosageInstruction lines or multiple dosage instructions. Update MedicationRequest.effectiveTiming and MedicationDispense.dosageInstruction to refer to DosageDetails steps/components instead of multiple dosageInstruction instances.
+
+Evidence: r6htmlpages/todo/abstractions/dosage.json finding dosage-H-001, r6htmlpages/todo/actions/dosage.md, r6htmlpages/todo/research/dosage.md, Jira <a href="https://jira.hl7.org/browse/FHIR-51540">FHIR-51540</a>, source/dosage.html R6 balloter note, source/medicationrequest/structuredefinition-MedicationRequest.xml, source/medicationdispense/structuredefinition-MedicationDispense.xml, and PR <a href="https://github.com/HL7/fhir/issues/3974">HL7/fhir#3974</a>.</pre></details>
+      
+            <section class="file">
+              <h3>source/medicationdispense/structuredefinition-MedicationDispense.xml <span class="kind">StructureDefinition</span> <span class="summary">1 field change(s)</span></h3>
+              <table class="semantic"><thead><tr><th>Element</th><th>Field</th><th>Diff</th></tr></thead><tbody><tr><td>MedicationDispense.dosageInstruction</td><td>comment</td><td><span class="inline-skip">...</span>to change over the entire administration period (e.g. <span class="del">Tapering</span><span class="ins">tapering</span> dose prescriptions), <span class="del">multiple</span><span class="ins">the</span> <span class="del">instances</span><span class="ins">dosageInstruction</span> <span class="del">of</span><span class="ins">can</span> <span class="del">dosage</span><span class="ins">use</span> <span class="del">instructions</span><span class="ins">DosageDetails.step</span> <span class="del">will</span><span class="ins">and</span> <span class="del">need to be supplied</span><span class="ins">DosageDetails.step.component</span> to convey the different doses/rates.The pharmacist reviews <span class="inline-skip">...</span></td></tr></tbody></table>
+            </section>
+            
+            <section class="file">
+              <h3>source/medicationrequest/structuredefinition-MedicationRequest.xml <span class="kind">StructureDefinition</span> <span class="summary">1 field change(s)</span></h3>
+              <table class="semantic"><thead><tr><th>Element</th><th>Field</th><th>Diff</th></tr></thead><tbody><tr><td>MedicationRequest.effectiveTiming[x]</td><td>definition</td><td>The period over which the medication is to be taken. Can be specified as a duration or a range. Where <span class="del">there</span><span class="ins">dosageInstruction</span> <span class="del">are</span><span class="ins">represents</span> multiple <span class="del">dosageInstruction lines</span><span class="ins">steps</span> (for example, tapering doses), this is the earliest <span class="ins">start </span>date and the latest end date of the <span class="del">dosageInstructions</span><span class="ins">dosageInstruction</span>.</td></tr></tbody></table>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-afcf5c93cc">
+      <h2><a href="#c-afcf5c93cc">afcf5c93cc</a> <a href="https://jira.hl7.org/browse/FHIR-54557">FHIR-54557</a>: Clarify DosageSafety levels <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/afcf5c93cc9e7989999638adc89652a8a1978e87">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-54557">FHIR-54557</a> asks the DosageDetails section to clarify how safety elements at component, step, and whole-dosage levels relate.
+
+Add the approved guidance that safety applies at the level where it appears, that higher-level safety may aggregate lower-level safety or express non-aggregate limits such as lifetime limits, and that a single-step dosage uses DosageDetails.safety rather than DosageDetails.step.safety.
+
+Evidence: r6htmlpages/todo/abstractions/dosage.json finding dosage-H-003, r6htmlpages/todo/actions/dosage.md, r6htmlpages/todo/research/dosage.md, Jira <a href="https://jira.hl7.org/browse/FHIR-54557">FHIR-54557</a>, source/dosage.html DosageDetails section, and source/datatypes/dosagedetails.xml invariant no-safety-on-simple.</pre></details>
+      
+            <section class="file">
+              <h3>source/dosage.html <a class="pagelink" href="https://build.fhir.org/dosage.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 5 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/dosage.html#DosageDetails">DosageDetails</a></span><br>a @href "modifier extensions" -> ""<br><span class="pathhint">body[1]/p[13]/a[1]</span></td><td><span class="del">extensibility.html#modifier</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/dosage.html#DosageDetails">DosageDetails</a></span><br>a @href "Timing" -> "modifier extensions"<br><span class="pathhint">body[1]/p[14]/a[1]</span></td><td><span class="del">datatypes</span><span class="ins">extensibility</span>.html#<span class="del">Timing</span><span class="ins">modifier</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/dosage.html#DosageDetails">DosageDetails</a></span><br>a @href "" -> "Timing"<br><span class="pathhint">body[1]/p[15]/a[1]</span></td><td><span class="ins">datatypes.html#Timing</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/dosage.html#dosage">Dosage</a></span><br>a @href "modifier extensions" -> ""<br><span class="pathhint">body[1]/p[20]/a[1]</span></td><td><span class="del">extensibility.html#modifier</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/dosage.html#dosage">Dosage</a></span><br>a @href "" -> "modifier extensions"<br><span class="pathhint">body[1]/p[21]/a[1]</span></td><td><span class="ins">extensibility.html#modifier</span></td></tr></tbody></table>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/dosage.html#DosageDetails">DosageDetails</a></span></div><h4>Change 1</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="ins">The safety elements are used to apply safety considerations to the same level where they appear: DosageDetails.step.component.safety represents safety considerations for each individual component, DosageDetails.step.safety represents safety considerations for all components in the step, and DosageDetails.safety represents safety considerations for the entire dosage. Higher-level safety elements may aggregate lower-level safety elements, or may present considerations that are not directly an aggregation of those lower-level safety elements, for example, a lifetime limit. If there is one single step, DosageDetails.safety SHALL be used, and DosageDetails.step.safety SHALL NOT be populated.</span></span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-5b2235f61f">
+      <h2><a href="#c-5b2235f61f">5b2235f61f</a> <a href="https://jira.hl7.org/browse/FHIR-53791">FHIR-53791</a>: Fix FHIRPath Patch grammar <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/5b2235f61f3d7cf321e4453eaab42574ce4a6708">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53791">FHIR-53791</a> tracks the grammar defect in the FHIRPath Patch base rules: &quot;Servers SHALL return an error if the outcome of the patch operation is a not a valid resource&quot;.
+
+Remove the extra article so the normative rule reads &quot;is not a valid resource&quot;.
+
+Evidence: r6htmlpages/todo/abstractions/fhirpatch.json finding fhirpatch-E-001, r6htmlpages/todo/actions/fhirpatch.md, r6htmlpages/todo/research/fhirpatch.md, Jira <a href="https://jira.hl7.org/browse/FHIR-53791">FHIR-53791</a>, and source/fhirpatch.html base rules.</pre></details>
+      
+            <section class="file">
+              <h3>source/fhirpatch.html <a class="pagelink" href="https://build.fhir.org/fhirpatch.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/fhirpatch.html#operations">Operations</a></span></div><h4>Change 1: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">Servers SHALL return an error if the outcome of the patch operation is <span class="del">a </span>not a valid resource</span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-f61797e06c">
+      <h2><a href="#c-f61797e06c">f61797e06c</a> <a href="https://jira.hl7.org/browse/FHIR-50460">FHIR-50460</a>: Define NE flag in formats legend <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/f61797e06c2dc51a9140b696447d1ae27b771e4b">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-50460">FHIR-50460</a> identifies that formats.html still references the NE flag while the Key to Flags no longer defines it. FHIR-I resolved this as a rendering issue for elements such as Element.id, Resource.id, and Extension.url that cannot have extensions or an id.
+
+Restore an NE entry in the flag legend and align the note to say that id and extensions are excluded where NE appears. The publisher-side display work remains tracked by <a href="https://github.com/HL7/fhir-ig-publisher/issues/1293">HL7/fhir-ig-publisher#1293</a>.
+
+Evidence: r6htmlpages/todo/abstractions/formats.json finding formats-E-001, r6htmlpages/todo/actions/formats.md, r6htmlpages/todo/research/formats.md, Jira <a href="https://jira.hl7.org/browse/FHIR-50460">FHIR-50460</a>, Confluence page 453902815, and source/formats.html Key to Flags.</pre></details>
+      
+            <section class="file">
+              <h3>source/formats.html <a class="pagelink" href="https://build.fhir.org/formats.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s), 12 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @style "D" -> "N"<br><span class="pathhint">body[1]/ul[3]/li[10]/a[1]</span></td><td>padding-left: 3px; padding-right: 3px; border: 1px grey solid; font-weight: bold; color: black; background-color: #<span class="del">efefef</span><span class="ins">e6ffe6</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "" -> "D"<br><span class="pathhint">body[1]/ul[3]/li[11]/a[1]</span></td><td><span class="ins">versions.html#std-process</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @style "" -> "D"<br><span class="pathhint">body[1]/ul[3]/li[11]/a[1]</span></td><td><span class="ins">padding-left: 3px; padding-right: 3px; border: 1px grey solid; font-weight: bold; color: black; background-color: #efefef</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "" -> "standards status of Draft"<br><span class="pathhint">body[1]/ul[3]/li[11]/a[2]</span></td><td><span class="ins">versions.html#std-process</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "Abstract Type" -> ""<br><span class="pathhint">body[1]/ul[3]/li[6]/a[1]</span></td><td><span class="del">uml.html#abstract</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "Interface Definition" -> "Abstract Type"<br><span class="pathhint">body[1]/ul[3]/li[7]/a[1]</span></td><td>uml.html#<span class="del">interface</span><span class="ins">abstract</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "TU" -> "Interface Definition"<br><span class="pathhint">body[1]/ul[3]/li[8]/a[1]</span></td><td><span class="del">versions</span><span class="ins">uml</span>.html#<span class="del">std-process</span><span class="ins">interface</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @style "TU" -> ""<br><span class="pathhint">body[1]/ul[3]/li[8]/a[1]</span></td><td><span class="del">padding-left: 3px; padding-right: 3px; border: 1px grey solid; font-weight: bold; color: black; background-color: #ffe6e6</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "standards status of Trial Use" -> ""<br><span class="pathhint">body[1]/ul[3]/li[8]/a[2]</span></td><td><span class="del">versions.html#std-process</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "Mixed Normative content" -> ""<br><span class="pathhint">body[1]/ul[3]/li[8]/a[3]</span></td><td><span class="del">versions.html#std-process</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @style "N" -> "TU"<br><span class="pathhint">body[1]/ul[3]/li[9]/a[1]</span></td><td>padding-left: 3px; padding-right: 3px; border: 1px grey solid; font-weight: bold; color: black; background-color: #<span class="del">e6ffe6</span><span class="ins">ffe6e6</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "" -> "Mixed Normative content"<br><span class="pathhint">body[1]/ul[3]/li[9]/a[3]</span></td><td><span class="ins">versions.html#std-process</span></td></tr></tbody></table>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/formats.html#table">Logical table</a></span></div><h4>Change 1</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="ins">NE: This element cannot have extensions or an id (some infrastructural elements only)</span></span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/formats.html#table">Logical table</a></span></div><h4>Change 2: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">Any of the elements may have an id attribute to serve as the target of an internal reference<span class="ins"> and may have extensions, except where the flag NE appears</span>. The id attribute is not shown in this format<span class="del">.</span><span class="ins">,</span> <span class="del">Extensions</span><span class="ins">and extensions</span> are not always shown<span class="del">, but may appear except where the flag NE appears</span></span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-a22c41dfea">
+      <h2><a href="#c-a22c41dfea">a22c41dfea</a> <a href="https://jira.hl7.org/browse/FHIR-55108">FHIR-55108</a>: Clean up integrated example spelling <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/a22c41dfea1a9ab217d20603e1fbe52879df27ed">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55108">FHIR-55108</a> reports spelling and abbreviation issues on integrated-examples.html and specifically flags &quot;didn&#x27;t&quot;.
+
+Spell out &quot;did not&quot; and fix nearby visible typos in table headings and clinical example text: specializm, presciber, Antiobiotic, mediatinum, and Celsius1.
+
+Evidence: r6htmlpages/todo/abstractions/integrated-examples.json finding integrated-examples-E-001, r6htmlpages/todo/actions/integrated-examples.md, r6htmlpages/todo/research/integrated-examples.md, Jira <a href="https://jira.hl7.org/browse/FHIR-55108">FHIR-55108</a>, and source/integrated-examples.html.</pre></details>
+      
+            <section class="file">
+              <h3>source/integrated-examples.html <a class="pagelink" href="https://build.fhir.org/integrated-examples.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">5 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/integrated-examples.html">Patient case 1</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span>stage non-small cell lung cancer. Fortunately, the tumor <span class="del">didn&#x27;t</span><span class="ins">did not</span> spread to other parts of the body. Tumor type <span class="inline-skip">...</span></span></div></div>
+<h4>Change 2: changed table cells</h4><div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/integrated-examples.html">Patient contact information</a></span><span><b>Table:</b> Intakes</span><span><b>Columns:</b> intake date | surgery date | practitioner | specialism | diagnose | procedure | care plan | surgery code | SNOMED CT code | related encounter</span><span><b>Row:</b> intake date</span><span class="pathhint">body[1]/table[2]</span></div><table class="semantic"><thead><tr><th>Cell</th><th>Diff</th></tr></thead><tbody><tr><td>Cell 4</td><td><span class="del">specializm</span><span class="ins">specialism</span></td></tr></tbody></table>
+<h4>Change 3: changed table cells</h4><div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/integrated-examples.html">Patient contact information</a></span><span><b>Table:</b> Device</span><span><b>Columns:</b> device | hospital/home | dose | admission route | start date | prescriber | SNOMED CT code</span><span><b>Row:</b> device</span><span class="pathhint">body[1]/table[3]</span></div><table class="semantic"><thead><tr><th>Cell</th><th>Diff</th></tr></thead><tbody><tr><td>Cell 6</td><td><span class="del">presciber</span><span class="ins">prescriber</span></td></tr></tbody></table>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/integrated-examples.html">Anamnese</a></span></div><h4>Change 4: text text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="del">Antiobiotic</span><span class="ins">Antibiotic</span> policy with retropharyngeal abscess with prolapse to the <span class="del">mediatinum</span><span class="ins">mediastinum</span>. No surgical possibility to fully drain the <span class="del">mediatinum</span><span class="ins">mediastinum</span>.</span></div></div>
+<h4>Change 5: changed table cells</h4><div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/integrated-examples.html">Patient contact information</a></span><span><b>Table:</b> Observations</span><span><b>Columns:</b> practitioner | date | observation | value | status | SNOMED CT code</span><span><b>Row:</b> A. Bronsig</span><span class="pathhint">body[1]/table[7]</span></div><table class="semantic"><thead><tr><th>Cell</th><th>Diff</th></tr></thead><tbody><tr><td>Cell 4</td><td>39 degrees <span class="del">Celsius1</span><span class="ins">Celsius</span></td></tr></tbody></table>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-e633c0d706">
+      <h2><a href="#c-e633c0d706">e633c0d706</a> <a href="https://jira.hl7.org/browse/FHIR-44925">FHIR-44925</a>: Add FHIR trademark examples <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/e633c0d7060a016007e895bbdad72781032933ce">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-44925">FHIR-44925</a> was resolved persuasive by FHIR-I on 2025-12-15 to add examples explaining trademark-use and non-trademark-use cases on license.html#trademark. The linked Zulip discussion identified concrete examples including &#x27;Introduction to FHIR&#x27;, &#x27;FHIRing on All Cylinders&#x27;, website/product names, hostnames, and descriptive compatibility wording.
+
+Add a compact examples list under the FHIR Trademark section, keeping the examples tied to the existing written-permission, registered-symbol, and non-endorsement guidance.
+
+Evidence: <a href="https://jira.hl7.org/browse/FHIR-44925">FHIR-44925</a>, FHIR Infrastructure minutes page 413043627, Zulip #implementers topic &#x27;Trademark question about text to include&#x27;, r6htmlpages/todo/abstractions/license.json finding license-H-002, r6htmlpages/todo/actions/license.md, and r6htmlpages/todo/research/license.md.</pre></details>
+      
+            <section class="file">
+              <h3>source/license.html <a class="pagelink" href="https://build.fhir.org/license.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 4 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/license.html#trademark">FHIR Trademark</a></span><br>a @href "HL7 International website" -> ""<br><span class="pathhint">body[1]/p[8]/a[1]</span></td><td><span class="del">http://www.hl7.org/legal/trademarks.cfm</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/license.html#trademark">FHIR Trademark</a></span><br>a @href "HL7trademarks@HL7.org" -> ""<br><span class="pathhint">body[1]/p[8]/a[2]</span></td><td><span class="del">mailto:HL7trademarks@HL7.org</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/license.html#trademark">FHIR Trademark</a></span><br>a @href "" -> "HL7 International website"<br><span class="pathhint">body[1]/p[9]/a[1]</span></td><td><span class="ins">http://www.hl7.org/legal/trademarks.cfm</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/license.html#trademark">FHIR Trademark</a></span><br>a @href "" -> "HL7trademarks@HL7.org"<br><span class="pathhint">body[1]/p[9]/a[2]</span></td><td><span class="ins">mailto:HL7trademarks@HL7.org</span></td></tr></tbody></table>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/license.html#trademark">FHIR Trademark</a></span></div><h4>Change 1</h4><div class="unified-diff text"><div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content"></span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">Examples:</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">&quot;Introduction to FHIR&quot; uses FHIR to refer to the HL7 FHIR specification and is allowed as a reference to the standard, provided the trademark notice and prominence guidance above are followed.</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">&quot;FHIRing on All Cylinders&quot; uses FHIR as part of another title rather than only referring to the standard; obtain written permission or choose a different title.</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">&quot;CompanyX&#x27;s FHIR Products&quot; or the hostname &quot;companyx-fhir-products&quot; uses FHIR as part of a website, product, service, or domain name; obtain written permission.</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">&quot;CompanyX&#x27;s Products for FHIR&quot; can describe compatibility with the FHIR standard if it is not used as a product, service, event, or domain name and does not imply HL7 endorsement.</span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-ffeb0dd846">
+      <h2><a href="#c-ffeb0dd846">ffeb0dd846</a> <a href="https://jira.hl7.org/browse/FHIR-53725">FHIR-53725</a>: Remove broken Linkage link from managing <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/ffeb0dd84662b4c394e323986252f0be7b16f22f">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53725">FHIR-53725</a> reports that the Linkage resource link moved out of core to the PC incubator but currently resolves to a broken build.fhir.org URL. The same PC incubator Linkage target appears in managing.html and still returns HTTP 404 as of 2026-05-21.
+
+Remove the broken href from the managing resource identity guidance while preserving the Linkage text until a live incubator target exists.
+
+Evidence: <a href="https://jira.hl7.org/browse/FHIR-53725">FHIR-53725</a>, <a href="https://jira.hl7.org/browse/FHIR-54090">FHIR-54090</a>, r6htmlpages/todo/abstractions/managing.json finding managing-E-001, r6htmlpages/todo/actions/managing.md, r6htmlpages/todo/research/managing.md, and live HEAD check of https://build.fhir.org/ig/HL7/pc-incubator/StructureDefinition-Linkage.html.</pre></details>
+      
+            <section class="file">
+              <h3>source/managing.html <a class="pagelink" href="https://build.fhir.org/managing.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/managing.html#registries">Managing shared entities</a></span><br>a @href "Linkage" -> ""<br><span class="pathhint">body[1]/ul[2]/li[3]/a[3]</span></td><td><span class="del">https://build.fhir.org/ig/HL7/pc-incubator/StructureDefinition-Linkage.html</span></td></tr></tbody></table>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-0c1a665ae4">
+      <h2><a href="#c-0c1a665ae4">0c1a665ae4</a> <a href="https://jira.hl7.org/browse/FHIR-51822">FHIR-51822</a>: Fix RelatedArtifact heading levels <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/0c1a665ae4095eaa4832f89e4464f8f935404eb1">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-51822">FHIR-51822</a> explicitly reports skipped heading levels in metadatatypes.html where RelatedArtifact subheadings use h4 directly below the RelatedArtifact h2, producing spurious generated section numbering.
+
+Change the RelatedArtifact interpretation and usage-guidance subheadings from h4 to h3 while preserving the existing anchors.
+
+Evidence: r6htmlpages/todo/abstractions/metadatatypes.json finding metadatatypes-E-001, r6htmlpages/todo/actions/metadatatypes.md, r6htmlpages/todo/research/metadatatypes.md, <a href="https://jira.hl7.org/browse/FHIR-51822">FHIR-51822</a>, and Zulip #committers topic &#x27;Skipped heading levels&#x27;.</pre></details>
+      
+            <section class="file">
+              <h3>source/metadatatypes.html <a class="pagelink" href="https://build.fhir.org/metadatatypes.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 tag change(s)</span></h3>
+              <h4>Element/tag changes</h4><table class="semantic"><thead><tr><th>HTML node</th><th>Diff</th></tr></thead><tbody><tr><td>node &quot;Guidance on RelatedArtifact Usage&quot; #1</td><td><span class="del">h4</span><span class="ins">h3</span></td></tr>
+<tr><td>node &quot;Interpretation of RelatedArtifact in different contexts&quot; #1</td><td><span class="del">h4</span><span class="ins">h3</span></td></tr></tbody></table>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-d88f884254">
+      <h2><a href="#c-d88f884254">d88f884254</a> <a href="https://jira.hl7.org/browse/FHIR-55115">FHIR-55115</a>: Refresh operation request body-site example <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/d88f884254c5a877c1ca4b8b47e4effae1e00c0c">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55115">FHIR-55115</a> flags op-example-request.html for rendered incomplete content, specifically the visible todo comment in the embedded ValueSet example. The same example also retained stale body-site terminology text that <a href="https://jira.hl7.org/browse/FHIR-3193">FHIR-3193</a> identified historically: it described Clinical finding codes while referencing an anatomical/body-site hierarchy.
+
+Replace the stale inline ValueSet details with a current minimal body-site example: use ValueSet.url rather than an invalid identifier shortcut, use the current SNOMEDCTBodyStructures name/title shape, use contact.telecom, describe the current 442083009 body-site basis, set active/experimental consistently with the source body-site ValueSet, and remove the rendered todo comments.
+
+Evidence: <a href="https://jira.hl7.org/browse/FHIR-55115">FHIR-55115</a>, <a href="https://jira.hl7.org/browse/FHIR-3193">FHIR-3193</a>, r6htmlpages/todo/abstractions/op-example-request.json finding op-example-request-H-002, r6htmlpages/todo/actions/op-example-request.md, r6htmlpages/todo/research/op-example-request.md, source/op-example-request.html, and source/bodystructure/valueset-body-site.xml.</pre></details>
+      
+            <section class="file">
+              <h3>source/op-example-request.html <a class="pagelink" href="https://build.fhir.org/op-example-request.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/op-example-request.html#soa">Operation Request Example</a></span></div><h4>Change 1: preformatted text</h4><div class="unified-diff code"><div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">POST [base]/ValueSet/$expand HTTP/1.1</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">Content-Type: application/fhir+xml</span></div>
+<div class="diff-skip">...</div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">          &lt;div xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;&lt;!-- Snipped for brevity --&gt;&lt;/div&gt;</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">        &lt;/text&gt;</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">        &lt;identifier value=&quot;http://hl7.org/fhir/ValueSet/body-site&quot;/&gt;</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">        &lt;name value=&quot;SNOMED CT Body Structures&quot;/&gt;</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">        &lt;url value=&quot;http://hl7.org/fhir/ValueSet/body-site&quot;/&gt;</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">        &lt;name value=&quot;SNOMEDCTBodyStructures&quot;/&gt;</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">        &lt;title value=&quot;SNOMED CT Body Structures&quot;/&gt;</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">        &lt;publisher value=&quot;FHIR Project team&quot;/&gt;</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">        &lt;telecom&gt;</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">          &lt;system value=&quot;url&quot;/&gt;</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">          &lt;value value=&quot;http://hl7.org/fhir&quot;/&gt;</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">        &lt;/telecom&gt;</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">        &lt;description value=&quot;This value set includes all the &amp;quot;Clinical finding&amp;quot; SNOMED CT codes (i.e., codes</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">         with an is-a relationship with 91723000: Anatomical structure)&quot;/&gt;</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">        &lt;status value=&quot;draft&quot;/&gt;</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">        &lt;contact&gt;</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">          &lt;telecom&gt;</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">            &lt;system value=&quot;url&quot;/&gt;</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">            &lt;value value=&quot;http://hl7.org/fhir&quot;/&gt;</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">          &lt;/telecom&gt;</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">        &lt;/contact&gt;</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">        &lt;description value=&quot;This value set includes all codes from SNOMED CT where concept is-a 442083009 (Anatomical or acquired body site (body structure)).&quot;/&gt;</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">        &lt;status value=&quot;active&quot;/&gt;</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">        &lt;experimental value=&quot;true&quot;/&gt;</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">        &lt;compose&gt;</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">          &lt;include&gt;&lt;!--   all the descendants of clinical finding, not include itself   --&gt;</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">          &lt;include&gt;</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">            &lt;system value=&quot;http://snomed.info/sct&quot;/&gt;</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">            &lt;filter&gt;&lt;!--   todo: work this over. what this means is any concepts where they have is-a with 91723000.</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">               how should this be done?   --&gt;</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">            &lt;filter&gt;</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">              &lt;property value=&quot;concept&quot;/&gt;</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">              &lt;op value=&quot;is-a&quot;/&gt;</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">              &lt;value value=&quot;<span class="chg-old">91723000</span>&quot;/&gt;</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">              &lt;value value=&quot;<span class="chg-new">442083009</span>&quot;/&gt;</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">            &lt;/filter&gt;</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">          &lt;/include&gt;</span></div>
+<div class="diff-skip">...</div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">  &lt;/parameter&gt;</span></div>
+<div class="diff-line ctx"><span class="diff-prefix"> </span><span class="diff-content">&lt;/Parameters&gt;</span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-22813d20c8">
+      <h2><a href="#c-22813d20c8">22813d20c8</a> <a href="https://jira.hl7.org/browse/FHIR-56007">FHIR-56007</a>: Clarify zero-output operation responses <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/22813d20c87003046af4e791249f802fbca974f7">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-56007">FHIR-56007</a> resolved that successful operations with no out parameters have two permitted response shapes: an empty body or an empty Parameters resource. The current operations page only described omitting the body, and the response section did not state the zero-out-parameter case.
+
+Update both the execution and response sections to state that a successful operation with no out parameters may return either an empty body or an empty Parameters resource. This keeps failure responses separate from the existing OperationOutcome guidance.
+
+Evidence: <a href="https://jira.hl7.org/browse/FHIR-56007">FHIR-56007</a>, r6htmlpages/todo/abstractions/operations.json finding operations-H-003, r6htmlpages/todo/actions/operations.md, r6htmlpages/todo/research/operations.md, and source/operations.html execution/response sections.</pre></details>
+      
+            <section class="file">
+              <h3>source/operations.html <a class="pagelink" href="https://build.fhir.org/operations.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/operations.html#executing">Executing an Operation</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span>return value, with no wrapping Parameters resource. If there <span class="del">is</span><span class="ins">are</span> zero output parameters <span class="del">(possibly</span><span class="ins">for</span> <span class="del">because</span><span class="ins">a</span> <span class="del">the</span><span class="ins">successful</span> operation<span class="del"> failed),</span><span class="ins">,</span> then the <span class="del">resource can be omitted, and the</span><span class="ins">response</span> body <span class="del">will</span><span class="ins">MAY</span> be empty<span class="ins"> or MAY be an empty Parameters resource</span>.</span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/operations.html#response">Operation Response</a></span></div><h4>Change 2: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">In general, an operation response uses the same Parameters format whether there is only one or there are multiple named out parameters.<span class="ins"> If there are no out parameters for a successful operation, the response body MAY be empty or MAY be an empty Parameters resource.</span></span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-787beb648c">
+      <h2><a href="#c-787beb648c">787beb648c</a> <a href="https://jira.hl7.org/browse/FHIR-45277">FHIR-45277</a>: Fix operations output typo <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/787beb648c6221a1b0be9262c6ccf69a66b4251a">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-45277">FHIR-45277</a> reports that operations.html says &#x27;ne or more output parameters&#x27; where it should say &#x27;one or more output parameters&#x27;. <a href="https://jira.hl7.org/browse/FHIR-56007">FHIR-56007</a> also notes the same technical correction while discussing zero-output responses.
+
+Apply the existing typo correction in the operation completion paragraph.
+
+Evidence: <a href="https://jira.hl7.org/browse/FHIR-45277">FHIR-45277</a>, <a href="https://jira.hl7.org/browse/FHIR-56007">FHIR-56007</a>, r6htmlpages/todo/abstractions/operations.json finding operations-E-002, r6htmlpages/todo/actions/operations.md, r6htmlpages/todo/research/operations.md, and source/operations.html operation completion paragraph.</pre></details>
+      
+            <section class="file">
+              <h3>source/operations.html <a class="pagelink" href="https://build.fhir.org/operations.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/operations.html#executing">Executing an Operation</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span>performing the operation, and optionally another Parameters resource, containing <span class="del">ne</span><span class="ins">one</span> or more output parameters. If there is a single <span class="inline-skip">...</span></span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-b2c0e36b2b">
+      <h2><a href="#c-b2c0e36b2b">b2c0e36b2b</a> <a href="https://jira.hl7.org/browse/FHIR-55117">FHIR-55117</a>: Fix architects overview spelling <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/b2c0e36b2bfe9c8b7d9a3aa8ad68e26dd09d8b2c">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55117">FHIR-55117</a> reports a spelling issue on overview-arch.html: &#x27;managable&#x27;. A similar typo issue, <a href="https://jira.hl7.org/browse/FHIR-50596">FHIR-50596</a>, was found persuasive elsewhere, and this page still contains the misspelling in the resource organization discussion.
+
+Change &#x27;managable&#x27; to &#x27;manageable&#x27;.
+
+Evidence: <a href="https://jira.hl7.org/browse/FHIR-55117">FHIR-55117</a>, <a href="https://jira.hl7.org/browse/FHIR-50596">FHIR-50596</a>, r6htmlpages/todo/abstractions/overview-arch.json finding overview-arch-E-001, r6htmlpages/todo/actions/overview-arch.md, r6htmlpages/todo/research/overview-arch.md, and source/overview-arch.html.</pre></details>
+      
+            <section class="file">
+              <h3>source/overview-arch.html <a class="pagelink" href="https://build.fhir.org/overview-arch.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/overview-arch.html#organizing">Organizing FHIR Resources</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span> FHIR resources decomposes the healthcare domain into smaller, more <span class="del">managable</span><span class="ins">manageable</span> sub-domains or information model snippets. With FHIR, each<span class="inline-skip">...</span></span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-b362a511f4">
+      <h2><a href="#c-b362a511f4">b362a511f4</a> <a href="https://jira.hl7.org/browse/FHIR-55118">FHIR-55118</a>: Spell out clinical overview contractions <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/b362a511f437b4a3166f82e132d943ebf1884759">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55118">FHIR-55118</a> reports spelling/abbreviation issues on overview-clinical.html, specifically the contractions &#x27;doesn&#x27;t&#x27; and &#x27;they&#x27;re&#x27;. The current page also contains the same style issue in nearby contractions such as &#x27;don&#x27;t&#x27;, &#x27;there&#x27;s&#x27;, &#x27;that&#x27;s&#x27;, &#x27;What&#x27;s&#x27;, and &#x27;Don&#x27;t&#x27;.
+
+Replace the contractions on the page with spelled-out forms while preserving the clinical overview content and examples.
+
+Evidence: <a href="https://jira.hl7.org/browse/FHIR-55118">FHIR-55118</a>, r6htmlpages/todo/abstractions/overview-clinical.json finding overview-clinical-E-001, r6htmlpages/todo/actions/overview-clinical.md, r6htmlpages/todo/research/overview-clinical.md, and source/overview-clinical.html.</pre></details>
+      
+            <section class="file">
+              <h3>source/overview-clinical.html <a class="pagelink" href="https://build.fhir.org/overview-clinical.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">9 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/overview-clinical.html#Resources">Resources</a></span></div><h4>Change 1.1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span> support engines, may expose FHIR interfaces even though they <span class="del">don&#x27;t</span><span class="ins">do not</span> actually store any patient or administrative information themselves.</span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/overview-clinical.html#Resources">Resources</a></span></div><h4>Change 1.2: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">Each Resource defines a small amount of highly-focused data. A single resource <span class="del">doesn&#x27;t</span><span class="ins">does not</span> say very much, but a collection of Resources taken together creates a useful clinical record. Information systems map the actions that a user takes (look up patient records, make a note in their history, etc.) to operations on the relevant resources.</span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/overview-clinical.html#Extensibility">Extensibility and Profiling</a></span></div><h4>Change 2: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span>cases, a resource will only include data elements if there<span class="del">&#x27;s</span><span class="ins"> is</span> an expectation that most implementations will use that particular data element. That <span class="del">doesn&#x27;t</span><span class="ins">does not</span> mean the data must always exist. For example, most<span class="inline-skip">...</span></span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/overview-clinical.html#Narrative">Narrative</a></span></div><h4>Change 3: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span> information exchange can still get a full picture of what<span class="del">&#x27;s</span><span class="ins"> is</span> going on.</span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/overview-clinical.html#REST">REST</a></span></div><h4>Change 4: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span>, but inconvenient for someone updating bits of it. There<span class="del">&#x27;s</span><span class="ins"> is</span> always contention for access to it to update the right<span class="inline-skip">...</span></span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/overview-clinical.html#REST">REST</a></span></div><h4>Change 5: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">EHRs and other systems may present a more sophisticated interface to their end users, but behind the scenes they<span class="del">&#x27;re</span><span class="ins"> are</span> all making these same types of requests to the file clerk.</span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/overview-clinical.html#Documents">Documents</a></span></div><h4>Change 6.1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span>information in the healthcare space. They are useful whenever there<span class="del">&#x27;s</span><span class="ins"> is</span> a desire to guide how a consumer of information will navigate it and there<span class="del">&#x27;s</span><span class="ins"> is</span> a need to have a &quot;frozen&quot; view of information<span class="inline-skip">...</span></span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/overview-clinical.html#Documents">Documents</a></span></div><h4>Change 6.2: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">In FHIR, there<span class="del">&#x27;s</span><span class="ins"> is</span> a special resource called Composition that acts as the &quot;<span class="inline-skip">...</span>instances) stacked together with a title page on top that<span class="del">&#x27;s</span><span class="ins"> is</span> stapled together. That stapled collection can then be stored <span class="inline-skip">...</span></span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/overview-clinical.html#Messaging">Messaging</a></span></div><h4>Change 7.1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span>data that was created. Typically receiving a message means there<span class="del">&#x27;s</span><span class="ins"> is</span> an expectation that the receiving system will &quot;do something&quot;<span class="inline-skip">...</span></span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/overview-clinical.html#Messaging">Messaging</a></span></div><h4>Change 7.2: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span> resources are joined together with a paper-clip and there<span class="del">&#x27;s</span><span class="ins"> is</span> no expectation that the receiving system will store the contents<span class="inline-skip">...</span></span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/overview-clinical.html#Services">Services</a></span></div><h4>Change 8: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span> with prescribing medication X for patient Y?&quot; or &quot;What<span class="del">&#x27;s</span><span class="ins"> is</span> the recommended care plan for a patient with conditions A<span class="inline-skip">...</span></span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/overview-clinical.html#Approaching">Approaching the specification</a></span></div><h4>Change 9: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span> UML views are likely to be easiest to understand. <span class="del">Don&#x27;t</span><span class="ins">Do not</span> forget to look at the examples tab for an idea<span class="inline-skip">...</span></span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-ed87785b87">
+      <h2><a href="#c-ed87785b87">ed87785b87</a> <a href="https://jira.hl7.org/browse/FHIR-55125">FHIR-55125</a>: Spell out pushpull contraction <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/ed87785b87209f6fbbcf94e0eaace494b42c0561">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-55125">FHIR-55125</a> reports an abbreviation/spelling issue on the pushpull page and specifically identifies the contraction &#x27;doesn&#x27;t&#x27;.
+
+Replace &#x27;doesn&#x27;t&#x27; with &#x27;does not&#x27; in the Documents bullet. This is an editorial correction only.
+
+Evidence: r6htmlpages/todo/actions/pushpull.md, r6htmlpages/todo/research/pushpull.md, <a href="https://jira.hl7.org/browse/FHIR-55125">FHIR-55125</a>, and source/pushpull.html.</pre></details>
+      
+            <section class="file">
+              <h3>source/pushpull.html <a class="pagelink" href="https://build.fhir.org/pushpull.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/pushpull.html">Managing Push and Pull</a></span></div><h4>Change 1: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">Documents: This question <span class="del">doesn&#x27;t</span><span class="ins">does not</span> apply, because documents are bundles that are exchanged using either REST, messages, or services</span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-ffb4d4fa6f">
+      <h2><a href="#c-ffb4d4fa6f">ffb4d4fa6f</a> <a href="https://jira.hl7.org/browse/FHIR-53909">FHIR-53909</a>: Clarify alternate-reference search indexing <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/ffb4d4fa6f3bda618ea55c117d07ea630ef67035">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53909">FHIR-53909</a> resolved that the reference search type guidance should explain how searches interact with the alternate-reference extension introduced from the Additional References guidance.
+
+Add a note to the reference search section saying systems SHOULD index and search content found in the alternate-reference extension unless constraints ensure the extension cannot be present.
+
+Evidence: r6htmlpages/todo/abstractions/references.json finding references-H-003, r6htmlpages/todo/actions/references.md, r6htmlpages/todo/research/references.md, <a href="https://jira.hl7.org/browse/FHIR-53909">FHIR-53909</a>, Confluence page 404100072, source/references.html#additional, and source/search.html reference search section.</pre></details>
+      
+            <section class="file">
+              <h3>source/search.html <a class="pagelink" href="https://build.fhir.org/search.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 2 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#reference">reference</a></span><br>a @href "" -> "alternate-reference extension"<br><span class="pathhint">body[1]/ul[31]/li[3]/a[1]</span></td><td><span class="ins">references.html#additional</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#reference">reference</a></span><br>span @class "" -> "Systems SHOULD support indexing and searching against content found in this exte"<br><span class="pathhint">body[1]/ul[31]/li[3]/span[1]</span></td><td><span class="ins">fhir-conformance</span></td></tr></tbody></table>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/search.html#reference">reference</a></span></div><h4>Change 1</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="ins">Instead of Reference.reference, some elements might instead contain the alternate-reference extension. Systems SHOULD support indexing and searching against content found in this extension as well, unless constraints ensure that the extension is never present.</span></span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-de206f35a9">
+      <h2><a href="#c-de206f35a9">de206f35a9</a> <a href="https://jira.hl7.org/browse/FHIR-54820">FHIR-54820</a>: Fix Testing Resources link <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/de206f35a9cb86ccaa93463da773c79e75c9a5ca">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-54820">FHIR-54820</a> reports that the Resource Type Index replacement link for Testing Resources points to https://build.fhir.org/ig/hl7/fhir-testing-ig/index.html, which is broken.
+
+Update the testing IG macro to use the working uppercase HL7 path and remove the stray leading &#x27;+ see also&#x27; text from the visible row.
+
+Evidence: r6htmlpages/todo/abstractions/resourcelist.json finding resourcelist-E-001, r6htmlpages/todo/actions/resourcelist.md, r6htmlpages/todo/research/resourcelist.md, <a href="https://jira.hl7.org/browse/FHIR-54820">FHIR-54820</a>, commit f9a44787c45071394532c7c2ee94d76f30f47387, source/fhir.ini, and source/resourcelist.html.</pre></details>
+      
+            <section class="file">
+              <h3>source/fhir.ini <span class="kind">INI</span> <span class="summary">1 key change(s)</span></h3>
+              <table class="semantic"><thead><tr><th>INI key</th><th>Diff</th></tr></thead><tbody><tr><td>additional-ig-list.testing</td><td>https://build.fhir.org/ig/<span class="del">hl7</span><span class="ins">HL7</span>/fhir-testing-ig/index.html</td></tr></tbody></table>
+            </section>
+            
+            <section class="file">
+              <h3>source/resourcelist.html <a class="pagelink" href="https://build.fhir.org/resourcelist.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s)</span></h3>
+              <h4>Change 1: changed table cells</h4><div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/resourcelist.html">Resource Type Index</a></span><span><b>Columns:</b> Foundation | Conformance | Terminology | Security | Documents | Other</span><span><b>Row:</b> [%rescat Specialized.Public Health &amp; Research%] ResearchStudy [%fmmshort ResearchStudy%] ResearchSubject [%fmmshort ResearchSubject%]</span><span class="pathhint">body[1]/div[1]/div[1]/table[1]</span></div><table class="semantic"><thead><tr><th>Cell</th><th>Diff</th></tr></thead><tbody><tr><td>Cell 4</td><td>[%rescat Specialized.Quality Reporting &amp; Testing%] Measure [%fmmshort Measure%] MeasureReport [%fmmshort MeasureReport%] <span class="del">+ see</span><span class="ins">See</span> also Testing Resources</td></tr></tbody></table>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/resourcelist.html">Resource Type Index</a></span></div><h4>Change 2: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="del">+ see</span><span class="ins">See</span> also Testing Resources</span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-5631b3db51">
+      <h2><a href="#c-5631b3db51">5631b3db51</a> <a href="https://jira.hl7.org/browse/FHIR-53381">FHIR-53381</a>: Weaken deny-audit recording requirement <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/5631b3db51ba8e87dd6c6743c7741c2e96e33709">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53381">FHIR-53381</a> resolved that the security page&#x27;s access-control deny-audit requirement is too strong as a universal FHIR conformance requirement.
+
+Change the Access Control Decision audit sentence from SHALL to SHOULD for denied activities, matching the Jira resolution while retaining the existing SHOULD guidance for permitted decisions and AuditEvent use.
+
+Evidence: r6htmlpages/todo/abstractions/security.json finding security-H-003, r6htmlpages/todo/actions/security.md, r6htmlpages/todo/research/security.md, and the <a href="https://jira.hl7.org/browse/FHIR-53381">FHIR-53381</a> Jira resolution.</pre></details>
+      
+            <section class="file">
+              <h3>source/security.html <a class="pagelink" href="https://build.fhir.org/security.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/security.html#binding">Access Control Considerations</a></span></div><h4>Change 1: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">Audit of the Access Control Decision: Any Access Control decision to deny an activity <span class="del">SHALL</span><span class="ins">SHOULD</span> be recorded, and Access Control decisions to permit access SHOULD be recorded. The record SHOULD use the FHIR AuditEvent Resource.</span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-d9792da84f">
+      <h2><a href="#c-d9792da84f">d9792da84f</a> <a href="https://jira.hl7.org/browse/FHIR-53178">FHIR-53178</a>: Clarify RDF resolved-link mechanisms <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/d9792da84f3ff94aec7295e17b6665b98b06dc29">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53178">FHIR-53178</a> updated RDF/Turtle serialization to use fhir:l for references and URI-like values, including canonical values.
+
+The storage page carried that update as &#x27;references and codings (fhir:Reference and fhir:Canonical)&#x27;, which conflated Coding concept IRIs with canonical URI values and pointed readers at fhir:Canonical as though it were a coding mechanism.
+
+Revise the sentence to name references, URI-like/canonical values, fhir:l, and the separate RDF guidance for identifying coded concepts.
+
+Evidence: r6htmlpages/todo/abstractions/storage.json finding storage-H-001, r6htmlpages/todo/actions/storage.md, r6htmlpages/todo/research/storage.md, <a href="https://jira.hl7.org/browse/FHIR-53178">FHIR-53178</a>, PR <a href="https://github.com/HL7/fhir/issues/3852">HL7/fhir#3852</a>, and current source/rdf.html sections #reference, #canonical, and #identifying-concepts.</pre></details>
+      
+            <section class="file">
+              <h3>source/storage.html <a class="pagelink" href="https://build.fhir.org/storage.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 1 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/storage.html#joins">Managing Joins</a></span><br>a @href "" -> "identifying coded concepts"<br><span class="pathhint">body[1]/p[20]/a[4]</span></td><td><span class="ins">rdf.html#identifying-concepts</span></td></tr></tbody></table>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/storage.html#joins">Managing Joins</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">The RDF (Turtle) format does this explicitly for references and <span class="del">codings</span><span class="ins">URI-like</span> <span class="del">(</span><span class="ins">values, including canonical values, using </span>fhir:Reference and fhir:<span class="del">Canonical).</span><span class="ins">l. RDF also provides separate guidance for identifying coded concepts.</span></span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-8bfe67e97e">
+      <h2><a href="#c-8bfe67e97e">8bfe67e97e</a> <a href="https://jira.hl7.org/browse/FHIR-53839">FHIR-53839</a>: Fix FHIR code systems typo <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/8bfe67e97e788557122930071d8752213d165337">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53839">FHIR-53839</a> resolves a technical correction on the Code Systems page. The Internal Code Systems introductory sentence currently says &quot;and a defined by and considered part of FHIR itself&quot;, which is grammatically incorrect.
+
+Apply the approved wording from the Jira issue: &quot;and are defined by and considered part of FHIR itself.&quot;
+
+Evidence: <a href="https://jira.hl7.org/browse/FHIR-53839">FHIR-53839</a>; Jan 2026 Terminology Infrastructure WGM Monday Q2 minutes page 413042372; r6htmlpages/todo/abstractions/terminologies-systems.json finding terminologies-systems-E-001.</pre></details>
+      
+            <section class="file">
+              <h3>source/terminologies-systems.html <a class="pagelink" href="https://build.fhir.org/terminologies-systems.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/terminologies-systems.html#external">Internal Code systems</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">These code systems are tightly bound to the resource definitions, and <span class="del">a</span><span class="ins">are</span> defined by and considered part of FHIR itself.</span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-ef091a61a8">
+      <h2><a href="#c-ef091a61a8">ef091a61a8</a> <a href="https://jira.hl7.org/browse/FHIR-53785">FHIR-53785</a>: Update terminology module page text <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/ef091a61a81ec3c3975be5aa3c0c63c7afef4608">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-53785">FHIR-53785</a> records TI co-chair review requests for the Terminology Module landing page: revise the introduction and diagram lead-in, rename the Operations section, add NamingSystem operations, update common-use-case bullets, and collapse the terminology-resource roadmap list.
+
+Apply those HTML page updates. The NamingSystem operation pages already exist in source as NamingSystem-preferred-id and NamingSystem-translate-id, so adding them to the module index improves discoverability without introducing new operation content.
+
+Evidence: <a href="https://jira.hl7.org/browse/FHIR-53785">FHIR-53785</a>; FHIR R6 Terminology Content Review Confluence page 256510055; r6htmlpages/todo/abstractions/terminology-module.json finding terminology-module-H-001; current source/terminology-module.html; source/namingsystem/list-NamingSystem-operations.xml and operationdefinition-NamingSystem-*.xml.</pre></details>
+      
+            <section class="file">
+              <h3>source/terminology-module.html <a class="pagelink" href="https://build.fhir.org/terminology-module.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">7 text region(s), 1 tag change(s), 12 attribute change(s)</span></h3>
+              <h4>Element/tag changes</h4><table class="semantic"><thead><tr><th>HTML node</th><th>Diff</th></tr></thead><tbody><tr><td>node &quot;NamingSystem&quot; #2</td><td><span class="del">a</span><span class="ins">b</span></td></tr></tbody></table>
+<h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @href "Maturity Levels" -> ""<br><span class="pathhint">body[1]/p[14]/a[1]</span></td><td><span class="del">versions.html#maturity</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#index">Index</a></span><br>ul @style "" -> "NamingSystem"<br><span class="pathhint">body[1]/table[5]/tr[1]/td[4]/ul[1]</span></td><td><span class="ins">list-style: none;</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#index">Index</a></span><br>a @href "" -> "$preferred-id"<br><span class="pathhint">body[1]/table[5]/tr[1]/td[4]/ul[2]/li[1]/a[1]</span></td><td><span class="ins">namingsystem-operation-preferred-id.html</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#index">Index</a></span><br>a @href "" -> "$translate-id"<br><span class="pathhint">body[1]/table[5]/tr[1]/td[4]/ul[2]/li[2]/a[1]</span></td><td><span class="ins">namingsystem-operation-translate-id.html</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @href "" -> "NamingSystem"<br><span class="pathhint">body[1]/ul[2]/li[4]/a[1]</span></td><td><span class="ins">namingsystem.html</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @title "" -> "NamingSystem"<br><span class="pathhint">body[1]/ul[2]/li[4]/a[1]</span></td><td><span class="ins">A curated namespace that issues unique symbols within that namespace for the identification of concepts, people, devices, etc.  Represents a &quot;System&quot; used within the Identifier and Coding datatypes.</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @href "" -> "TerminologyCapabilities"<br><span class="pathhint">body[1]/ul[2]/li[5]/a[1]</span></td><td><span class="ins">terminologycapabilities.html</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @title "" -> "TerminologyCapabilities"<br><span class="pathhint">body[1]/ul[2]/li[5]/a[1]</span></td><td><span class="ins">Resource to document a set of capabilities (behaviors) of a FHIR Terminology Server that may be used as a statement of actual server functionality or a statement of required or desired server implementation.</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @href "NamingSystem" -> ""<br><span class="pathhint">body[1]/ul[3]/li[1]/a[1]</span></td><td><span class="del">namingsystem.html</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @title "NamingSystem" -> ""<br><span class="pathhint">body[1]/ul[3]/li[1]/a[1]</span></td><td><span class="del">A curated namespace that issues unique symbols within that namespace for the identification of concepts, people, devices, etc.  Represents a &quot;System&quot; used within the Identifier and Coding datatypes.</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @href "TerminologyCapabilities" -> ""<br><span class="pathhint">body[1]/ul[3]/li[2]/a[1]</span></td><td><span class="del">terminologycapabilities.html</span></td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @title "TerminologyCapabilities" -> ""<br><span class="pathhint">body[1]/ul[3]/li[2]/a[1]</span></td><td><span class="del">Resource to document a set of capabilities (behaviors) of a FHIR Terminology Server that may be used as a statement of actual server functionality or a statement of required or desired server implementation.</span></td></tr></tbody></table>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/terminology-module.html#intro">Introduction</a></span></div><h4>Change 1.1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">The Terminology Module <span class="del">provides</span><span class="ins">is</span> <span class="del">an</span><span class="ins">a</span> <span class="del">overview</span><span class="ins">foundational</span> <span class="del">and</span><span class="ins">component</span> <span class="del">guide to</span><span class="ins">of</span> the <span class="ins">core </span>FHIR <span class="del">resources</span><span class="ins">specification. Any terminology-related resource type</span>, <span class="del">operations,</span><span class="ins">operation</span> <span class="del">coded</span><span class="ins">or</span> <span class="del">datatypes</span><span class="ins">datatype</span> <span class="del">and</span><span class="ins">is</span> <span class="del">externally-defined</span><span class="ins">part</span> <span class="del">standard and FHIR-defined terminologies that are used for representing and communicating coded, structured data in</span><span class="ins">of</span> the <span class="del">FHIR</span><span class="ins">Terminology</span> <span class="del">core specification and profiles</span><span class="ins">Module</span>. Collectively, these capabilities are used to provide the terminology<span class="inline-skip">...</span></span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/terminology-module.html#intro">Introduction</a></span></div><h4>Change 1.2: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">The <span class="del">primary</span><span class="ins">diagram below shows the relationship between</span> terminology<span class="del">-related</span> <span class="del">structures</span><span class="ins">resource</span> <span class="del">and their relationships are shown below:</span><span class="ins">types.</span></span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/terminology-module.html#index">Index</a></span></div><h4>Change 2.1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="ins">Terminology Specific </span>Operations</span></div></div>
+<h4>Change 2.2: changed table cells</h4><div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/terminology-module.html#index">Index</a></span><span><b>Columns:</b> CodeSystem $lookup $validate-code $subsumes | ValueSet $expand $validate-code | ConceptMap $translate | NamingSystem $preferred-id $translate-id</span><span><b>Row:</b> CodeSystem $lookup $validate-code $subsumes</span><span class="pathhint">body[1]/table[5]</span></div><table class="semantic"><thead><tr><th>Cell</th><th>Diff</th></tr></thead><tbody><tr><td>Cell 4</td><td><span class="ins">NamingSystem $preferred-id $translate-id</span></td></tr></tbody></table>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/terminology-module.html#index">Index</a></span></div><h4>Change 3</h4><div class="unified-diff text"><div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content"></span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">NamingSystem</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">$preferred-id</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">$translate-id</span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/terminology-module.html#uses">Common Use Cases</a></span></div><h4>Change 4</h4><div class="unified-diff text"><div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">Create or reference a value set</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">Record data using pre-coordinated codes</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">Record data using post-coordinated expressions</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">Record data using multiple local or standard code systems (translations)</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">Expand a value set</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">Validate a code</span></div>
+<div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">Look up a display term for a code</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">Create, reference or expand a value set</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">Record codes, expressions and translations</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">Validate or look up a display term for a code</span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/terminology-module.html#uses">Common Use Cases</a></span></div><h4>Change 5.1: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="del">Map</span><span class="ins">Create</span> <span class="del">data</span><span class="ins">or</span> <span class="del">between</span><span class="ins">reference</span> <span class="del">different</span><span class="ins">a</span> <span class="del">terminologies</span><span class="ins">concept map</span></span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/terminology-module.html#uses">Common Use Cases</a></span></div><h4>Change 5.2: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="del">Declare the capabilities of</span><span class="ins">Operate</span> a terminology service</span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span></div><h4>Change 6: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">The following terminology resources have been tested<span class="del"> and</span><span class="ins">,</span> are being used in production tooling<span class="ins">,</span> and<span class="del"> now</span> are normative<span class="del"> or are expected soon to progress to normative</span>.</span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span></div><h4>Change 7</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="del">Other terminology resources are still in earlier stages of development. We intend to continue to develop and test these resources and advance them through the Maturity Levels at Connectathons and elsewhere.</span></span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-cc1471c328">
+      <h2><a href="#c-cc1471c328">cc1471c328</a> <a href="https://jira.hl7.org/browse/FHIR-44051">FHIR-44051</a>: Update use case release note to R6 <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/cc1471c328ffc224f3474ee54b5e73dea9831c13">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-44051">FHIR-44051</a> resolved that the Personal Health Record note on usecases.html incorrectly referred to expected work in the next release as R5 in the R6 ballot.
+
+Apply the accepted correction by changing the stale parenthetical from R5 to R6. This mirrors the unapplied branch commit aab383f7800e2dc08402d1d042d980d08968e14e, which was not an ancestor of the active R6 source branch.
+
+Evidence: r6htmlpages/todo/abstractions/usecases.json finding usecases-E-001, r6htmlpages/todo/actions/usecases.md, r6htmlpages/todo/research/usecases.md, Jira <a href="https://jira.hl7.org/browse/FHIR-44051">FHIR-44051</a>, branch-only commit aab383f7800e2dc08402d1d042d980d08968e14e, and source/usecases.html.</pre></details>
+      
+            <section class="file">
+              <h3>source/usecases.html <a class="pagelink" href="https://build.fhir.org/usecases.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/usecases.html#phr">Personal Health Record (PHR)</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">Note: Further significant development in the area of consumer centered data exchange is expected for the next release of this specification (<span class="del">R5</span><span class="ins">R6</span>).</span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-59dc432b20">
+      <h2><a href="#c-59dc432b20">59dc432b20</a> <a href="https://jira.hl7.org/browse/FHIR-47208">FHIR-47208</a>/<a href="https://jira.hl7.org/browse/FHIR-47216">FHIR-47216</a>: Add R6 to defining-version table <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/59dc432b208d878c7656e2fd69f6b7497c3ebdcf">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre><a href="https://jira.hl7.org/browse/FHIR-47208">FHIR-47208</a> reports that R6 is missing from the cross-version extension defining-version table on versions.html. <a href="https://jira.hl7.org/browse/FHIR-47216">FHIR-47216</a> resolves the related R5/R6 table issue by saying all tables on the page should have R6 as well as R5.
+
+Update the defining-version table by changing the R5 row from &quot;this version&quot; to prior STU wording and adding an R6 row with version value 6.0. This aligns the table with the R6 page context and the already-updated R6 table treatment in versioning.html and http.html.
+
+Evidence: r6htmlpages/todo/abstractions/versions.json finding versions-H-001, r6htmlpages/todo/actions/versions.md, r6htmlpages/todo/research/versions.md, Jira <a href="https://jira.hl7.org/browse/FHIR-47208">FHIR-47208</a>, Jira <a href="https://jira.hl7.org/browse/FHIR-47216">FHIR-47216</a>, Confluence page 265492373, and source/versions.html.</pre></details>
+      
+            <section class="file">
+              <h3>source/versions.html <a class="pagelink" href="https://build.fhir.org/versions.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/versions.html#extensions">Extensions for converting between versions</a></span><span><b>Columns:</b> FHIR DSTU2 | 1.0</span><span><b>Row:</b> FHIR R5 (STU)</span><span class="pathhint">body[1]/table[7]</span></div><h4>Change 1</h4><div class="unified-diff text"><div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">FHIR R5 (this version) 5.0</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">FHIR R5 (STU) 5.0</span></div>
+<div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">FHIR R6 (this version) 6.0</span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-a183f8b894">
+      <h2><a href="#c-a183f8b894">a183f8b894</a> <a href="https://jira.hl7.org/browse/FHIR-55135">FHIR-55135</a>: Fix ad-hoc workflow editorial defects <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/a183f8b8948e60969ae956783af6935c7bc07e7d">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre>Correct obvious spelling and grammar defects on the Ad Hoc Workflow page: DiagnosticReport spelling, received and stored wording, unmanageable spelling, fulfiller spelling, confirmation of receipt wording, and singular service response wording.
+
+This is an editorial cleanup covered by <a href="https://jira.hl7.org/browse/FHIR-55135">FHIR-55135</a>, which identifies spelling/abbreviation issues on workflow-ad-hoc.html. The broader incomplete workflow TODO/???/TBD content remains unresolved under <a href="https://jira.hl7.org/browse/FHIR-44031">FHIR-44031</a>/<a href="https://jira.hl7.org/browse/FHIR-55136">FHIR-55136</a> and is intentionally not changed here.
+
+Evidence: r6htmlpages/todo/abstractions/workflow-ad-hoc.json finding workflow-ad-hoc-E-002, r6htmlpages/todo/actions/workflow-ad-hoc.md, r6htmlpages/todo/research/workflow-ad-hoc.md, Jira <a href="https://jira.hl7.org/browse/FHIR-55135">FHIR-55135</a>, and current source/workflow-ad-hoc.html.</pre></details>
+      
+            <section class="file">
+              <h3>source/workflow-ad-hoc.html <a class="pagelink" href="https://build.fhir.org/workflow-ad-hoc.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">6 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/workflow-ad-hoc.html#optionb">Steps</a></span></div><h4>Change 1.1: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">At some later point, the filler POSTs an &#x27;event&#x27; resource (e.g., MedicationDispense, <span class="del">DiagosticReport</span><span class="ins">DiagnosticReport</span>, Encounter, etc.) to the appropriate resource endpoint on the placer system, including a basedOn link to the &#x27;request&#x27; resource that the action was performed in fulfillment of.</span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/workflow-ad-hoc.html#optionb">Steps</a></span></div><h4>Change 1.2: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">The placer system synchronously responds with a &quot;201&quot; indicating they&#x27;ve received and <span class="del">store</span><span class="ins">stored</span> (created) the resource on their system</span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/workflow-ad-hoc.html#optionb">Limitations</a></span></div><h4>Change 2: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">Placer and filler must be able to communicate directly (i.e., know each other&#x27;s respective endpoints), must each have a FHIR server, and must have &quot;write&quot; permissions to each other&#x27;s servers. This could become <span class="del">unmanagable</span><span class="ins">unmanageable</span> if there are a large (or dynamic) number of placers and fillers that need to communicate</span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/workflow-ad-hoc.html#optionc">Steps</a></span></div><h4>Change 3: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">Placer system creates a &#x27;request&#x27; resource (e.g., ServiceRequest etc.) by a system action or a POST on either its own system or a third-party queue server system and places an &quot;actionable&quot; tag on the resource that indicates the request is intended to be acted upon. The request explicitly identifies the intended <span class="del">fullfiller</span><span class="ins">fulfiller</span></span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/workflow-ad-hoc.html#optionc">Steps</a></span></div><h4>Change 4: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span> creates an &#x27;event&#x27; resource (e.g., MedicationDispense, <span class="del">DiagosticReport</span><span class="ins">DiagnosticReport</span>, Encounter, etc.) via a system action, or a<span class="inline-skip">...</span></span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/workflow-ad-hoc.html#optione">Steps</a></span></div><h4>Change 5: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">Filler system responds (synchronously if using HTTP, but may be asynchronous if using SOAP or other transport mechanisms) with <span class="del">conformation</span><span class="ins">confirmation</span> of receipt and, optionally indication of intention to fulfill and/or results</span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/workflow-ad-hoc.html#additional">Querying the status of a workflow using services</a></span></div><h4>Change 6: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="del">Services</span><span class="ins">Service</span> responds with a Task showing the current state of the fulfillment of the request</span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-1e65c8f868">
+      <h2><a href="#c-1e65c8f868">1e65c8f868</a> <a href="https://jira.hl7.org/browse/FHIR-45287">FHIR-45287</a>: Remove empty workflow Option H example <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/1e65c8f86823e2e6e9404b33cca9b5fd0864ad8a">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre>Remove the empty Option H scenario heading from workflow-examples.html. The examples tab rendered a heading for &#x27;POST of Task to a workflow broker&#x27; with no scenario text beneath it.
+
+This follows the workflow cleanup intent in <a href="https://jira.hl7.org/browse/FHIR-45287">FHIR-45287</a> and the 2024-04-22 FHIR-I minutes, which moved scenarios to the examples tab while addressing TODO/TBD/empty workflow sections. No Option H scenario content was available in the local source, Jira, or Confluence evidence, so the safe reader-facing fix is to remove the empty heading until content exists.
+
+Evidence: r6htmlpages/todo/abstractions/workflow-examples.json finding workflow-examples-E-001, r6htmlpages/todo/actions/workflow-examples.md, r6htmlpages/todo/research/workflow-examples.md, Jira <a href="https://jira.hl7.org/browse/FHIR-45287">FHIR-45287</a>, Confluence page 239206707, and source/workflow-examples.html.</pre></details>
+      
+            <section class="file">
+              <h3>source/workflow-examples.html <a class="pagelink" href="https://build.fhir.org/workflow-examples.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 2 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/workflow-examples.html#optionG-ex1">Option G Scenario - POST of Task to fulfiller&#x27;s system</a></span><br>a @name<br><span class="pathhint">body[1]/a[4]</span></td><td><span class="del">optionH</span><span class="ins">optionI</span>-ex1</td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/workflow-examples.html#optionH-ex1">Option H Scenario - POST of Task to a workflow broker</a></span><br>a @name<br><span class="pathhint">body[1]/a[5]</span></td><td><span class="del">optionI-ex1</span></td></tr></tbody></table>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/workflow-examples.html#optionH-ex1">Option H Scenario - POST of Task to a workflow broker</a></span></div><h4>Change 1</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="del">Option H Scenario - POST of Task to a workflow broker</span></span></div></div>
+            </section>
+            
+    </article>
+    
+
+    <article class="commit" id="c-da95959364">
+      <h2><a href="#c-da95959364">da95959364</a> <a href="https://jira.hl7.org/browse/FHIR-45287">FHIR-45287</a>: Clarify workflow examples tab links <a class="commitlink" href="https://github.com/jmandel/fhir-pages-review/commit/da959593648ed65d95a9f4bd394e094bcb3b1211">GitHub diff</a></h2>
+      <details><summary>Commit message body</summary><pre>Remove the &#x27;including example instances&#x27; phrase from workflow-management.html links to the examples tab. The target workflow-examples.html page provides narrative scenarios for Options F and G, but it does not include linked or embedded FHIR example instances.
+
+This preserves the useful cross-page scenario links while avoiding a reader-facing promise that the target page does not currently satisfy.
+
+Evidence: r6htmlpages/todo/abstractions/workflow-examples.json finding workflow-examples-E-002, r6htmlpages/todo/actions/workflow-examples.md, r6htmlpages/todo/research/workflow-examples.md, source/workflow-examples.html, source/workflow-management.html, and Jira <a href="https://jira.hl7.org/browse/FHIR-45287">FHIR-45287</a> workflow-page cleanup context.</pre></details>
+      
+            <section class="file">
+              <h3>source/workflow-management.html <a class="pagelink" href="https://build.fhir.org/workflow-management.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/workflow-management.html#optionf">Usage examples</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">Also see the example scenario of a workflow using this approach on the examples tab<span class="del">, including example instances</span>.</span></div></div>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/workflow-management.html#optiong">Usage Examples</a></span></div><h4>Change 2: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">Also see the example scenario of a workflow using this approach on the examples tab<span class="del">, including example instances</span>.</span></div></div>
+            </section>
+            
+    </article>
+    </div>
+</main>
+</body>
+</html>

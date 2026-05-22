@@ -51,6 +51,11 @@ details pre { white-space:pre-wrap; }
 .pathhint { color:#6b7280; font-size:12px; }
 .attr-section { color:#3c4043; font-size:12px; }
 .attr-section a { color:#174ea6; text-decoration:none; }
+.attr-values { display:grid; gap:7px; }
+.attr-note { color:#5f6368; font-size:12px; }
+.attr-value-row { display:grid; grid-template-columns:130px minmax(0,1fr); gap:8px; align-items:start; }
+.attr-value-label { color:#5f6368; font-size:12px; font-weight:600; padding-top:2px; }
+.attr-value-row code { display:block; white-space:pre-wrap; overflow-wrap:anywhere; }
 table.semantic { border-collapse:collapse; width:100%; font-size:13px; }
 table.semantic th, table.semantic td { border:1px solid #d7dbe2; padding:7px 8px; vertical-align:top; }
 table.semantic th { background:#f1f3f4; text-align:left; }
@@ -285,7 +290,13 @@ Evidence:
       
             <section class="file">
               <h3>source/ballot-intro.html <a class="pagelink" href="https://build.fhir.org/ballot-intro.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/ballot-intro.html#details">Details of Changes in this version</a></span><br>a @href "terminology.hl7.org"<br><span class="pathhint">body[1]/ul[5]/li[4]/a[2]</span></td><td><span class="del">http</span><span class="ins">https</span>://terminology.<span class="del">fhr</span><span class="ins">hl7</span>.org<span class="ins">/</span></td></tr></tbody></table>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/ballot-intro.html#details">Details of Changes in this version</a></span><br>a @href "terminology.hl7.org"<br><span class="pathhint">body[1]/ul[5]/li[4]/a[2]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="chg-old">http</span>://terminology.<span class="chg-old">fhr</span>.org</code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="chg-new">https</span>://terminology.<span class="chg-new">hl7</span>.org<span class="ins">/</span></code></div>
+    </div>
+    </td></tr></tbody></table>
             </section>
             
     </article>
@@ -317,8 +328,20 @@ Evidence: r6htmlpages/todo/abstractions/comparison-v2.json finding comparison-v2
       
             <section class="file">
               <h3>source/comparison-v2.html <a class="pagelink" href="https://build.fhir.org/comparison-v2.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 2 attribute change(s), 1 source markup change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/comparison-v2.html#HL7 V2">HL7 V2 Interoperability Considerations</a></span><br>a @href "" -> "FHIR extension registry"<br><span class="pathhint">body[1]/p[12]/a[2]</span></td><td><span class="ins">[%extensions-location%]extension-registry.html</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/comparison-v2.html#HL7 V2">HL7 V2 Similarities and Differences</a></span><br>a @href "" -> "Forward and backward compatible rules"<br><span class="pathhint">body[1]/p[7]/a[1]</span></td><td><span class="ins">versions.html#f-compat</span></td></tr></tbody></table>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/comparison-v2.html#HL7 V2">HL7 V2 Interoperability Considerations</a></span><br>a @href "" -> "FHIR extension registry"<br><span class="pathhint">body[1]/p[12]/a[2]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">[%extensions-location%]extension-registry.html</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/comparison-v2.html#HL7 V2">HL7 V2 Similarities and Differences</a></span><br>a @href "" -> "Forward and backward compatible rules"<br><span class="pathhint">body[1]/p[7]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">versions.html#f-compat</span></code></div>
+    </div>
+    </td></tr></tbody></table>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/comparison-v2.html#HL7 V2">HL7 V2 Similarities and Differences</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span>Applications are expected to ignore unexpected content or repetitions. FHIR<span class="del"> promises similar</span><span class="ins">&#x27;s</span> compatibility <span class="del">rules</span><span class="ins">guidance similarly keeps resource names and existing element names, paths, and meanings stable across compatible releases</span>. <span class="del">The</span><span class="ins">When</span> <span class="del">path</span><span class="ins">processing</span> <span class="del">to</span><span class="ins">content from a system using</span> an <span class="del">element</span><span class="ins">unknown</span> <span class="del">within</span><span class="ins">normative</span> <span class="del">a</span><span class="ins">version,</span> <span class="del">FHIR</span><span class="ins">applications</span> <span class="del">instance</span><span class="ins">should</span> <span class="del">will</span><span class="ins">ignore</span> <span class="del">remain</span><span class="ins">unexpected</span> <span class="del">unchanged in future versions. Specific rules on handling &quot;new&quot;</span><span class="ins">non-modifier</span> elements <span class="del">(ignoring,</span><span class="ins">and</span> <span class="del">checking</span><span class="ins">other</span> <span class="del">for</span><span class="ins">unrecognized</span> <span class="del">&quot;must</span><span class="ins">content</span> <span class="del">understand&quot;</span><span class="ins">where</span> <span class="del">indicators,</span><span class="ins">safe;</span> <span class="del">etc.)</span><span class="ins">see</span> <span class="del">will</span><span class="ins">Forward</span> <span class="del">be</span><span class="ins">and</span> <span class="del">developed</span><span class="ins">backward</span> <span class="del">during</span><span class="ins">compatible</span> <span class="del">the STU period</span><span class="ins">rules</span>.</span></div></div>
 <h4>Source-only markup changes</h4><table class="semantic"><thead><tr><th>Source markup</th><th>Diff</th></tr></thead><tbody><tr><td>macro extensions-location #1</td><td><span class="ins">extensions-location</span></td></tr></tbody></table>
             </section>
@@ -352,7 +375,13 @@ Evidence: r6htmlpages/todo/abstractions/datatypes-mappings.json finding datatype
       
             <section class="file">
               <h3>source/datatypes-mappings.html <a class="pagelink" href="https://build.fhir.org/datatypes-mappings.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 1 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/datatypes-mappings.html#ratiorange">RatioRange</a></span><br>h3 @style "" -> "RatioRange"<br><span class="pathhint">body[1]/h3[10]</span></td><td><span class="ins">margin-bottom: 1px</span></td></tr></tbody></table>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/datatypes-mappings.html#ratiorange">RatioRange</a></span><br>h3 @style "" -> "RatioRange"<br><span class="pathhint">body[1]/h3[10]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @style</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @style</span><code><span class="ins">margin-bottom: 1px</span></code></div>
+    </div>
+    </td></tr></tbody></table>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/datatypes-mappings.html#ratiorange">RatioRange</a></span></div><h4>Change 1: h3 text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="del">Ratio</span><span class="ins">RatioRange</span></span></div></div>
             </section>
             
@@ -444,11 +473,41 @@ Evidence: r6htmlpages/todo/abstractions/dosage.json finding dosage-H-003, r6html
       
             <section class="file">
               <h3>source/dosage.html <a class="pagelink" href="https://build.fhir.org/dosage.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 5 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/dosage.html#DosageDetails">DosageDetails</a></span><br>a @href "modifier extensions" -> ""<br><span class="pathhint">body[1]/p[13]/a[1]</span></td><td><span class="del">extensibility.html#modifier</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/dosage.html#DosageDetails">DosageDetails</a></span><br>a @href "Timing" -> "modifier extensions"<br><span class="pathhint">body[1]/p[14]/a[1]</span></td><td><span class="del">datatypes</span><span class="ins">extensibility</span>.html#<span class="del">Timing</span><span class="ins">modifier</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/dosage.html#DosageDetails">DosageDetails</a></span><br>a @href "" -> "Timing"<br><span class="pathhint">body[1]/p[15]/a[1]</span></td><td><span class="ins">datatypes.html#Timing</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/dosage.html#dosage">Dosage</a></span><br>a @href "modifier extensions" -> ""<br><span class="pathhint">body[1]/p[20]/a[1]</span></td><td><span class="del">extensibility.html#modifier</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/dosage.html#dosage">Dosage</a></span><br>a @href "" -> "modifier extensions"<br><span class="pathhint">body[1]/p[21]/a[1]</span></td><td><span class="ins">extensibility.html#modifier</span></td></tr></tbody></table>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/dosage.html#DosageDetails">DosageDetails</a></span><br>a @href "modifier extensions" -> ""<br><span class="pathhint">body[1]/p[13]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">extensibility.html#modifier</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/dosage.html#DosageDetails">DosageDetails</a></span><br>a @href "Timing" -> "modifier extensions"<br><span class="pathhint">body[1]/p[14]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>datatypes.html#Timing</code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>extensibility.html#modifier</code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/dosage.html#DosageDetails">DosageDetails</a></span><br>a @href "" -> "Timing"<br><span class="pathhint">body[1]/p[15]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">datatypes.html#Timing</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/dosage.html#dosage">Dosage</a></span><br>a @href "modifier extensions" -> ""<br><span class="pathhint">body[1]/p[20]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">extensibility.html#modifier</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/dosage.html#dosage">Dosage</a></span><br>a @href "" -> "modifier extensions"<br><span class="pathhint">body[1]/p[21]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">extensibility.html#modifier</span></code></div>
+    </div>
+    </td></tr></tbody></table>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/dosage.html#DosageDetails">DosageDetails</a></span></div><h4>Change 1</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="ins">The safety elements are used to apply safety considerations to the same level where they appear: DosageDetails.step.component.safety represents safety considerations for each individual component, DosageDetails.step.safety represents safety considerations for all components in the step, and DosageDetails.safety represents safety considerations for the entire dosage. Higher-level safety elements may aggregate lower-level safety elements, or may present considerations that are not directly an aggregation of those lower-level safety elements, for example, a lifetime limit. If there is one single step, DosageDetails.safety SHALL be used, and DosageDetails.step.safety SHALL NOT be populated.</span></span></div></div>
             </section>
             
@@ -481,18 +540,90 @@ Evidence: r6htmlpages/todo/abstractions/formats.json finding formats-E-001, r6ht
       
             <section class="file">
               <h3>source/formats.html <a class="pagelink" href="https://build.fhir.org/formats.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s), 12 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @style "D" -> "N"<br><span class="pathhint">body[1]/ul[3]/li[10]/a[1]</span></td><td>padding-left: 3px; padding-right: 3px; border: 1px grey solid; font-weight: bold; color: black; background-color: #<span class="del">efefef</span><span class="ins">e6ffe6</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "" -> "D"<br><span class="pathhint">body[1]/ul[3]/li[11]/a[1]</span></td><td><span class="ins">versions.html#std-process</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @style "" -> "D"<br><span class="pathhint">body[1]/ul[3]/li[11]/a[1]</span></td><td><span class="ins">padding-left: 3px; padding-right: 3px; border: 1px grey solid; font-weight: bold; color: black; background-color: #efefef</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "" -> "standards status of Draft"<br><span class="pathhint">body[1]/ul[3]/li[11]/a[2]</span></td><td><span class="ins">versions.html#std-process</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "Abstract Type" -> ""<br><span class="pathhint">body[1]/ul[3]/li[6]/a[1]</span></td><td><span class="del">uml.html#abstract</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "Interface Definition" -> "Abstract Type"<br><span class="pathhint">body[1]/ul[3]/li[7]/a[1]</span></td><td>uml.html#<span class="del">interface</span><span class="ins">abstract</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "TU" -> "Interface Definition"<br><span class="pathhint">body[1]/ul[3]/li[8]/a[1]</span></td><td><span class="del">versions</span><span class="ins">uml</span>.html#<span class="del">std-process</span><span class="ins">interface</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @style "TU" -> ""<br><span class="pathhint">body[1]/ul[3]/li[8]/a[1]</span></td><td><span class="del">padding-left: 3px; padding-right: 3px; border: 1px grey solid; font-weight: bold; color: black; background-color: #ffe6e6</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "standards status of Trial Use" -> ""<br><span class="pathhint">body[1]/ul[3]/li[8]/a[2]</span></td><td><span class="del">versions.html#std-process</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "Mixed Normative content" -> ""<br><span class="pathhint">body[1]/ul[3]/li[8]/a[3]</span></td><td><span class="del">versions.html#std-process</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @style "N" -> "TU"<br><span class="pathhint">body[1]/ul[3]/li[9]/a[1]</span></td><td>padding-left: 3px; padding-right: 3px; border: 1px grey solid; font-weight: bold; color: black; background-color: #<span class="del">e6ffe6</span><span class="ins">ffe6e6</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "" -> "Mixed Normative content"<br><span class="pathhint">body[1]/ul[3]/li[9]/a[3]</span></td><td><span class="ins">versions.html#std-process</span></td></tr></tbody></table>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @style "D" -> "N"<br><span class="pathhint">body[1]/ul[3]/li[10]/a[1]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @style</span><code>padding-left: 3px; padding-right: 3px; border: 1px grey solid; font-weight: bold; color: black; background-color: #<span class="chg-old">efefef</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @style</span><code>padding-left: 3px; padding-right: 3px; border: 1px grey solid; font-weight: bold; color: black; background-color: #<span class="chg-new">e6ffe6</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "" -> "D"<br><span class="pathhint">body[1]/ul[3]/li[11]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">versions.html#std-process</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @style "" -> "D"<br><span class="pathhint">body[1]/ul[3]/li[11]/a[1]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @style</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @style</span><code><span class="ins">padding-left: 3px; padding-right: 3px; border: 1px grey solid; font-weight: bold; color: black; background-color: #efefef</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "" -> "standards status of Draft"<br><span class="pathhint">body[1]/ul[3]/li[11]/a[2]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">versions.html#std-process</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "Abstract Type" -> ""<br><span class="pathhint">body[1]/ul[3]/li[6]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">uml.html#abstract</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "Interface Definition" -> "Abstract Type"<br><span class="pathhint">body[1]/ul[3]/li[7]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>uml.html#<span class="chg-old">interface</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>uml.html#<span class="chg-new">abstract</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "TU" -> "Interface Definition"<br><span class="pathhint">body[1]/ul[3]/li[8]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="chg-old">versions</span>.html#<span class="chg-old">std-process</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="chg-new">uml</span>.html#<span class="chg-new">interface</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @style "TU" -> ""<br><span class="pathhint">body[1]/ul[3]/li[8]/a[1]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @style</span><code><span class="del">padding-left: 3px; padding-right: 3px; border: 1px grey solid; font-weight: bold; color: black; background-color: #ffe6e6</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @style</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "standards status of Trial Use" -> ""<br><span class="pathhint">body[1]/ul[3]/li[8]/a[2]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">versions.html#std-process</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "Mixed Normative content" -> ""<br><span class="pathhint">body[1]/ul[3]/li[8]/a[3]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">versions.html#std-process</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @style "N" -> "TU"<br><span class="pathhint">body[1]/ul[3]/li[9]/a[1]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @style</span><code>padding-left: 3px; padding-right: 3px; border: 1px grey solid; font-weight: bold; color: black; background-color: #<span class="chg-old">e6ffe6</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @style</span><code>padding-left: 3px; padding-right: 3px; border: 1px grey solid; font-weight: bold; color: black; background-color: #<span class="chg-new">ffe6e6</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/formats.html#table">Logical table</a></span><br>a @href "" -> "Mixed Normative content"<br><span class="pathhint">body[1]/ul[3]/li[9]/a[3]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">versions.html#std-process</span></code></div>
+    </div>
+    </td></tr></tbody></table>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/formats.html#table">Logical table</a></span></div><h4>Change 1</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="ins">NE: This element cannot have extensions or an id (some infrastructural elements only)</span></span></div></div>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/formats.html#table">Logical table</a></span></div><h4>Change 2: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">Any of the elements may have an id attribute to serve as the target of an internal reference<span class="ins"> and may have extensions, except where the flag NE appears</span>. The id attribute is not shown in this format<span class="del">.</span><span class="ins">,</span> <span class="del">Extensions</span><span class="ins">and extensions</span> are not always shown<span class="del">, but may appear except where the flag NE appears</span></span></div></div>
             </section>
@@ -530,10 +661,34 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-44925">FHIR-44925</a>, FHIR 
       
             <section class="file">
               <h3>source/license.html <a class="pagelink" href="https://build.fhir.org/license.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 4 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/license.html#trademark">FHIR Trademark</a></span><br>a @href "HL7 International website" -> ""<br><span class="pathhint">body[1]/p[8]/a[1]</span></td><td><span class="del">http://www.hl7.org/legal/trademarks.cfm</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/license.html#trademark">FHIR Trademark</a></span><br>a @href "HL7trademarks@HL7.org" -> ""<br><span class="pathhint">body[1]/p[8]/a[2]</span></td><td><span class="del">mailto:HL7trademarks@HL7.org</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/license.html#trademark">FHIR Trademark</a></span><br>a @href "" -> "HL7 International website"<br><span class="pathhint">body[1]/p[9]/a[1]</span></td><td><span class="ins">http://www.hl7.org/legal/trademarks.cfm</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/license.html#trademark">FHIR Trademark</a></span><br>a @href "" -> "HL7trademarks@HL7.org"<br><span class="pathhint">body[1]/p[9]/a[2]</span></td><td><span class="ins">mailto:HL7trademarks@HL7.org</span></td></tr></tbody></table>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/license.html#trademark">FHIR Trademark</a></span><br>a @href "HL7 International website" -> ""<br><span class="pathhint">body[1]/p[8]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">http://www.hl7.org/legal/trademarks.cfm</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/license.html#trademark">FHIR Trademark</a></span><br>a @href "HL7trademarks@HL7.org" -> ""<br><span class="pathhint">body[1]/p[8]/a[2]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">mailto:HL7trademarks@HL7.org</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/license.html#trademark">FHIR Trademark</a></span><br>a @href "" -> "HL7 International website"<br><span class="pathhint">body[1]/p[9]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">http://www.hl7.org/legal/trademarks.cfm</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/license.html#trademark">FHIR Trademark</a></span><br>a @href "" -> "HL7trademarks@HL7.org"<br><span class="pathhint">body[1]/p[9]/a[2]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">mailto:HL7trademarks@HL7.org</span></code></div>
+    </div>
+    </td></tr></tbody></table>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/license.html#trademark">FHIR Trademark</a></span></div><h4>Change 1</h4><div class="unified-diff text"><div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content"></span></div>
 <div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">Examples:</span></div>
 <div class="diff-line new"><span class="diff-prefix">+</span><span class="diff-content">&quot;Introduction to FHIR&quot; uses FHIR to refer to the HL7 FHIR specification and is allowed as a reference to the standard, provided the trademark notice and prominence guidance above are followed.</span></div>
@@ -555,7 +710,13 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-53725">FHIR-53725</a>, <a hr
       
             <section class="file">
               <h3>source/managing.html <a class="pagelink" href="https://build.fhir.org/managing.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/managing.html#registries">Managing shared entities</a></span><br>a @href "Linkage" -> ""<br><span class="pathhint">body[1]/ul[2]/li[3]/a[3]</span></td><td><span class="del">https://build.fhir.org/ig/HL7/pc-incubator/StructureDefinition-Linkage.html</span></td></tr></tbody></table>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/managing.html#registries">Managing shared entities</a></span><br>a @href "Linkage" -> ""<br><span class="pathhint">body[1]/ul[2]/li[3]/a[3]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">https://build.fhir.org/ig/HL7/pc-incubator/StructureDefinition-Linkage.html</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr></tbody></table>
             </section>
             
     </article>
@@ -738,8 +899,20 @@ Evidence: r6htmlpages/todo/abstractions/references.json finding references-H-003
       
             <section class="file">
               <h3>source/search.html <a class="pagelink" href="https://build.fhir.org/search.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 2 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#reference">reference</a></span><br>a @href "" -> "alternate-reference extension"<br><span class="pathhint">body[1]/ul[31]/li[3]/a[1]</span></td><td><span class="ins">references.html#additional</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#reference">reference</a></span><br>span @class "" -> "Systems SHOULD support indexing and searching against content found in this exte"<br><span class="pathhint">body[1]/ul[31]/li[3]/span[1]</span></td><td><span class="ins">fhir-conformance</span></td></tr></tbody></table>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#reference">reference</a></span><br>a @href "" -> "alternate-reference extension"<br><span class="pathhint">body[1]/ul[31]/li[3]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">references.html#additional</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#reference">reference</a></span><br>span @class "" -> "Systems SHOULD support indexing and searching against content found in this exte"<br><span class="pathhint">body[1]/ul[31]/li[3]/span[1]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @class</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @class</span><code><span class="ins">fhir-conformance</span></code></div>
+    </div>
+    </td></tr></tbody></table>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/search.html#reference">reference</a></span></div><h4>Change 1</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="ins">Instead of Reference.reference, some elements might instead contain the alternate-reference extension. Systems SHOULD support indexing and searching against content found in this extension as well, unless constraints ensure that the extension is never present.</span></span></div></div>
             </section>
             
@@ -796,7 +969,13 @@ Evidence: r6htmlpages/todo/abstractions/storage.json finding storage-H-001, r6ht
       
             <section class="file">
               <h3>source/storage.html <a class="pagelink" href="https://build.fhir.org/storage.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 1 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/storage.html#joins">Managing Joins</a></span><br>a @href "" -> "identifying coded concepts"<br><span class="pathhint">body[1]/p[20]/a[4]</span></td><td><span class="ins">rdf.html#identifying-concepts</span></td></tr></tbody></table>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/storage.html#joins">Managing Joins</a></span><br>a @href "" -> "identifying coded concepts"<br><span class="pathhint">body[1]/p[20]/a[4]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">rdf.html#identifying-concepts</span></code></div>
+    </div>
+    </td></tr></tbody></table>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/storage.html#joins">Managing Joins</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">The RDF (Turtle) format does this explicitly for references and <span class="del">codings</span><span class="ins">URI-like</span> <span class="del">(</span><span class="ins">values, including canonical values, using </span>fhir:Reference and fhir:<span class="del">Canonical).</span><span class="ins">l. RDF also provides separate guidance for identifying coded concepts.</span></span></div></div>
             </section>
             
@@ -830,18 +1009,90 @@ Evidence: <a href="https://jira.hl7.org/browse/FHIR-53785">FHIR-53785</a>; FHIR 
             <section class="file">
               <h3>source/terminology-module.html <a class="pagelink" href="https://build.fhir.org/terminology-module.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">7 text region(s), 1 tag change(s), 12 attribute change(s)</span></h3>
               <h4>Element/tag changes</h4><table class="semantic"><thead><tr><th>HTML node</th><th>Diff</th></tr></thead><tbody><tr><td>node &quot;NamingSystem&quot; #2</td><td><span class="del">a</span><span class="ins">b</span></td></tr></tbody></table>
-<h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @href "Maturity Levels" -> ""<br><span class="pathhint">body[1]/p[14]/a[1]</span></td><td><span class="del">versions.html#maturity</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#index">Index</a></span><br>ul @style "" -> "NamingSystem"<br><span class="pathhint">body[1]/table[5]/tr[1]/td[4]/ul[1]</span></td><td><span class="ins">list-style: none;</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#index">Index</a></span><br>a @href "" -> "$preferred-id"<br><span class="pathhint">body[1]/table[5]/tr[1]/td[4]/ul[2]/li[1]/a[1]</span></td><td><span class="ins">namingsystem-operation-preferred-id.html</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#index">Index</a></span><br>a @href "" -> "$translate-id"<br><span class="pathhint">body[1]/table[5]/tr[1]/td[4]/ul[2]/li[2]/a[1]</span></td><td><span class="ins">namingsystem-operation-translate-id.html</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @href "" -> "NamingSystem"<br><span class="pathhint">body[1]/ul[2]/li[4]/a[1]</span></td><td><span class="ins">namingsystem.html</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @title "" -> "NamingSystem"<br><span class="pathhint">body[1]/ul[2]/li[4]/a[1]</span></td><td><span class="ins">A curated namespace that issues unique symbols within that namespace for the identification of concepts, people, devices, etc.  Represents a &quot;System&quot; used within the Identifier and Coding datatypes.</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @href "" -> "TerminologyCapabilities"<br><span class="pathhint">body[1]/ul[2]/li[5]/a[1]</span></td><td><span class="ins">terminologycapabilities.html</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @title "" -> "TerminologyCapabilities"<br><span class="pathhint">body[1]/ul[2]/li[5]/a[1]</span></td><td><span class="ins">Resource to document a set of capabilities (behaviors) of a FHIR Terminology Server that may be used as a statement of actual server functionality or a statement of required or desired server implementation.</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @href "NamingSystem" -> ""<br><span class="pathhint">body[1]/ul[3]/li[1]/a[1]</span></td><td><span class="del">namingsystem.html</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @title "NamingSystem" -> ""<br><span class="pathhint">body[1]/ul[3]/li[1]/a[1]</span></td><td><span class="del">A curated namespace that issues unique symbols within that namespace for the identification of concepts, people, devices, etc.  Represents a &quot;System&quot; used within the Identifier and Coding datatypes.</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @href "TerminologyCapabilities" -> ""<br><span class="pathhint">body[1]/ul[3]/li[2]/a[1]</span></td><td><span class="del">terminologycapabilities.html</span></td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @title "TerminologyCapabilities" -> ""<br><span class="pathhint">body[1]/ul[3]/li[2]/a[1]</span></td><td><span class="del">Resource to document a set of capabilities (behaviors) of a FHIR Terminology Server that may be used as a statement of actual server functionality or a statement of required or desired server implementation.</span></td></tr></tbody></table>
+<h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @href "Maturity Levels" -> ""<br><span class="pathhint">body[1]/p[14]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">versions.html#maturity</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#index">Index</a></span><br>ul @style "" -> "NamingSystem"<br><span class="pathhint">body[1]/table[5]/tr[1]/td[4]/ul[1]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @style</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @style</span><code><span class="ins">list-style: none;</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#index">Index</a></span><br>a @href "" -> "$preferred-id"<br><span class="pathhint">body[1]/table[5]/tr[1]/td[4]/ul[2]/li[1]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">namingsystem-operation-preferred-id.html</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#index">Index</a></span><br>a @href "" -> "$translate-id"<br><span class="pathhint">body[1]/table[5]/tr[1]/td[4]/ul[2]/li[2]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">namingsystem-operation-translate-id.html</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @href "" -> "NamingSystem"<br><span class="pathhint">body[1]/ul[2]/li[4]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">namingsystem.html</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @title "" -> "NamingSystem"<br><span class="pathhint">body[1]/ul[2]/li[4]/a[1]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @title</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @title</span><code><span class="ins">A curated namespace that issues unique symbols within that namespace for the identification of concepts, people, devices, etc.  Represents a &quot;System&quot; used within the Identifier and Coding datatypes.</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @href "" -> "TerminologyCapabilities"<br><span class="pathhint">body[1]/ul[2]/li[5]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">terminologycapabilities.html</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @title "" -> "TerminologyCapabilities"<br><span class="pathhint">body[1]/ul[2]/li[5]/a[1]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @title</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @title</span><code><span class="ins">Resource to document a set of capabilities (behaviors) of a FHIR Terminology Server that may be used as a statement of actual server functionality or a statement of required or desired server implementation.</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @href "NamingSystem" -> ""<br><span class="pathhint">body[1]/ul[3]/li[1]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">namingsystem.html</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @title "NamingSystem" -> ""<br><span class="pathhint">body[1]/ul[3]/li[1]/a[1]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @title</span><code><span class="del">A curated namespace that issues unique symbols within that namespace for the identification of concepts, people, devices, etc.  Represents a &quot;System&quot; used within the Identifier and Coding datatypes.</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @title</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @href "TerminologyCapabilities" -> ""<br><span class="pathhint">body[1]/ul[3]/li[2]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">terminologycapabilities.html</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @title "TerminologyCapabilities" -> ""<br><span class="pathhint">body[1]/ul[3]/li[2]/a[1]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @title</span><code><span class="del">Resource to document a set of capabilities (behaviors) of a FHIR Terminology Server that may be used as a statement of actual server functionality or a statement of required or desired server implementation.</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @title</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr></tbody></table>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/terminology-module.html#intro">Introduction</a></span></div><h4>Change 1.1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">The Terminology Module <span class="del">provides</span><span class="ins">is</span> <span class="del">an</span><span class="ins">a</span> <span class="del">overview</span><span class="ins">foundational</span> <span class="del">and</span><span class="ins">component</span> <span class="del">guide to</span><span class="ins">of</span> the <span class="ins">core </span>FHIR <span class="del">resources</span><span class="ins">specification. Any terminology-related resource type</span>, <span class="del">operations,</span><span class="ins">operation</span> <span class="del">coded</span><span class="ins">or</span> <span class="del">datatypes</span><span class="ins">datatype</span> <span class="del">and</span><span class="ins">is</span> <span class="del">externally-defined</span><span class="ins">part</span> <span class="del">standard and FHIR-defined terminologies that are used for representing and communicating coded, structured data in</span><span class="ins">of</span> the <span class="del">FHIR</span><span class="ins">Terminology</span> <span class="del">core specification and profiles</span><span class="ins">Module</span>. Collectively, these capabilities are used to provide the terminology<span class="inline-skip">...</span></span></div></div>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/terminology-module.html#intro">Introduction</a></span></div><h4>Change 1.2: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">The <span class="del">primary</span><span class="ins">diagram below shows the relationship between</span> terminology<span class="del">-related</span> <span class="del">structures</span><span class="ins">resource</span> <span class="del">and their relationships are shown below:</span><span class="ins">types.</span></span></div></div>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/terminology-module.html#index">Index</a></span></div><h4>Change 2.1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="ins">Terminology Specific </span>Operations</span></div></div>
@@ -935,8 +1186,20 @@ Evidence: r6htmlpages/todo/abstractions/workflow-examples.json finding workflow-
       
             <section class="file">
               <h3>source/workflow-examples.html <a class="pagelink" href="https://build.fhir.org/workflow-examples.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 2 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Diff</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/workflow-examples.html#optionG-ex1">Option G Scenario - POST of Task to fulfiller&#x27;s system</a></span><br>a @name<br><span class="pathhint">body[1]/a[4]</span></td><td><span class="del">optionH</span><span class="ins">optionI</span>-ex1</td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/workflow-examples.html#optionH-ex1">Option H Scenario - POST of Task to a workflow broker</a></span><br>a @name<br><span class="pathhint">body[1]/a[5]</span></td><td><span class="del">optionI-ex1</span></td></tr></tbody></table>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/workflow-examples.html#optionG-ex1">Option G Scenario - POST of Task to fulfiller&#x27;s system</a></span><br>a @name<br><span class="pathhint">body[1]/a[4]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @name</span><code><span class="chg-old">optionH</span>-ex1</code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @name</span><code><span class="chg-new">optionI</span>-ex1</code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/workflow-examples.html#optionH-ex1">Option H Scenario - POST of Task to a workflow broker</a></span><br>a @name<br><span class="pathhint">body[1]/a[5]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @name</span><code><span class="del">optionI-ex1</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @name</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr></tbody></table>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/workflow-examples.html#optionH-ex1">Option H Scenario - POST of Task to a workflow broker</a></span></div><h4>Change 1</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="del">Option H Scenario - POST of Task to a workflow broker</span></span></div></div>
             </section>
             

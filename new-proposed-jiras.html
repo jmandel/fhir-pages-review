@@ -610,25 +610,11 @@ Evidence:
       
             <section class="file">
               <h3>source/administration-module.html <a class="pagelink" href="https://build.fhir.org/administration-module.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 7 attribute change(s), 2 source markup change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/administration-module.html#research">Research Studies and Subjects</a></span><br>a @href "" -> "workflow-episodeOfCare"<br><span class="pathhint">body[1]/a[13]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">[%extensions-location%]StructureDefinition-workflow-episodeOfCare.html</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/administration-module.html#research">Research Studies and Subjects</a></span><br>a @name<br><span class="pathhint">body[1]/a[13]</span></td><td>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/administration-module.html#research">Research Studies and Subjects</a></span><br>a @name<br><span class="pathhint">body[1]/a[13]</span></td><td>
     <div class="attr-values">
       
       <div class="attr-value-row"><span class="attr-value-label">Before @name</span><code><span class="del">secpriv</span></code></div>
       <div class="attr-value-row"><span class="attr-value-label">After @name</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/administration-module.html#research">Research Studies and Subjects</a></span><br>a @href "" -> "workflow-researchStudy"<br><span class="pathhint">body[1]/a[14]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">[%extensions-location%]StructureDefinition-workflow-researchStudy.html</span></code></div>
     </div>
     </td></tr>
 <tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/administration-module.html#secpriv">Representing User Identities</a></span><br>a @name<br><span class="pathhint">body[1]/a[14]</span></td><td>
@@ -657,6 +643,20 @@ Evidence:
       
       <div class="attr-value-row"><span class="attr-value-label">Before @name</span><code><span class="empty">(empty)</span></code></div>
       <div class="attr-value-row"><span class="attr-value-label">After @name</span><code><span class="ins">roadmap</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/administration-module.html#research">Research Studies and Subjects</a></span><br>a @href "" -> "workflow-episodeOfCare"<br><span class="pathhint">body[1]/a[13]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">[%extensions-location%]StructureDefinition-workflow-episodeOfCare.html</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/administration-module.html#research">Research Studies and Subjects</a></span><br>a @href "" -> "workflow-researchStudy"<br><span class="pathhint">body[1]/a[14]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">[%extensions-location%]StructureDefinition-workflow-researchStudy.html</span></code></div>
     </div>
     </td></tr></tbody></table>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/administration-module.html#research">Research Studies and Subjects</a></span></div><h4>Change 1</h4><div class="unified-diff text"><div class="diff-line old"><span class="diff-prefix">-</span><span class="diff-content">[%impl-note%] The episode and study properties are through standard extensions, and servers might not implement suitable search parameters on these extensions (still to be defined).</span></div>
@@ -719,12 +719,33 @@ Evidence:
 - live link check: CapabilityStatement. target returned 200; admin-incubator ChargeItemDefinition. target returned 200</pre></details>
       
             <section class="file">
-              <h3>source/ballot-intro.html <a class="pagelink" href="https://build.fhir.org/ballot-intro.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s), 1 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/ballot-intro.html#details">Details of Changes in this version</a></span><br>a @href "ChargeDefinition.$apply" -> "ChargeItemDefinition.$apply"<br><span class="pathhint">body[1]/ul[4]/li[2]/ul[1]/li[6]/a[1]</span></td><td>
+              <h3>source/ballot-intro.html <a class="pagelink" href="https://build.fhir.org/ballot-intro.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s), 4 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/ballot-intro.html#details">Details of Changes in this version</a></span><br>a @href "" -> "CapabilityStatement.$conforms"<br><span class="pathhint">body[1]/ul[4]/li[2]/ul[1]/li[2]/a[1]</span></td><td>
     <div class="attr-values">
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>https://build.fhir.org/HL7/<span class="chg-old">api</span>-incubator/OperationDefinition-ChargeItemDefinition-apply.html</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>https://build.fhir.org/<span class="ins">ig/</span>HL7/<span class="chg-new">admin</span>-incubator/OperationDefinition-ChargeItemDefinition-apply.html</code></div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">https://build.fhir.org/ig/HL7/capstmt/OperationDefinition-CapabilityStatement-conforms.html</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/ballot-intro.html#details">Details of Changes in this version</a></span><br>a @href "ChargeDefinition.$apply" -> ""<br><span class="pathhint">body[1]/ul[4]/li[2]/ul[1]/li[6]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">https://build.fhir.org/HL7/api-incubator/OperationDefinition-ChargeItemDefinition-apply.html</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/ballot-intro.html#details">Details of Changes in this version</a></span><br>a @href "" -> "ChargeItemDefinition.$apply"<br><span class="pathhint">body[1]/ul[4]/li[2]/ul[1]/li[6]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">https://build.fhir.org/ig/HL7/admin-incubator/OperationDefinition-ChargeItemDefinition-apply.html</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/ballot-intro.html#details">Details of Changes in this version</a></span><br>a @href "DocumentReCapabilityStatementference.$conforms" -> ""<br><span class="pathhint">body[1]/ul[4]/li[2]/ul[1]/li[2]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">https://build.fhir.org/ig/HL7/capstmt/OperationDefinition-CapabilityStatement-conforms.html</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
     </div>
     </td></tr></tbody></table>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/ballot-intro.html#details">Details of Changes in this version</a></span></div><h4>Change 1: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="del">DocumentReCapabilityStatementference</span><span class="ins">CapabilityStatement</span>.$conforms</span></div></div>
@@ -862,75 +883,12 @@ Clean up those defects so the page renders correctly and examples can be copied 
 Evidence: r6htmlpages/todo/abstractions/clinicalreasoning-quality-reporting.json finding clinicalreasoning-quality-reporting-E-001, r6htmlpages/todo/actions/clinicalreasoning-quality-reporting.md, r6htmlpages/todo/research/clinicalreasoning-quality-reporting.md, and source/clinicalreasoning-quality-reporting.html.</pre></details>
       
             <section class="file">
-              <h3>source/clinicalreasoning-quality-reporting.html <a class="pagelink" href="https://build.fhir.org/clinicalreasoning-quality-reporting.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">12 text region(s), 10 attribute change(s)</span></h3>
+              <h3>source/clinicalreasoning-quality-reporting.html <a class="pagelink" href="https://build.fhir.org/clinicalreasoning-quality-reporting.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">12 text region(s), 1 attribute change(s)</span></h3>
               <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/clinicalreasoning-quality-reporting.html#ratio-measures">Ratio Measures</a></span><br>a @href "" -> "Cooking With CQL - Session 93 - CAUTI Example"<br><span class="pathhint">body[1]/p[28]/a[1]</span></td><td>
     <div class="attr-values">
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
       <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
       <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">https://github.com/cqframework/CQL-Formatting-and-Usage-Wiki/blob/master/Source/Cooking%20With%20CQL/93/CAUTI.md</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/clinicalreasoning-quality-reporting.html#duplicate-data">Duplicate Data</a></span><br>a @href "Resource URL and Uniqueness rules in a bundle" -> ""<br><span class="pathhint">body[1]/p[86]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">https://hl7.org/fhir/R4/bundle.html#bundle-unique</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/clinicalreasoning-quality-reporting.html#measure-report">Measure Report</a></span><br>a @href "Measure" -> ""<br><span class="pathhint">body[1]/p[88]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">measure.html</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/clinicalreasoning-quality-reporting.html#duplicate-data">Duplicate Data</a></span><br>a @href "MeasureReport" -> "Resource URL and Uniqueness rules in a bundle"<br><span class="pathhint">body[1]/p[89]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>measurereport.html</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>https://hl7.org/fhir/R4/bundle.html#bundle-unique</code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/clinicalreasoning-quality-reporting.html#reporting-population-data">Reporting Population Data</a></span><br>a @href "Measure" -> ""<br><span class="pathhint">body[1]/p[89]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">measure.html</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/clinicalreasoning-quality-reporting.html#measure-report">Measure Report</a></span><br>a @href "" -> "Measure"<br><span class="pathhint">body[1]/p[91]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">measure.html</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/clinicalreasoning-quality-reporting.html#reporting-population-data">Reporting Population Data</a></span><br>a @href "examples" -> "MeasureReport"<br><span class="pathhint">body[1]/p[92]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>measurereport<span class="del">-examples</span>.html</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>measurereport.html</code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/clinicalreasoning-quality-reporting.html#reporting-population-data">Reporting Population Data</a></span><br>a @href "" -> "Measure"<br><span class="pathhint">body[1]/p[92]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">measure.html</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/clinicalreasoning-quality-reporting.html#reporting-individual-data">Reporting Individual Data</a></span><br>a @href "bulk data" -> "examples"<br><span class="pathhint">body[1]/p[95]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="chg-old">resource</span>-<span class="chg-old">formats</span>.html<span class="del">#bulk</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="chg-new">measurereport</span>-<span class="chg-new">examples</span>.html</code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/clinicalreasoning-quality-reporting.html#reporting-subject-list-data">Subject-List Reports</a></span><br>a @href "" -> "bulk data"<br><span class="pathhint">body[1]/p[98]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">resource-formats.html#bulk</span></code></div>
     </div>
     </td></tr></tbody></table>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/clinicalreasoning-quality-reporting.html#subject-and-basis">Subject and Basis</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span>. A data element satisfies a basisRequirement if the instance <span class="del">`</span>is<span class="del">`</span> of the type, conforms to ALL the specified profiles,<span class="inline-skip">...</span></span></div></div>
@@ -1013,26 +971,12 @@ Remove ClinicalAssessment from this core Clinical Module index so readers do not
 Evidence: r6htmlpages/todo/abstractions/clinicalsummary-module.json finding clinicalsummary-module-H-001, r6htmlpages/todo/actions/clinicalsummary-module.md, r6htmlpages/todo/research/clinicalsummary-module.md, Patient Care September 2025 WGM minutes page 358875423, Patient Care 2025-11-20 minutes page 404096912, Zulip #Patient Care WG topic &#x27;Status of ClinicalAssessment resource (ClinicalImpression)&#x27;, source/clinicalsummary-module.html, and a live check of https://build.fhir.org/ig/HL7/pc-incubator/StructureDefinition-ClinicalAssessment.html returning 404.</pre></details>
       
             <section class="file">
-              <h3>source/clinicalsummary-module.html <a class="pagelink" href="https://build.fhir.org/clinicalsummary-module.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s), 4 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/clinicalsummary-module.html#index">Index</a></span><br>a @href "ClinicalAssessment" -> "DetectedIssue"<br><span class="pathhint">body[1]/table[2]/tr[1]/td[2]/ul[1]/li[4]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>https://build.fhir.org/ig/HL7/pc-incubator/StructureDefinition-ClinicalAssessment.html</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>detectedissue.html</code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/clinicalsummary-module.html#index">Index</a></span><br>a @title "" -> "DetectedIssue"<br><span class="pathhint">body[1]/table[2]/tr[1]/td[2]/ul[1]/li[4]/a[1]</span></td><td>
+              <h3>source/clinicalsummary-module.html <a class="pagelink" href="https://build.fhir.org/clinicalsummary-module.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s), 3 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/clinicalsummary-module.html#index">Index</a></span><br>a @title "" -> "DetectedIssue"<br><span class="pathhint">body[1]/table[2]/tr[1]/td[2]/ul[1]/li[4]/a[1]</span></td><td>
     <div class="attr-values">
       
       <div class="attr-value-row"><span class="attr-value-label">Before @title</span><code><span class="empty">(empty)</span></code></div>
       <div class="attr-value-row"><span class="attr-value-label">After @title</span><code><span class="ins">[%resdesc DetectedIssue%]</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/clinicalsummary-module.html#index">Index</a></span><br>a @href "DetectedIssue" -> ""<br><span class="pathhint">body[1]/table[2]/tr[1]/td[2]/ul[1]/li[5]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">detectedissue.html</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
     </div>
     </td></tr>
 <tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/clinicalsummary-module.html#index">Index</a></span><br>a @title "DetectedIssue" -> ""<br><span class="pathhint">body[1]/table[2]/tr[1]/td[2]/ul[1]/li[5]/a[1]</span></td><td>
@@ -1040,6 +984,13 @@ Evidence: r6htmlpages/todo/abstractions/clinicalsummary-module.json finding clin
       
       <div class="attr-value-row"><span class="attr-value-label">Before @title</span><code><span class="del">[%resdesc DetectedIssue%]</span></code></div>
       <div class="attr-value-row"><span class="attr-value-label">After @title</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/clinicalsummary-module.html#index">Index</a></span><br>a @href "ClinicalAssessment" -> ""<br><span class="pathhint">body[1]/table[2]/tr[1]/td[2]/ul[1]/li[4]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">https://build.fhir.org/ig/HL7/pc-incubator/StructureDefinition-ClinicalAssessment.html</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
     </div>
     </td></tr></tbody></table>
 <h4>Change 1: changed table cells</h4><div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/clinicalsummary-module.html#index">Index</a></span><span><b>Columns:</b> AllergyIntolerance Condition (Problem) Procedure FamilyMemberHistory AdverseEvent | CarePlan Goal CareTeam DetectedIssue | ServiceRequest VisionPrescription RiskAssessment NutritionIntake NutritionOrder</span><span><b>Row:</b> AllergyIntolerance Condition (Problem) Procedure FamilyMemberHistory AdverseEvent</span><span class="pathhint">body[1]/table[2]</span></div><table class="semantic"><thead><tr><th>Cell</th><th>Diff</th></tr></thead><tbody><tr><td>Cell 2</td><td>CarePlan Goal CareTeam <span class="del">ClinicalAssessment </span>DetectedIssue</td></tr></tbody></table>
@@ -1618,49 +1569,28 @@ Add ServiceRequest to the index and remove the duplicate imaging entries so each
 Evidence: r6htmlpages/todo/abstractions/diagnostics-module.json finding diagnostics-module-E-001, r6htmlpages/todo/actions/diagnostics-module.md, r6htmlpages/todo/research/diagnostics-module.md, source/diagnostics-module.html resource index and Table 1, commit cefb308f4b8691afd6ae29eef993eb48bf8aba68, and no local Jira/Zulip/Confluence tracker found for the current index duplication.</pre></details>
       
             <section class="file">
-              <h3>source/diagnostics-module.html <a class="pagelink" href="https://build.fhir.org/diagnostics-module.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">3 text region(s), 2 tag change(s), 6 attribute change(s)</span></h3>
+              <h3>source/diagnostics-module.html <a class="pagelink" href="https://build.fhir.org/diagnostics-module.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">3 text region(s), 2 tag change(s), 3 attribute change(s)</span></h3>
               <h4>Element/tag changes</h4><table class="semantic"><thead><tr><th>HTML node</th><th>Diff</th></tr></thead><tbody><tr><td>node &quot;ImagingSelection&quot; #2</td><td><span class="del">a</span><span class="ins">em</span></td></tr>
 <tr><td>node &quot;ImagingStudy&quot; #2</td><td><span class="del">a</span><span class="ins">em</span></td></tr></tbody></table>
-<h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/diagnostics-module.html#index">Index</a></span><br>a @href "DocumentReference" -> "ServiceRequest"<br><span class="pathhint">body[1]/table[2]/tr[1]/td[1]/ul[1]/li[3]/a[1]</span></td><td>
+<h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/diagnostics-module.html#index">Index</a></span><br>a @href "ImagingSelection" -> ""<br><span class="pathhint">body[1]/table[2]/tr[1]/td[3]/ul[1]/li[1]/a[1]</span></td><td>
     <div class="attr-values">
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="chg-old">documentreference</span>.html</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="chg-new">servicerequest</span>.html</code></div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">imagingselection.html</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
     </div>
     </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/diagnostics-module.html#index">Index</a></span><br>a @href "" -> "DocumentReference"<br><span class="pathhint">body[1]/table[2]/tr[1]/td[1]/ul[1]/li[4]/a[1]</span></td><td>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/diagnostics-module.html#index">Index</a></span><br>a @href "ImagingStudy" -> ""<br><span class="pathhint">body[1]/table[2]/tr[1]/td[3]/ul[1]/li[2]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">imagingstudy.html</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/diagnostics-module.html#index">Index</a></span><br>a @href "" -> "ServiceRequest"<br><span class="pathhint">body[1]/table[2]/tr[1]/td[1]/ul[1]/li[3]/a[1]</span></td><td>
     <div class="attr-values">
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
       <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">documentreference.html</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/diagnostics-module.html#index">Index</a></span><br>a @href "ImagingSelection" -> "Specimen"<br><span class="pathhint">body[1]/table[2]/tr[1]/td[3]/ul[1]/li[1]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="chg-old">imagingselection</span>.html</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="chg-new">specimen</span>.html</code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/diagnostics-module.html#index">Index</a></span><br>a @href "ImagingStudy" -> "BodyStructure"<br><span class="pathhint">body[1]/table[2]/tr[1]/td[3]/ul[1]/li[2]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>imagingstudy.html</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>bodystructure.html</code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/diagnostics-module.html#index">Index</a></span><br>a @href "Specimen" -> ""<br><span class="pathhint">body[1]/table[2]/tr[1]/td[3]/ul[1]/li[3]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">specimen.html</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/diagnostics-module.html#index">Index</a></span><br>a @href "BodyStructure" -> ""<br><span class="pathhint">body[1]/table[2]/tr[1]/td[3]/ul[1]/li[4]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">bodystructure.html</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">servicerequest.html</span></code></div>
     </div>
     </td></tr></tbody></table>
 <h4>Change 1: changed table cells</h4><div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/diagnostics-module.html#index">Index</a></span><span><b>Columns:</b> Observation DiagnosticReport ServiceRequest DocumentReference | ImagingSelection ImagingStudy MolecularDefinition GenomicStudy | Specimen BodyStructure</span><span><b>Row:</b> Observation DiagnosticReport ServiceRequest DocumentReference</span><span class="pathhint">body[1]/table[2]</span></div><table class="semantic"><thead><tr><th>Cell</th><th>Diff</th></tr></thead><tbody><tr><td>Cell 1</td><td>Observation DiagnosticReport <span class="ins">ServiceRequest </span>DocumentReference</td></tr>
@@ -1976,19 +1906,33 @@ Update the examples to select Practitioner.name.text instead, and align the disp
 Evidence: r6htmlpages/todo/abstractions/graphql.json finding graphql-E-002, r6htmlpages/todo/actions/graphql.md, r6htmlpages/todo/research/graphql.md, source/graphql.html Resource references examples, source/practitioner/structuredefinition-Practitioner.xml, and source/practitionerrole/structuredefinition-PractitionerRole.xml.</pre></details>
       
             <section class="file">
-              <h3>source/graphql.html <a class="pagelink" href="https://build.fhir.org/graphql.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s), 2 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/graphql.html#references">Resource references</a></span><br>a @href "&lt;%test-server%&gt;/Observation/example/$graphql?query={id,subject{reference,resourc" -> "&lt;%test-server%&gt;/Observation/example/$graphql?query={id,subject{reference,resourc"<br><span class="pathhint">body[1]/p[38]/a[1]</span></td><td>
+              <h3>source/graphql.html <a class="pagelink" href="https://build.fhir.org/graphql.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s), 4 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/graphql.html#references">Resource references</a></span><br>a @href "" -> "&lt;%test-server%&gt;/Observation/example/$graphql?query={id,subject{reference,resourc"<br><span class="pathhint">body[1]/p[40]/a[1]</span></td><td>
     <div class="attr-values">
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>&lt;%test-server%&gt;/Observation/example/$graphql?query={id,subject{reference,resource{...on%20Patient{birthDate}...on%20Practitioner{<span class="chg-old">practitionerRole</span>{<span class="chg-old">speciality</span>}}}}code{coding{system,code}}}</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>&lt;%test-server%&gt;/Observation/example/$graphql?query={id,subject{reference,resource{...on%20Patient{birthDate}...on%20Practitioner{<span class="chg-new">name</span>{<span class="chg-new">text</span>}}}}code{coding{system,code}}}</code></div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">&lt;%test-server%&gt;/Observation/example/$graphql?query={id,subject{reference,resource(type:Patient){birthDate}resource(type:Practitioner){name{text}}}code{coding{system,code}}}</span></code></div>
     </div>
     </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/graphql.html#references">Resource references</a></span><br>a @href "&lt;%test-server%&gt;/Observation/example/$graphql?query={id,subject{reference,resourc" -> "&lt;%test-server%&gt;/Observation/example/$graphql?query={id,subject{reference,resourc"<br><span class="pathhint">body[1]/p[40]/a[1]</span></td><td>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/graphql.html#references">Resource references</a></span><br>a @href "&lt;%test-server%&gt;/Observation/example/$graphql?query={id,subject{reference,resourc" -> ""<br><span class="pathhint">body[1]/p[40]/a[1]</span></td><td>
     <div class="attr-values">
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>&lt;%test-server%&gt;/Observation/example/$graphql?query={id,subject{reference,resource(type:Patient){birthDate}resource(type:Practitioner){<span class="chg-old">practitionerRole</span>{<span class="chg-old">speciality</span>}}}code{coding{system,code}}}</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>&lt;%test-server%&gt;/Observation/example/$graphql?query={id,subject{reference,resource(type:Patient){birthDate}resource(type:Practitioner){<span class="chg-new">name</span>{<span class="chg-new">text</span>}}}code{coding{system,code}}}</code></div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">&lt;%test-server%&gt;/Observation/example/$graphql?query={id,subject{reference,resource(type:Patient){birthDate}resource(type:Practitioner){practitionerRole{speciality}}}code{coding{system,code}}}</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/graphql.html#references">Resource references</a></span><br>a @href "" -> "&lt;%test-server%&gt;/Observation/example/$graphql?query={id,subject{reference,resourc"<br><span class="pathhint">body[1]/p[38]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">&lt;%test-server%&gt;/Observation/example/$graphql?query={id,subject{reference,resource{...on%20Patient{birthDate}...on%20Practitioner{name{text}}}}code{coding{system,code}}}</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/graphql.html#references">Resource references</a></span><br>a @href "&lt;%test-server%&gt;/Observation/example/$graphql?query={id,subject{reference,resourc" -> ""<br><span class="pathhint">body[1]/p[38]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">&lt;%test-server%&gt;/Observation/example/$graphql?query={id,subject{reference,resource{...on%20Patient{birthDate}...on%20Practitioner{practitionerRole{speciality}}}}code{coding{system,code}}}</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
     </div>
     </td></tr></tbody></table>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/graphql.html#references">Resource references</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">Example: &lt;%test-server%&gt;/Observation/example/$graphql?query={id,subject{reference,resource{...on%20Patient{birthDate}...on%20Practitioner{<span class="del">practitionerRole</span><span class="ins">name</span>{<span class="del">speciality</span><span class="ins">text</span>}}}}code{coding{system,code}}} (note: examples are only informative).</span></div></div>
@@ -2091,8 +2035,22 @@ Correct these defects without changing HTTP interaction semantics.
 Evidence: r6htmlpages/todo/abstractions/http.json finding http-E-001, r6htmlpages/todo/actions/http.md, r6htmlpages/todo/research/http.md, and source/http.html lines around the reported examples and summary tables.</pre></details>
       
             <section class="file">
-              <h3>source/http.html <a class="pagelink" href="https://build.fhir.org/http.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">3 text region(s)</span></h3>
-              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/http.html#general">Service Base URL</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span>ex:[base]/[type]/, and without a trailing slash ex:[base<span class="del">]/</span><span class="ins">]/[</span>type] ) if they support either, and servers are <span class="inline-skip">...</span></span></div></div>
+              <h3>source/http.html <a class="pagelink" href="https://build.fhir.org/http.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">3 text region(s), 2 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/http.html#Http-Headers">HTTP Headers</a></span><br>a @href "RFC-7231 §37.1.2" -> ""<br><span class="pathhint">body[1]/table[4]/tr[10]/td[4]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">https://www.rfc-editor.org/rfc/rfc7231#section-7.1.2</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/http.html#Http-Headers">HTTP Headers</a></span><br>a @href "" -> "RFC-7231 §7.1.2"<br><span class="pathhint">body[1]/table[4]/tr[10]/td[4]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">https://www.rfc-editor.org/rfc/rfc7231#section-7.1.2</span></code></div>
+    </div>
+    </td></tr></tbody></table>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/http.html#general">Service Base URL</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span>ex:[base]/[type]/, and without a trailing slash ex:[base<span class="del">]/</span><span class="ins">]/[</span>type] ) if they support either, and servers are <span class="inline-skip">...</span></span></div></div>
 <h4>Change 2: changed table cells</h4><div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/http.html#Http-Headers">HTTP Headers</a></span><span><b>Columns:</b> Tag | Direction | MDN | RFC | Notes</span><span><b>Row:</b> Location</span><span class="pathhint">body[1]/table[4]</span></div><table class="semantic"><thead><tr><th>Cell</th><th>Diff</th></tr></thead><tbody><tr><td>Cell 4</td><td>RFC-7231 §<span class="del">37</span><span class="ins">7</span>.1.2</td></tr></tbody></table>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/http.html#url-fixing">Replacing hyperlinks and full-urls</a></span></div><h4>Change 3: text text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">[%dragons-end%]<span class="del"> :</span></span></div></div>
             </section>
@@ -2113,22 +2071,8 @@ Change the copied phrase to &quot;conditional delete&quot; and &quot;conditional
 Evidence: r6htmlpages/todo/abstractions/http.json finding http-E-002, r6htmlpages/todo/actions/http.md, r6htmlpages/todo/research/http.md, and source/http.html conditional delete/create sections.</pre></details>
       
             <section class="file">
-              <h3>source/http.html <a class="pagelink" href="https://build.fhir.org/http.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s), 2 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/http.html#cdelete">Conditional delete</a></span><br>a @href "" -> "OperationOutcome"<br><span class="pathhint">body[1]/p[127]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">operationoutcome.html</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/http.html#ccreate">Conditional create</a></span><br>a @href "" -> "OperationOutcome"<br><span class="pathhint">body[1]/p[146]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">operationoutcome.html</span></code></div>
-    </div>
-    </td></tr></tbody></table>
-<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/http.html#cdelete">Conditional delete</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">Note that transactions and conditional create/update/delete are complex interactions and it is not expected that every server will implement them. Servers that don&#x27;t support the conditional <span class="del">update</span><span class="ins">delete</span> SHOULD return an HTTP 400 error and MAY include an OperationOutcome.</span></div></div>
+              <h3>source/http.html <a class="pagelink" href="https://build.fhir.org/http.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/http.html#cdelete">Conditional delete</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">Note that transactions and conditional create/update/delete are complex interactions and it is not expected that every server will implement them. Servers that don&#x27;t support the conditional <span class="del">update</span><span class="ins">delete</span> SHOULD return an HTTP 400 error and MAY include an OperationOutcome.</span></div></div>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/http.html#ccreate">Conditional create</a></span></div><h4>Change 2: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">Note that transactions and conditional create/update/delete are complex interactions and it is not expected that every server will implement them. Servers that don&#x27;t support the conditional <span class="del">update</span><span class="ins">create</span> SHOULD return an HTTP 400 error and MAY include an OperationOutcome.</span></div></div>
             </section>
             
@@ -2223,8 +2167,22 @@ Evidence: r6htmlpages/todo/abstractions/lifecycle.json finding lifecycle-H-001, 
             </section>
             
             <section class="file">
-              <h3>source/lifecycle.html <a class="pagelink" href="https://build.fhir.org/lifecycle.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 1 tag change(s)</span></h3>
+              <h3>source/lifecycle.html <a class="pagelink" href="https://build.fhir.org/lifecycle.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 1 tag change(s), 2 attribute change(s)</span></h3>
               <h4>Element/tag changes</h4><table class="semantic"><thead><tr><th>HTML node</th><th>Diff</th></tr></thead><tbody><tr><td>node &quot;Current Resource Lists&quot; #1</td><td><span class="del">h3</span><span class="ins">a</span></td></tr></tbody></table>
+<h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/lifecycle.html">FHIR Life Cycle Page</a></span><br>a @href "Current List" -> ""<br><span class="pathhint">body[1]/ul[1]/li[2]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">#current</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/lifecycle.html">FHIR Life Cycle Page</a></span><br>a @href "" -> "Current Resource Lists"<br><span class="pathhint">body[1]/ul[1]/li[2]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">#current</span></code></div>
+    </div>
+    </td></tr></tbody></table>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/lifecycle.html">FHIR Life Cycle Page</a></span></div><h4>Change 1: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">Current <span class="del">List</span><span class="ins">Resource Lists</span>: <span class="del">issues</span><span class="ins">note</span> <span class="del">associated</span><span class="ins">about</span> <span class="del">with</span><span class="ins">removed</span> <span class="del">retrieving</span><span class="ins">current-list</span> <span class="del">&quot;current X list&quot; of resources</span><span class="ins">guidance</span></span></div></div>
             </section>
             
@@ -2254,12 +2212,19 @@ Evidence: r6htmlpages/todo/abstractions/lifecycle.json finding lifecycle-H-001, 
             </section>
             
             <section class="file">
-              <h3>source/safety.html <a class="pagelink" href="https://build.fhir.org/safety.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 1 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/safety.html#conformance">Conformance Related Safety Checks</a></span><br>a @href "current resources" -> "Lists"<br><span class="pathhint">body[1]/ol[1]/li[7]/a[2]</span></td><td>
+              <h3>source/safety.html <a class="pagelink" href="https://build.fhir.org/safety.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 2 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/safety.html#conformance">Conformance Related Safety Checks</a></span><br>a @href "" -> "Lists"<br><span class="pathhint">body[1]/ol[1]/li[7]/a[2]</span></td><td>
     <div class="attr-values">
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>lifecycle.html#current</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>list.html</code></div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">list.html</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/safety.html#conformance">Conformance Related Safety Checks</a></span><br>a @href "current resources" -> ""<br><span class="pathhint">body[1]/ol[1]/li[7]/a[2]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">lifecycle.html#current</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
     </div>
     </td></tr></tbody></table>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/safety.html#conformance">Conformance Related Safety Checks</a></span></div><h4>Change 1: li text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content">My system <span class="del">manages</span><span class="ins">documents</span> <span class="del">lists</span><span class="ins">how Lists</span> of current resources <span class="del">correctly</span><span class="ins">are curated and retrieved</span></span></div></div>
@@ -2267,7 +2232,7 @@ Evidence: r6htmlpages/todo/abstractions/lifecycle.json finding lifecycle-H-001, 
             
             <section class="file">
               <h3>source/search.html <a class="pagelink" href="https://build.fhir.org/search.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">4 text region(s), 3 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_list">_list</a></span><br>a @href "Current Resource Lists" -> ""<br><span class="pathhint">body[1]/p[429]/a[3]</span></td><td>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#membership">Searching by Membership</a></span><br>a @href "functional list definitions" -> ""<br><span class="pathhint">body[1]/ul[40]/li[2]/a[2]</span></td><td>
     <div class="attr-values">
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
       <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">lifecycle.html#current</span></code></div>
@@ -2281,7 +2246,7 @@ Evidence: r6htmlpages/todo/abstractions/lifecycle.json finding lifecycle-H-001, 
       <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
     </div>
     </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#membership">Searching by Membership</a></span><br>a @href "functional list definitions" -> ""<br><span class="pathhint">body[1]/ul[40]/li[2]/a[2]</span></td><td>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_list">_list</a></span><br>a @href "Current Resource Lists" -> ""<br><span class="pathhint">body[1]/p[429]/a[3]</span></td><td>
     <div class="attr-values">
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
       <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">lifecycle.html#current</span></code></div>
@@ -2312,18 +2277,18 @@ Evidence: r6htmlpages/todo/abstractions/logical.json finding logical-E-001, r6ht
       
             <section class="file">
               <h3>source/logical.html <a class="pagelink" href="https://build.fhir.org/logical.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#defining-logical-models">Defining logical models</a></span><br>a @href "Element"<br><span class="pathhint">body[1]/div[1]/p[4]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>types.html#<span class="chg-old">Base</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>types.html#<span class="chg-new">Element</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#defining-logical-models">Defining logical models</a></span><br>a @href "Base"<br><span class="pathhint">body[1]/div[1]/p[4]/a[3]</span></td><td>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#defining-logical-models">Defining logical models</a></span><br>a @href "Base"<br><span class="pathhint">body[1]/div[1]/p[4]/a[3]</span></td><td>
     <div class="attr-values">
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
       <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>types.html#<span class="chg-old">Element</span></code></div>
       <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>types.html#<span class="chg-new">Base</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#defining-logical-models">Defining logical models</a></span><br>a @href "Element"<br><span class="pathhint">body[1]/div[1]/p[4]/a[2]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>types.html#<span class="chg-old">Base</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>types.html#<span class="chg-new">Element</span></code></div>
     </div>
     </td></tr></tbody></table>
             </section>
@@ -2344,8 +2309,22 @@ Correct these editorial defects without changing the logical-model guidance.
 Evidence: r6htmlpages/todo/abstractions/logical.json finding logical-E-002, r6htmlpages/todo/actions/logical.md, r6htmlpages/todo/research/logical.md, and current source/logical.html.</pre></details>
       
             <section class="file">
-              <h3>source/logical.html <a class="pagelink" href="https://build.fhir.org/logical.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">6 text region(s)</span></h3>
-              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/logical.html">Logical models</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span>entities and attributes) and their constraints and relationships. They <span class="del">allows</span><span class="ins">allow</span> data requirements to be described from a functional perspective, <span class="inline-skip">...</span></span></div></div>
+              <h3>source/logical.html <a class="pagelink" href="https://build.fhir.org/logical.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">6 text region(s), 2 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#terminology-bindings">Patterns</a></span><br>a @href "" -> "design patterns that are expected for FHIR resources representing requests, even"<br><span class="pathhint">body[1]/div[1]/p[13]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">patterns.html</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#terminology-bindings">Patterns</a></span><br>a @href "design patterns that are expected the FHIR resources representing requests, even" -> ""<br><span class="pathhint">body[1]/div[1]/p[13]/a[1]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">patterns.html</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr></tbody></table>
+<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/logical.html">Logical models</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span>entities and attributes) and their constraints and relationships. They <span class="del">allows</span><span class="ins">allow</span> data requirements to be described from a functional perspective, <span class="inline-skip">...</span></span></div></div>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/logical.html#content-of-logical-models">Content of logical models</a></span></div><h4>Change 2: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="del">ElementDefinition</span><span class="ins">ElementDefinitions</span> capture the actual data elements that constitute the structure. ElementDefinitions in a logical model typically contain:</span></div></div>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/logical.html#data-types-in-logical-models">Datatypes in logical models</a></span></div><h4>Change 3: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span> because of how FHIR structures are defined. It is <span class="del">posible</span><span class="ins">possible</span> to use the FHIR datatypes, although this brings &quot;physical<span class="inline-skip">...</span></span></div></div>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/logical.html#terminology-bindings">Terminology bindings</a></span></div><h4>Change 4: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span> Such specifications can be persisted in logical models, and <span class="del">thic</span><span class="ins">this</span> can be used to impose that any technology implementation that<span class="inline-skip">...</span></span></div></div>
@@ -2369,120 +2348,8 @@ Add a short note stating that logical-model-shaped instances are not FHIR resour
 Evidence: r6htmlpages/todo/abstractions/logical.json finding logical-H-001, r6htmlpages/todo/actions/logical.md, r6htmlpages/todo/research/logical.md, and Zulip #implementers topic &#x27;Logical Models instantiation&#x27; from 2024-08-23 to 2024-08-24.</pre></details>
       
             <section class="file">
-              <h3>source/logical.html <a class="pagelink" href="https://build.fhir.org/logical.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 16 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#data-types-in-logical-models">Datatypes in logical models</a></span><br>a @href "" -> "datatypes"<br><span class="pathhint">body[1]/div[1]/p[10]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">datatypes.html</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#terminology-bindings">Patterns</a></span><br>a @href "design patterns that are expected for FHIR resources representing requests, even" -> ""<br><span class="pathhint">body[1]/div[1]/p[13]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">patterns.html</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#terminology-bindings">Patterns</a></span><br>a @href "" -> "design patterns that are expected for FHIR resources representing requests, even"<br><span class="pathhint">body[1]/div[1]/p[14]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">patterns.html</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#defining-logical-models">Defining logical models</a></span><br>a @href "specialization" -> ""<br><span class="pathhint">body[1]/div[1]/p[4]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">structuredefinition-definitions.html#StructureDefinition.derivation</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#defining-logical-models">Defining logical models</a></span><br>a @href "Element" -> ""<br><span class="pathhint">body[1]/div[1]/p[4]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">types.html#Element</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#defining-logical-models">Defining logical models</a></span><br>a @href "Base" -> ""<br><span class="pathhint">body[1]/div[1]/p[4]/a[3]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">types.html#Base</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#defining-logical-models">Defining logical models</a></span><br>a @href "StructureDefinition.kind" -> ""<br><span class="pathhint">body[1]/div[1]/p[4]/a[4]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">structuredefinition-definitions.html#StructureDefinition.kind</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#defining-logical-models">Defining logical models</a></span><br>a @href "" -> "specialization"<br><span class="pathhint">body[1]/div[1]/p[5]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">structuredefinition-definitions.html#StructureDefinition.derivation</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#defining-logical-models">Defining logical models</a></span><br>a @href "" -> "Element"<br><span class="pathhint">body[1]/div[1]/p[5]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">types.html#Element</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#defining-logical-models">Defining logical models</a></span><br>a @href "" -> "Base"<br><span class="pathhint">body[1]/div[1]/p[5]/a[3]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">types.html#Base</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#defining-logical-models">Defining logical models</a></span><br>a @href "" -> "StructureDefinition.kind"<br><span class="pathhint">body[1]/div[1]/p[5]/a[4]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">structuredefinition-definitions.html#StructureDefinition.kind</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#content-of-logical-models">Content of logical models</a></span><br>a @href "StructureDefinition" -> ""<br><span class="pathhint">body[1]/div[1]/p[6]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">structuredefinition.html</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#content-of-logical-models">Content of logical models</a></span><br>a @href "ElementDefinitions" -> ""<br><span class="pathhint">body[1]/div[1]/p[6]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">elementdefinition.html</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#content-of-logical-models">Content of logical models</a></span><br>a @href "" -> "StructureDefinition"<br><span class="pathhint">body[1]/div[1]/p[7]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">structuredefinition.html</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#content-of-logical-models">Content of logical models</a></span><br>a @href "" -> "ElementDefinitions"<br><span class="pathhint">body[1]/div[1]/p[7]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">elementdefinition.html</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/logical.html#data-types-in-logical-models">Datatypes in logical models</a></span><br>a @href "datatypes" -> ""<br><span class="pathhint">body[1]/div[1]/p[9]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">datatypes.html</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr></tbody></table>
-<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/logical.html">Logical models</a></span></div><h4>Change 1</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="ins">Logical-model-shaped instances are not FHIR resources solely because their structure is defined using FHIR artifacts. This specification does not define regular FHIR RESTful CRUD endpoints for logical models. If logical-model instances are exchanged directly, that interface is outside the regular FHIR RESTful resource model unless another specification defines how the instances are exposed.</span></span></div></div>
+              <h3>source/logical.html <a class="pagelink" href="https://build.fhir.org/logical.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/logical.html">Logical models</a></span></div><h4>Change 1</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="ins">Logical-model-shaped instances are not FHIR resources solely because their structure is defined using FHIR artifacts. This specification does not define regular FHIR RESTful CRUD endpoints for logical models. If logical-model instances are exchanged directly, that interface is outside the regular FHIR RESTful resource model unless another specification defines how the instances are exposed.</span></span></div></div>
             </section>
             
     </article>
@@ -2501,71 +2368,8 @@ Add a short compatibility note so readers understand that engines may still acce
 Evidence: r6htmlpages/todo/abstractions/mapping-language.json finding mapping-language-H-001, r6htmlpages/todo/actions/mapping-language.md, r6htmlpages/todo/research/mapping-language.md, source/mapping-language.html metadata section, images/mapping.g4 mapDeclaration, <a href="https://jira.hl7.org/browse/FHIR-27915">FHIR-27915</a>, <a href="https://jira.hl7.org/browse/FHIR-25220">FHIR-25220</a>, and Zulip #fhir/infrastructure-wg topic &#x27;Mapping Language Question (<a href="https://jira.hl7.org/browse/FHIR-25220">FHIR-25220</a>)&#x27;.</pre></details>
       
             <section class="file">
-              <h3>source/mapping-language.html <a class="pagelink" href="https://build.fhir.org/mapping-language.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 9 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/mapping-language.html#typing">Structure Definition References</a></span><br>a @href "Bundle" -> ""<br><span class="pathhint">body[1]/p[23]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">bundle.html</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/mapping-language.html#typing">Structure Definition References</a></span><br>a @href "" -> "Bundle"<br><span class="pathhint">body[1]/p[24]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">bundle.html</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/mapping-language.html#rules">Log Statement</a></span><br>a @href "trace() function in FHIRPath" -> ""<br><span class="pathhint">body[1]/p[53]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">http://hl7.org/fhirpath/N1/#tracename-string-projection-expression-collection</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/mapping-language.html#rules">Log Statement</a></span><br>a @href "" -> "trace() function in FHIRPath"<br><span class="pathhint">body[1]/p[54]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">http://hl7.org/fhirpath/N1/#tracename-string-projection-expression-collection</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/mapping-language.html#type-cast">Type Wrangling</a></span><br>a @href "FHIRPath specification implicit type conversions" -> ""<br><span class="pathhint">body[1]/p[64]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">http://hl7.org/fhir/fhirpath.html#types</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/mapping-language.html#type-cast">Type Wrangling</a></span><br>a @href "" -> "FHIRPath specification implicit type conversions"<br><span class="pathhint">body[1]/p[65]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">http://hl7.org/fhir/fhirpath.html#types</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/mapping-language.html#grammar">Formal Grammar</a></span><br>a @href "here" -> ""<br><span class="pathhint">body[1]/p[81]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">mapping.g4</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/mapping-language.html#grammar">Formal Grammar</a></span><br>a @href "here"<br><span class="pathhint">body[1]/p[82]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>http://hl7.org/fhirpath</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>mapping.g4</code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/mapping-language.html#grammar">Formal Grammar</a></span><br>a @href "" -> "here"<br><span class="pathhint">body[1]/p[83]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">http://hl7.org/fhirpath</span></code></div>
-    </div>
-    </td></tr></tbody></table>
-<div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/mapping-language.html#metadata">Metadata</a></span></div><h4>Change 1</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="ins">For compatibility with existing maps, engines may also accept the legacy map &quot;url&quot; = identifier declaration allowed by the formal grammar. New maps are expected to use the metadata syntax above for canonical StructureMap metadata.</span></span></div></div>
+              <h3>source/mapping-language.html <a class="pagelink" href="https://build.fhir.org/mapping-language.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s)</span></h3>
+              <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/mapping-language.html#metadata">Metadata</a></span></div><h4>Change 1</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="ins">For compatibility with existing maps, engines may also accept the legacy map &quot;url&quot; = identifier declaration allowed by the formal grammar. New maps are expected to use the metadata syntax above for canonical StructureMap metadata.</span></span></div></div>
             </section>
             
     </article>
@@ -2678,89 +2482,12 @@ Evidence: r6htmlpages/todo/abstractions/medications-module.json finding medicati
             </section>
             
             <section class="file">
-              <h3>source/history.html <a class="pagelink" href="https://build.fhir.org/history.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">13 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/history.html#history">Version History since DSTU #1</a></span><br>a @href "ImagingSelection" -> "InventoryItem"<br><span class="pathhint">body[1]/table[3]/tr[6]/td[2]/ul[1]/li[5]/a[10]</span></td><td>
+              <h3>source/history.html <a class="pagelink" href="https://build.fhir.org/history.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/history.html#history">Version History since DSTU #1</a></span><br>a @href "FormularyItem" -> ""<br><span class="pathhint">body[1]/table[3]/tr[6]/td[2]/ul[1]/li[5]/a[8]</span></td><td>
     <div class="attr-values">
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>imagingselection.html</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>https://build.fhir.org/ig/HL7/oo-incubator/StructureDefinition-InventoryItem.html</code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/history.html#history">Version History since DSTU #1</a></span><br>a @href "InventoryItem" -> "InventoryReport"<br><span class="pathhint">body[1]/table[3]/tr[6]/td[2]/ul[1]/li[5]/a[11]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>https://build.fhir.org/ig/HL7/oo-incubator/StructureDefinition-<span class="chg-old">InventoryItem</span>.html</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>https://build.fhir.org/ig/HL7/oo-incubator/StructureDefinition-<span class="chg-new">InventoryReport</span>.html</code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/history.html#history">Version History since DSTU #1</a></span><br>a @href "InventoryReport" -> "NutritionIntake"<br><span class="pathhint">body[1]/table[3]/tr[6]/td[2]/ul[1]/li[5]/a[12]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>https://build.fhir.org/ig/HL7/oo-incubator/StructureDefinition-InventoryReport.html</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>nutritionintake.html</code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/history.html#history">Version History since DSTU #1</a></span><br>a @href "NutritionIntake" -> "NutritionProduct"<br><span class="pathhint">body[1]/table[3]/tr[6]/td[2]/ul[1]/li[5]/a[13]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="chg-old">nutritionintake</span>.html</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="chg-new">nutritionproduct</span>.html</code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/history.html#history">Version History since DSTU #1</a></span><br>a @href "NutritionProduct" -> "Permission"<br><span class="pathhint">body[1]/table[3]/tr[6]/td[2]/ul[1]/li[5]/a[14]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>nutritionproduct.html</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>https://build.fhir.org/ig/HL7/data-access-policies/StructureDefinition-Permission.html</code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/history.html#history">Version History since DSTU #1</a></span><br>a @href "Permission" -> "Transport"<br><span class="pathhint">body[1]/table[3]/tr[6]/td[2]/ul[1]/li[5]/a[15]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>https://build.fhir.org/ig/HL7/<span class="chg-old">data</span>-<span class="chg-old">access-policies</span>/StructureDefinition-<span class="chg-old">Permission</span>.html</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>https://build.fhir.org/ig/HL7/<span class="chg-new">oo</span>-<span class="chg-new">incubator</span>/StructureDefinition-<span class="chg-new">Transport</span>.html</code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/history.html#history">Version History since DSTU #1</a></span><br>a @href "Transport" -> "integer64"<br><span class="pathhint">body[1]/table[3]/tr[6]/td[2]/ul[1]/li[5]/a[16]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>https://build.fhir.org/ig/HL7/oo-incubator/StructureDefinition-Transport.html</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>datatypes.html#integer64</code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/history.html#history">Version History since DSTU #1</a></span><br>a @href "integer64" -> "Availability"<br><span class="pathhint">body[1]/table[3]/tr[6]/td[2]/ul[1]/li[5]/a[17]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="chg-old">datatypes</span>.html#<span class="chg-old">integer64</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="chg-new">metadatatypes</span>.html#<span class="chg-new">Availability</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/history.html#history">Version History since DSTU #1</a></span><br>a @href "Availability" -> "ExtendedContactDetail"<br><span class="pathhint">body[1]/table[3]/tr[6]/td[2]/ul[1]/li[5]/a[18]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>metadatatypes.html#<span class="chg-old">Availability</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>metadatatypes.html#<span class="chg-new">ExtendedContactDetail</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/history.html#history">Version History since DSTU #1</a></span><br>a @href "ExtendedContactDetail" -> ""<br><span class="pathhint">body[1]/table[3]/tr[6]/td[2]/ul[1]/li[5]/a[19]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">metadatatypes.html#ExtendedContactDetail</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">https://build.fhir.org/ig/HL7/phx-incubator/StructureDefinition-FormularyItem</span></code></div>
       <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/history.html#history">Version History since DSTU #1</a></span><br>a @href "FormularyItem" -> "GenomicStudy"<br><span class="pathhint">body[1]/table[3]/tr[6]/td[2]/ul[1]/li[5]/a[8]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>https://build.fhir.org/ig/HL7/<span class="chg-old">phx</span>-incubator/StructureDefinition-<span class="chg-old">FormularyItem</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>https://build.fhir.org/ig/HL7/<span class="chg-new">cg</span>-incubator/StructureDefinition-<span class="chg-new">GenomicStudy.html</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/history.html#history">Version History since DSTU #1</a></span><br>a @href "GenomicStudy" -> "ImagingSelection"<br><span class="pathhint">body[1]/table[3]/tr[6]/td[2]/ul[1]/li[5]/a[9]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>https://build.fhir.org/ig/HL7/cg-incubator/StructureDefinition-GenomicStudy.html</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>imagingselection.html</code></div>
     </div>
     </td></tr>
 <tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/history.html#history">Version History since DSTU #1</a></span><br>a @href "FormularyItem" -> ""<br><span class="pathhint">body[1]/table[3]/tr[9]/td[2]/ul[1]/li[2]/a[6]</span></td><td>
@@ -3186,131 +2913,12 @@ Correct the package-source link to the FHIR extensions URL, fix &#x27;context of
 Evidence: r6htmlpages/todo/abstractions/references.json finding references-E-001, r6htmlpages/todo/actions/references.md, r6htmlpages/todo/research/references.md, source/references.html, and Confluence page 404100072 package-source URL context.</pre></details>
       
             <section class="file">
-              <h3>source/references.html <a class="pagelink" href="https://build.fhir.org/references.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s), 39 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#matching">Version Matching for Canonical Resources</a></span><br>a @href "package-source extension"<br><span class="pathhint">body[1]/p[42]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="chg-old">http</span>://hl7.org<span class="chg-old">.</span>fhir/extensions/StructureDefinition-package-source.html</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="chg-new">https</span>://hl7.org<span class="chg-new">/</span>fhir/extensions/StructureDefinition-package-source.html</code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#canonical-list">Canonical Resources</a></span><br>a @href "Additional Resources" -> "targetProfile"<br><span class="pathhint">body[1]/p[49]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>resource.html#additional</code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>elementdefinition-definitions.html#ElementDefinition.type.targetProfile</code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#canonical-list">Canonical Resources</a></span><br>a @href "targetProfile" -> ""<br><span class="pathhint">body[1]/p[50]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">elementdefinition-definitions.html#ElementDefinition.type.targetProfile</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#canonical-matching">Choosing the right Canonical Reference</a></span><br>a @href "" -> "versionAlgorithm[x]"<br><span class="pathhint">body[1]/p[53]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">canonicalresource-definitions.html#CanonicalResource.versionAlgorithm_x_</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#canonical-matching">Choosing the right Canonical Reference</a></span><br>a @href "versionAlgorithm[x]" -> ""<br><span class="pathhint">body[1]/p[54]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">canonicalresource-definitions.html#CanonicalResource.versionAlgorithm_x_</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#rendering">Rendering References in Resource Narratives</a></span><br>a @href "" -> "Narrative.status"<br><span class="pathhint">body[1]/p[61]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">narrative-definitions.html#Narrative.status</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#rendering">Rendering References in Resource Narratives</a></span><br>a @href "Narrative.status" -> ""<br><span class="pathhint">body[1]/p[62]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">narrative-definitions.html#Narrative.status</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#rendering">Rendering References in Resource Narratives</a></span><br>a @href "" -> "Rendered Value extension"<br><span class="pathhint">body[1]/p[65]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">[%extensions-location%]StructureDefinition-rendered-value.html</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#rendering">Rendering References in Resource Narratives</a></span><br>a @href "Rendered Value extension" -> ""<br><span class="pathhint">body[1]/p[66]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">[%extensions-location%]StructureDefinition-rendered-value.html</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#contained">Contained Resources</a></span><br>a @href "" -> "Condition"<br><span class="pathhint">body[1]/p[67]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">condition.html</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#contained">Contained Resources</a></span><br>a @href "" -> "HL7 V2"<br><span class="pathhint">body[1]/p[67]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">http://www.hl7.org/implement/standards/product_brief.cfm?product_id=185</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#contained">Contained Resources</a></span><br>a @href "" -> "Practitioner"<br><span class="pathhint">body[1]/p[67]/a[3]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">practitioner.html</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#contained">Contained Resources</a></span><br>a @href "Condition" -> ""<br><span class="pathhint">body[1]/p[68]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">condition.html</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#contained">Contained Resources</a></span><br>a @href "HL7 V2" -> ""<br><span class="pathhint">body[1]/p[68]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">http://www.hl7.org/implement/standards/product_brief.cfm?product_id=185</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#contained">Contained Resources</a></span><br>a @href "Practitioner" -> ""<br><span class="pathhint">body[1]/p[68]/a[3]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">practitioner.html</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#contained">Contained Resources</a></span><br>a @href "" -> "here"<br><span class="pathhint">body[1]/p[74]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">http://hl7.org/fhir-issues</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#contained">Contained Resources</a></span><br>a @name<br><span class="pathhint">body[1]/p[74]/a[2]</span></td><td>
+              <h3>source/references.html <a class="pagelink" href="https://build.fhir.org/references.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 text region(s), 12 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#contained">Contained Resources</a></span><br>a @name<br><span class="pathhint">body[1]/p[74]/a[2]</span></td><td>
     <div class="attr-values">
       
       <div class="attr-value-row"><span class="attr-value-label">Before @name</span><code><span class="empty">(empty)</span></code></div>
       <div class="attr-value-row"><span class="attr-value-label">After @name</span><code><span class="ins">contained-examples</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#contained">Contained Resources</a></span><br>a @href "here" -> ""<br><span class="pathhint">body[1]/p[75]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">http://hl7.org/fhir-issues</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
     </div>
     </td></tr>
 <tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#contained">Contained Resources</a></span><br>a @name<br><span class="pathhint">body[1]/p[75]/a[2]</span></td><td>
@@ -3320,39 +2928,11 @@ Evidence: r6htmlpages/todo/abstractions/references.json finding references-E-001
       <div class="attr-value-row"><span class="attr-value-label">After @name</span><code><span class="empty">(empty)</span></code></div>
     </div>
     </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#circular">Circular Resource References</a></span><br>a @href "" -> "additional search support"<br><span class="pathhint">body[1]/p[76]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">search.html#recursive</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#circular">Circular Resource References</a></span><br>a @href "additional search support" -> ""<br><span class="pathhint">body[1]/p[77]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">search.html#recursive</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>p @style "" -> "See also Detailed Descriptions , Profiles and Extensions"<br><span class="pathhint">body[1]/p[80]</span></td><td>
-    <div class="attr-values">
-      
-      <div class="attr-value-row"><span class="attr-value-label">Before @style</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After @style</span><code><span class="ins">background-color: gainsboro; border-left: solid 1px #808080; border-right: solid 1px #808080; border-bottom: solid 1px #808080; padding: 4px; margin-top: 0px</span></code></div>
-    </div>
-    </td></tr>
 <tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>a @data-no-external "" -> "Detailed Descriptions"<br><span class="pathhint">body[1]/p[80]/a[1]</span></td><td>
     <div class="attr-values">
       
       <div class="attr-value-row"><span class="attr-value-label">Before @data-no-external</span><code><span class="empty">(empty)</span></code></div>
       <div class="attr-value-row"><span class="attr-value-label">After @data-no-external</span><code><span class="ins">true</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>a @href "" -> "Detailed Descriptions"<br><span class="pathhint">body[1]/p[80]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">references-definitions.html#CodeableReference</span></code></div>
     </div>
     </td></tr>
 <tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>a @data-no-external "" -> "Profiles"<br><span class="pathhint">body[1]/p[80]/a[2]</span></td><td>
@@ -3362,13 +2942,6 @@ Evidence: r6htmlpages/todo/abstractions/references.json finding references-E-001
       <div class="attr-value-row"><span class="attr-value-label">After @data-no-external</span><code><span class="ins">true</span></code></div>
     </div>
     </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>a @href "" -> "Profiles"<br><span class="pathhint">body[1]/p[80]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">references-profiles.html#CodeableReference</span></code></div>
-    </div>
-    </td></tr>
 <tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>a @data-no-external "" -> "Extensions"<br><span class="pathhint">body[1]/p[80]/a[3]</span></td><td>
     <div class="attr-values">
       
@@ -3376,18 +2949,11 @@ Evidence: r6htmlpages/todo/abstractions/references.json finding references-E-001
       <div class="attr-value-row"><span class="attr-value-label">After @data-no-external</span><code><span class="ins">true</span></code></div>
     </div>
     </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>a @href "" -> "Extensions"<br><span class="pathhint">body[1]/p[80]/a[3]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">[%extensions-location%]extensions-references.html#CodeableReference</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>p @style "See also Detailed Descriptions , Profiles and Extensions" -> ""<br><span class="pathhint">body[1]/p[81]</span></td><td>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>p @style "" -> "See also Detailed Descriptions , Profiles and Extensions"<br><span class="pathhint">body[1]/p[80]</span></td><td>
     <div class="attr-values">
       
-      <div class="attr-value-row"><span class="attr-value-label">Before @style</span><code><span class="del">background-color: gainsboro; border-left: solid 1px #808080; border-right: solid 1px #808080; border-bottom: solid 1px #808080; padding: 4px; margin-top: 0px</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After @style</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">Before @style</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @style</span><code><span class="ins">background-color: gainsboro; border-left: solid 1px #808080; border-right: solid 1px #808080; border-bottom: solid 1px #808080; padding: 4px; margin-top: 0px</span></code></div>
     </div>
     </td></tr>
 <tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>a @data-no-external "Detailed Descriptions" -> ""<br><span class="pathhint">body[1]/p[81]/a[1]</span></td><td>
@@ -3397,25 +2963,11 @@ Evidence: r6htmlpages/todo/abstractions/references.json finding references-E-001
       <div class="attr-value-row"><span class="attr-value-label">After @data-no-external</span><code><span class="empty">(empty)</span></code></div>
     </div>
     </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>a @href "Detailed Descriptions" -> ""<br><span class="pathhint">body[1]/p[81]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">references-definitions.html#CodeableReference</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
 <tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>a @data-no-external "Profiles" -> ""<br><span class="pathhint">body[1]/p[81]/a[2]</span></td><td>
     <div class="attr-values">
       
       <div class="attr-value-row"><span class="attr-value-label">Before @data-no-external</span><code><span class="del">true</span></code></div>
       <div class="attr-value-row"><span class="attr-value-label">After @data-no-external</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>a @href "Profiles" -> ""<br><span class="pathhint">body[1]/p[81]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">references-profiles.html#CodeableReference</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
     </div>
     </td></tr>
 <tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>a @data-no-external "Extensions" -> ""<br><span class="pathhint">body[1]/p[81]/a[3]</span></td><td>
@@ -3425,39 +2977,25 @@ Evidence: r6htmlpages/todo/abstractions/references.json finding references-E-001
       <div class="attr-value-row"><span class="attr-value-label">After @data-no-external</span><code><span class="empty">(empty)</span></code></div>
     </div>
     </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>a @href "Extensions" -> ""<br><span class="pathhint">body[1]/p[81]/a[3]</span></td><td>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>p @style "See also Detailed Descriptions , Profiles and Extensions" -> ""<br><span class="pathhint">body[1]/p[81]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @style</span><code><span class="del">background-color: gainsboro; border-left: solid 1px #808080; border-right: solid 1px #808080; border-bottom: solid 1px #808080; padding: 4px; margin-top: 0px</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @style</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#canonical-list">Canonical Resources</a></span><br>a @href "Additional Resources" -> ""<br><span class="pathhint">body[1]/p[49]/a[1]</span></td><td>
     <div class="attr-values">
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">[%extensions-location%]extensions-references.html#CodeableReference</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">resource.html#additional</span></code></div>
       <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
     </div>
     </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>a @href "" -> "the value set binding"<br><span class="pathhint">body[1]/p[82]/a[1]</span></td><td>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#matching">Version Matching for Canonical Resources</a></span><br>a @href "package-source extension"<br><span class="pathhint">body[1]/p[42]/a[1]</span></td><td>
     <div class="attr-values">
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">terminologies.html#binding</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>a @href "" -> "CodeableConcept"<br><span class="pathhint">body[1]/p[82]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">datatypes.html#CodeableConcept</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>a @href "the value set binding" -> ""<br><span class="pathhint">body[1]/p[83]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">terminologies.html#binding</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/references.html#codeablereference">CodeableReference - Reference by Instance or By Class</a></span><br>a @href "CodeableConcept" -> ""<br><span class="pathhint">body[1]/p[83]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">datatypes.html#CodeableConcept</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="chg-old">http</span>://hl7.org<span class="chg-old">.</span>fhir/extensions/StructureDefinition-package-source.html</code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="chg-new">https</span>://hl7.org<span class="chg-new">/</span>fhir/extensions/StructureDefinition-package-source.html</code></div>
     </div>
     </td></tr></tbody></table>
 <div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/references.html#matching">Version Matching for Canonical Resources</a></span></div><h4>Change 1: p text</h4><div class="unified-diff text"><div class="diff-line mod"><span class="diff-prefix">~</span><span class="diff-content"><span class="inline-skip">...</span>how a manifest is applied to any particular context of <span class="del">us</span><span class="ins">use</span>. Two examples of use of manifests are the CRMI <span class="inline-skip">...</span></span></div></div>
@@ -3526,8 +3064,22 @@ Update anchors so they match the intended section or checklist item codes, repla
 Evidence: r6htmlpages/todo/abstractions/safety.json finding safety-E-001, <a href="https://jira.hl7.org/browse/FHIR-34041">FHIR-34041</a> narrative safety resolution, <a href="https://jira.hl7.org/browse/FHIR-22649">FHIR-22649</a> decimal safety item, <a href="https://jira.hl7.org/browse/FHIR-24867">FHIR-24867</a> decision-support safety item, and current source/safety.html anchor/title mismatches.</pre></details>
       
             <section class="file">
-              <h3>source/safety.html <a class="pagelink" href="https://build.fhir.org/safety.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">3 text region(s), 12 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/safety.html#conformance">Conformance Related Safety Checks</a></span><br>a @name<br><span class="pathhint">body[1]/a[2]</span></td><td>
+              <h3>source/safety.html <a class="pagelink" href="https://build.fhir.org/safety.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">3 text region(s), 14 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/safety.html#conformance">Conformance Related Safety Checks</a></span><br>a @name<br><span class="pathhint">body[1]/a[1]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @name</span><code><span class="del">conformance</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @name</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/safety.html#search">Search Related Safety Checks</a></span><br>a @name<br><span class="pathhint">body[1]/a[1]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @name</span><code><span class="del">conformance</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @name</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/safety.html#conformance">Conformance Related Safety Checks</a></span><br>a @name<br><span class="pathhint">body[1]/a[2]</span></td><td>
     <div class="attr-values">
       
       <div class="attr-value-row"><span class="attr-value-label">Before @name</span><code><span class="empty">(empty)</span></code></div>
@@ -3633,26 +3185,12 @@ Align the paging and multi-type links with their section anchors and add anchors
 Evidence: r6htmlpages/todo/abstractions/search.json finding search-E-001 and current source/search.html anchors and hrefs.</pre></details>
       
             <section class="file">
-              <h3>source/search.html <a class="pagelink" href="https://build.fhir.org/search.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">17 attribute change(s)</span></h3>
+              <h3>source/search.html <a class="pagelink" href="https://build.fhir.org/search.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">7 attribute change(s)</span></h3>
               <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_containedType">Contained Resources (_contained)</a></span><br>a @name<br><span class="pathhint">body[1]/a[102]</span></td><td>
     <div class="attr-values">
       
       <div class="attr-value-row"><span class="attr-value-label">Before @name</span><code><span class="chg-old">Paging</span></code></div>
       <div class="attr-value-row"><span class="attr-value-label">After @name</span><code><span class="chg-new">paging</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_type">_type</a></span><br>a @href "Searching Multiple Resource Types"<br><span class="pathhint">body[1]/p[457]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>#<span class="chg-old">types</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>#<span class="chg-new">type</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_summary">Summary (_summary)</a></span><br>a @href "true" -> ""<br><span class="pathhint">body[1]/table[13]/tr[1]/td[1]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">#summary-true</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
     </div>
     </td></tr>
 <tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_summary">Summary (_summary)</a></span><br>a @name<br><span class="pathhint">body[1]/table[13]/tr[1]/td[1]/a[1]</span></td><td>
@@ -3662,39 +3200,11 @@ Evidence: r6htmlpages/todo/abstractions/search.json finding search-E-001 and cur
       <div class="attr-value-row"><span class="attr-value-label">After @name</span><code><span class="ins">summary-true</span></code></div>
     </div>
     </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_summary">Summary (_summary)</a></span><br>a @href "" -> "true"<br><span class="pathhint">body[1]/table[13]/tr[1]/td[1]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">#summary-true</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_summary">Summary (_summary)</a></span><br>a @href "text" -> ""<br><span class="pathhint">body[1]/table[13]/tr[2]/td[1]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">#summary-text</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
 <tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_summary">Summary (_summary)</a></span><br>a @name<br><span class="pathhint">body[1]/table[13]/tr[2]/td[1]/a[1]</span></td><td>
     <div class="attr-values">
       
       <div class="attr-value-row"><span class="attr-value-label">Before @name</span><code><span class="empty">(empty)</span></code></div>
       <div class="attr-value-row"><span class="attr-value-label">After @name</span><code><span class="ins">summary-text</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_summary">Summary (_summary)</a></span><br>a @href "" -> "text"<br><span class="pathhint">body[1]/table[13]/tr[2]/td[1]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">#summary-text</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_summary">Summary (_summary)</a></span><br>a @href "data" -> ""<br><span class="pathhint">body[1]/table[13]/tr[3]/td[1]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">#summary-data</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
     </div>
     </td></tr>
 <tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_summary">Summary (_summary)</a></span><br>a @name<br><span class="pathhint">body[1]/table[13]/tr[3]/td[1]/a[1]</span></td><td>
@@ -3704,39 +3214,11 @@ Evidence: r6htmlpages/todo/abstractions/search.json finding search-E-001 and cur
       <div class="attr-value-row"><span class="attr-value-label">After @name</span><code><span class="ins">summary-data</span></code></div>
     </div>
     </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_summary">Summary (_summary)</a></span><br>a @href "" -> "data"<br><span class="pathhint">body[1]/table[13]/tr[3]/td[1]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">#summary-data</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_summary">Summary (_summary)</a></span><br>a @href "count" -> ""<br><span class="pathhint">body[1]/table[13]/tr[4]/td[1]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">#summary-count</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
 <tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_summary">Summary (_summary)</a></span><br>a @name<br><span class="pathhint">body[1]/table[13]/tr[4]/td[1]/a[1]</span></td><td>
     <div class="attr-values">
       
       <div class="attr-value-row"><span class="attr-value-label">Before @name</span><code><span class="empty">(empty)</span></code></div>
       <div class="attr-value-row"><span class="attr-value-label">After @name</span><code><span class="ins">summary-count</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_summary">Summary (_summary)</a></span><br>a @href "" -> "count"<br><span class="pathhint">body[1]/table[13]/tr[4]/td[1]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">#summary-count</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_summary">Summary (_summary)</a></span><br>a @href "false" -> ""<br><span class="pathhint">body[1]/table[13]/tr[5]/td[1]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">#summary-false</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
     </div>
     </td></tr>
 <tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_summary">Summary (_summary)</a></span><br>a @name<br><span class="pathhint">body[1]/table[13]/tr[5]/td[1]/a[1]</span></td><td>
@@ -3746,11 +3228,11 @@ Evidence: r6htmlpages/todo/abstractions/search.json finding search-E-001 and cur
       <div class="attr-value-row"><span class="attr-value-label">After @name</span><code><span class="ins">summary-false</span></code></div>
     </div>
     </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_summary">Summary (_summary)</a></span><br>a @href "" -> "false"<br><span class="pathhint">body[1]/table[13]/tr[5]/td[1]/a[2]</span></td><td>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/search.html#_type">_type</a></span><br>a @href "Searching Multiple Resource Types"<br><span class="pathhint">body[1]/p[457]/a[1]</span></td><td>
     <div class="attr-values">
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">#summary-false</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code>#<span class="chg-old">types</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code>#<span class="chg-new">type</span></code></div>
     </div>
     </td></tr></tbody></table>
             </section>
@@ -3861,14 +3343,14 @@ Evidence: r6htmlpages/todo/abstractions/secpriv-module.json finding secpriv-modu
       
             <section class="file">
               <h3>source/secpriv-module.html <a class="pagelink" href="https://build.fhir.org/secpriv-module.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">3 text region(s), 2 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/secpriv-module.html#index">Index</a></span><br>a @href "" -> "Additional Resource"<br><span class="pathhint">body[1]/table[2]/tr[2]/td[1]/ul[1]/li[3]/a[2]</span></td><td>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/secpriv-module.html#roadmap">Developmental Roadmap</a></span><br>a @href "" -> "Additional Resource"<br><span class="pathhint">body[1]/ul[7]/li[2]/a[2]</span></td><td>
     <div class="attr-values">
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
       <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
       <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">resource.html#additional</span></code></div>
     </div>
     </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/secpriv-module.html#roadmap">Developmental Roadmap</a></span><br>a @href "" -> "Additional Resource"<br><span class="pathhint">body[1]/ul[7]/li[2]/a[2]</span></td><td>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/secpriv-module.html#index">Index</a></span><br>a @href "" -> "Additional Resource"<br><span class="pathhint">body[1]/table[2]/tr[2]/td[1]/ul[1]/li[3]/a[2]</span></td><td>
     <div class="attr-values">
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
       <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
@@ -4110,8 +3592,15 @@ Keep the first choice anchor for compatibility and give Technology Choices a dis
 Evidence: r6htmlpages/todo/abstractions/storage.json finding storage-E-001, r6htmlpages/todo/actions/storage.md, r6htmlpages/todo/research/storage.md, current source/storage.html, and related Jira references <a href="https://jira.hl7.org/browse/FHIR-20595">FHIR-20595</a> and <a href="https://jira.hl7.org/browse/FHIR-41344">FHIR-41344</a>.</pre></details>
       
             <section class="file">
-              <h3>source/storage.html <a class="pagelink" href="https://build.fhir.org/storage.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/storage.html#versions">Dealing with Multiple FHIR Versions</a></span><br>a @name<br><span class="pathhint">body[1]/a[4]</span></td><td>
+              <h3>source/storage.html <a class="pagelink" href="https://build.fhir.org/storage.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">2 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/storage.html#versions">Dealing with Multiple FHIR Versions</a></span><br>a @name<br><span class="pathhint">body[1]/a[2]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @name</span><code><span class="del">choice</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @name</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/storage.html#versions">Dealing with Multiple FHIR Versions</a></span><br>a @name<br><span class="pathhint">body[1]/a[4]</span></td><td>
     <div class="attr-values">
       
       <div class="attr-value-row"><span class="attr-value-label">Before @name</span><code><span class="empty">(empty)</span></code></div>
@@ -4177,8 +3666,15 @@ Update the internal section anchor to internal, describe the retained external t
 Evidence: r6htmlpages/todo/abstractions/terminologies-systems.json finding terminologies-systems-E-002; current source/terminologies-systems.html duplicate anchors and missing #tabs wrapper; historical tab-removal commit b11348ce8cce8fc30edd440a5b97ee5a8051bc0c.</pre></details>
       
             <section class="file">
-              <h3>source/terminologies-systems.html <a class="pagelink" href="https://build.fhir.org/terminologies-systems.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 3 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminologies-systems.html#external">External Code systems</a></span><br>a @name<br><span class="pathhint">body[1]/a[2]</span></td><td>
+              <h3>source/terminologies-systems.html <a class="pagelink" href="https://build.fhir.org/terminologies-systems.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 4 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminologies-systems.html#external">External Code systems</a></span><br>a @name<br><span class="pathhint">body[1]/a[1]</span></td><td>
+    <div class="attr-values">
+      
+      <div class="attr-value-row"><span class="attr-value-label">Before @name</span><code><span class="del">external</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After @name</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminologies-systems.html#external">External Code systems</a></span><br>a @name<br><span class="pathhint">body[1]/a[2]</span></td><td>
     <div class="attr-values">
       
       <div class="attr-value-row"><span class="attr-value-label">Before @name</span><code><span class="empty">(empty)</span></code></div>
@@ -4254,47 +3750,12 @@ Add a short navigation note under Terminology Specific Operations linking to the
 Evidence: r6htmlpages/todo/abstractions/terminology-module.json finding terminology-module-H-002; HL7/fhir commit 40306e5cd9c1b1e3eb6f115de16a8da3aa13a351; PR <a href="https://github.com/HL7/fhir/issues/3913">HL7/fhir#3913</a>; Zulip #terminology thread &#x27;Where is -matches&#x27;; TI WG minutes page 403870209; current txmodule-incubator CI pages verified 2026-05-21.</pre></details>
       
             <section class="file">
-              <h3>source/terminology-module.html <a class="pagelink" href="https://build.fhir.org/terminology-module.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 9 attribute change(s)</span></h3>
-              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#secpriv">Security and Privacy</a></span><br>a @href "Terminology Service page Security section" -> ""<br><span class="pathhint">body[1]/p[11]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">terminology-service.html#4.6.1</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#secpriv">Security and Privacy</a></span><br>a @href "Security and Privacy module" -> ""<br><span class="pathhint">body[1]/p[11]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">secpriv-module.html</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#secpriv">Security and Privacy</a></span><br>a @href "" -> "Terminology Service page Security section"<br><span class="pathhint">body[1]/p[12]/a[1]</span></td><td>
+              <h3>source/terminology-module.html <a class="pagelink" href="https://build.fhir.org/terminology-module.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 3 attribute change(s)</span></h3>
+              <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#index">Index</a></span><br>a @href "" -> "$closure"<br><span class="pathhint">body[1]/p[9]/a[2]</span></td><td>
     <div class="attr-values">
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
       <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">terminology-service.html#4.6.1</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#secpriv">Security and Privacy</a></span><br>a @href "" -> "Security and Privacy module"<br><span class="pathhint">body[1]/p[12]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">secpriv-module.html</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @href "Maturity Levels" -> ""<br><span class="pathhint">body[1]/p[14]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">versions.html#maturity</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#roadmap">Development Roadmap</a></span><br>a @href "" -> "Maturity Levels"<br><span class="pathhint">body[1]/p[15]/a[1]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">versions.html#maturity</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">https://build.fhir.org/ig/HL7/txmodule-incubator/OperationDefinition-ConceptMap-closure.html</span></code></div>
     </div>
     </td></tr>
 <tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#index">Index</a></span><br>a @href "" -> "$find-matches"<br><span class="pathhint">body[1]/p[9]/a[1]</span></td><td>
@@ -4302,13 +3763,6 @@ Evidence: r6htmlpages/todo/abstractions/terminology-module.json finding terminol
       <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
       <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
       <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">https://build.fhir.org/ig/HL7/txmodule-incubator/OperationDefinition-CodeSystem-find-matches.html</span></code></div>
-    </div>
-    </td></tr>
-<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#index">Index</a></span><br>a @href "" -> "$closure"<br><span class="pathhint">body[1]/p[9]/a[2]</span></td><td>
-    <div class="attr-values">
-      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
-      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
-      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">https://build.fhir.org/ig/HL7/txmodule-incubator/OperationDefinition-ConceptMap-closure.html</span></code></div>
     </div>
     </td></tr>
 <tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/terminology-module.html#index">Index</a></span><br>a @href "" -> "Terminology Module Incubator FHIR IG"<br><span class="pathhint">body[1]/p[9]/a[3]</span></td><td>
@@ -4548,12 +4002,26 @@ Update the page status to Normative so the status metadata matches the retained 
 Evidence: r6htmlpages/todo/abstractions/updates.json finding updates-H-001, r6htmlpages/todo/actions/updates.md, r6htmlpages/todo/research/updates.md, Confluence FHIR Infrastructure Minutes WGM 202509 page 358879917, Jira <a href="https://jira.hl7.org/browse/FHIR-32757">FHIR-32757</a>, source commit 270e0ceb7b029dad4ca0fc5ccf5296ff370888cd, and source/updates.html.</pre></details>
       
             <section class="file">
-              <h3>source/updates.html <a class="pagelink" href="https://build.fhir.org/updates.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 1 attribute change(s)</span></h3>
+              <h3>source/updates.html <a class="pagelink" href="https://build.fhir.org/updates.html">build.fhir.org</a> <span class="kind">HTML</span> <span class="summary">1 text region(s), 3 attribute change(s)</span></h3>
               <h4>Structural/attribute changes</h4><table class="semantic"><thead><tr><th>Node / attribute</th><th>Value change</th></tr></thead><tbody><tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/updates.html">Variations between Submitted data and Retrieved data</a></span><br>table @class "Responsible Owner: [%wgt fhir%] Work Group Standards Status : Informative" -> "Responsible Owner: [%wgt fhir%] Work Group Standards Status : Normative"<br><span class="pathhint">body[1]/table[1]</span></td><td>
     <div class="attr-values">
       
       <div class="attr-value-row"><span class="attr-value-label">Before @class</span><code><span class="chg-old">colsi</span></code></div>
       <div class="attr-value-row"><span class="attr-value-label">After @class</span><code><span class="chg-new">colsn</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/updates.html">Variations between Submitted data and Retrieved data</a></span><br>a @href "Informative" -> ""<br><span class="pathhint">body[1]/table[1]/tr[1]/td[2]/a[2]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="del">versions.html#std-process</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="empty">(empty)</span></code></div>
+    </div>
+    </td></tr>
+<tr><td><span class="attr-section">Section: <a href="https://build.fhir.org/updates.html">Variations between Submitted data and Retrieved data</a></span><br>a @href "" -> "Normative"<br><span class="pathhint">body[1]/table[1]/tr[1]/td[2]/a[2]</span></td><td>
+    <div class="attr-values">
+      <div class="attr-note">This is the <code>href</code> target, not visible page text.</div>
+      <div class="attr-value-row"><span class="attr-value-label">Before link target</span><code><span class="empty">(empty)</span></code></div>
+      <div class="attr-value-row"><span class="attr-value-label">After link target</span><code><span class="ins">versions.html#std-process</span></code></div>
     </div>
     </td></tr></tbody></table>
 <h4>Change 1: changed table cells</h4><div class="change-context"><span><b>Section:</b> <a href="https://build.fhir.org/updates.html">Variations between Submitted data and Retrieved data</a></span><span><b>Columns:</b> Responsible Owner: [%wgt fhir%] Work Group | Standards Status : Normative</span><span><b>Row:</b> Responsible Owner: [%wgt fhir%] Work Group</span><span class="pathhint">body[1]/table[1]</span></div><table class="semantic"><thead><tr><th>Cell</th><th>Diff</th></tr></thead><tbody><tr><td>Cell 2</td><td>Standards Status : <span class="del">Informative</span><span class="ins">Normative</span></td></tr></tbody></table>
